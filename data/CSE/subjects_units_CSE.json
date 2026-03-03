@@ -1,0 +1,1037 @@
+{
+  "CS506PC": {
+    "subject": "Ui Design-Flutter \nB",
+    "units": {
+      "Implementing Flutter Widgets and Layouts": "Install Flutter and Dart SDK. Write a simple Dart program to understand the language basics. Explore various Flutter widgets (Text, Image, Container, etc.). Implement different layout structures using Row, Column, and Stack widgets.",
+      "Responsive UI Design and Navigation in Flutter": "Design a responsive UI that adapts to different screen sizes. Implement media queries and breakpoints for responsiveness. Set up navigation between different screens using Navigator. Implement navigation with named routes.",
+      "Custom Widgets and Styling": "Create custom widgets for specific UI elements. Apply styling using themes and custom styles.",
+      "Form Design and Validation": "Design a form with various input fields. Implement form validation and error handling.",
+      "Data Fetching and Unit Testing": "Fetch data from a REST API. Display the fetched data in a meaningful way in the UI. Write unit tests for UI components. Use Flutter's debugging tools to identify and fix issues.",
+      "Animation and State Management": "Learn about stateful and stateless widgets. Implement state management using set State and Provider. Add animations to UI elements using Flutter's animation framework. Experiment with different types of animations (fade, slide, etc.)."
+    }
+  },
+  "CS611OE": {
+    "subject": "Data Structures",
+    "units": {
+      "Introduction to Data Structures, abstract data types, Linear list – singly linked list implementation, insertion, deletion and searching operations on linear list, Stacks- Operations, array and linked representations of stacks, stack applications, Queues- operations, array and linked representations": "Introduction to Data Structures, abstract data types, Linear list – singly linked list implementation, insertion, deletion and searching operations on linear list, Stacks- Operations, array and linked representations of stacks, stack applications, Queues- operations, array and linked representations.",
+      "Dictionaries: linear list representation, skip list representation, operations - insertion, deletion and searching. Hash Table Representation: hash functions, collision resolution-separate chaining, open addressing- linear probing, quadratic probing, double hashing, rehashing, extendible hashing": "Dictionaries: linear list representation, skip list representation, operations - insertion, deletion and searching. Hash Table Representation: hash functions, collision resolution-separate chaining, open addressing- linear probing, quadratic probing, double hashing, rehashing, extendible hashing.",
+      "Search Trees: Binary Search Trees, Definition, Implementation, Operations- Searching, Insertion and Deletion, B- Trees, B+ Trees, AVL Trees, Definition, Height of an AVL Tree, Operations – Insertion, Deletion and Searching, Red –Black, Splay Trees": "Search Trees: Binary Search Trees, Definition, Implementation, Operations- Searching, Insertion and Deletion, B- Trees, B+ Trees, AVL Trees, Definition, Height of an AVL Tree, Operations – Insertion, Deletion and Searching, Red –Black, Splay Trees.",
+      "Graphs: Graph Implementation Methods. Graph Traversal Methods. Sorting: Quick Sort, Heap Sort, External Sorting- Model for external sorting, Merge Sort": "Graphs: Graph Implementation Methods. Graph Traversal Methods. Sorting: Quick Sort, Heap Sort, External Sorting- Model for external sorting, Merge Sort.",
+      "Pattern Matching and Tries: Pattern matching algorithms-Brute force, the Boyer –Moore algorithm, the Knuth-Morris-Pratt algorithm, Standard Tries, Compressed Tries, Suffix tries": "Pattern Matching and Tries: Pattern matching algorithms-Brute force, the Boyer –Moore algorithm, the Knuth-Morris-Pratt algorithm, Standard Tries, Compressed Tries, Suffix tries."
+    }
+  },
+  "CS612OE": {
+    "subject": "Database Management Systems",
+    "units": {
+      "Database System Applications": "Database System Applications : A Historical Perspective, File Systems versus a DBMS, the Data Model, Levels of Abstraction in a DBMS, Data Independence, Structure of a DBMS Introduction to Database Design:  Database Design and ER Diagrams, Entities, Attributes, and Entity Sets, Relationships and Relationship Sets, Additional Features of the ER Model, Conceptual Design With the ER Model",
+      "Introduction to the Relational Model": "Introduction to the Relational Model:  Integrity constraint over relations, enforcing integrity constraints, querying relational data, logical database design, introduction to views, destroying/altering tables and views. Relational Algebra, Tuple relational Calculus, Domain relational calculus.",
+      "SQL: QUERIES, CONSTRAINTS, TRIGGERS": "SQL: QUERIES, CONSTRAINTS, TRIGGERS: form of basic SQL query, UNION, INTERSECT, and EXCEPT, Nested Queries, aggregation operators, NULL values, complex integrity constraints in SQL, triggers and active databases. Schema Refinement:  Problems caused by redundancy, decompositions, problems related to decomposition, reasoning about functional dependencies, FIRST, SECOND, THIRD normal forms, BCNF, lossless join decomposition, multivalued dependencies, FOURTH normal form, FIFTH normal form.",
+      "Transaction Concept": "Transaction Concept, Transaction State, Implementation of Atomicity and Durability, Concurrent Executions, Serializability, Recoverability, Implementation of Isolation, Testing for serializability, Lock Based Protocols, Timestamp Based Protocols, Validation- Based Protocols, Multiple Granularity, Recovery and Atomicity, Log–Based Recovery, Recovery with Concurrent Transactions.",
+      "Data on External Storage": "Data on External Storage, File Organization and Indexing, Cluster Indexes, Primary and Secondary Indexes, Index data Structures, Hash Based Indexing, Tree based Indexing, Comparison of File Organizations, Indexes- Intuitions for tree Indexes, Indexed Sequential Access Methods (ISAM), B+ Trees: A Dynamic Index Structure."
+    }
+  },
+  "CS721OE": {
+    "subject": "Operating Systems",
+    "units": {
+      "Operating System - Introduction , Structures": "Simple Batch, Multiprogrammed, Time-shared, Personal Computer, Parallel, Distributed Systems, Real-Time Systems, System components, Operating System services, System Calls\nProcess - Process concepts and scheduling, Operations on processes, Cooperating Processes, Threads",
+      "CPU Scheduling": "Scheduling Criteria, Scheduling Algorithms, Multiple -Processor Scheduling.\nSystem call interface for process management-fork, exit, wait, waitpid, exec\nDeadlocks - System Model, Deadlocks Characterization, Methods for Handling Deadlocks, Deadlock Prevention, Deadlock Avoidance, Deadlock Detection, and Recovery from Deadlock",
+      "Process Management and Synchronization": "The Critical Section Problem, Synchronization Hardware, Semaphores, and Classical Problems of Synchronization, Critical Regions, Monitors\nInterprocess Communication Mechanisms: IPC between processes on a single computer system, IPC between processes on different systems, using pipes, FIFOs, message queues, shared memory.",
+      "Memory Management and Virtual Memory": "Logical versus Physical Address Space, Swapping, Contiguous Allocation, Paging, Segmentation, Segmentation with Paging, Demand Paging, Page Replacement, Page Replacement Algorithms.",
+      "File System Interface and Operations": "Access methods, Directory Structure, Protection, File System Structure, Allocation methods, Free-space Management. Usage of open, create, read, write, close, lseek, stat, ioctl system calls."
+    }
+  },
+  "CS722OE": {
+    "subject": "Software Engineering",
+    "units": {
+      "Introduction to Software Engineering": "The evolving role of software, changing nature of software, software myths. A Generic view of process: Software engineering- a layered technology, a process framework, the capability maturity model integration (CMMI). Process models: The waterfall model, Spiral model and Agile methodology.",
+      "Software Requirements": "Functional and non-functional requirements, user requirements, system requirements, interface specification, the software requirements document. Requirements engineering process: Feasibility studies, requirements elicitation and analysis, requirements validation, requirements management.",
+      "Design Engineering": "Design process and design quality, design concepts, the design model. Creating an architectural design: software architecture, data design, architectural styles and patterns, architectural design, conceptual model of UML, basic structural modeling, class diagrams, sequence diagrams, collaboration diagrams, use case diagrams, component diagrams.",
+      "Testing Strategies": "A strategic approach to software testing, test strategies for conventional software, black-box and white-box testing, validation testing, system testing, the art of debugging. Metrics for Process and Products: Software measurement, metrics for software quality.",
+      "Risk management": "Reactive Vs proactive risk strategies, software risks, risk identification, risk projection, risk refinement, RMMM. Quality Management: Quality concepts, software quality assurance, software reviews, formal technical reviews, statistical software quality assurance, software reliability, the ISO 9000 quality standards."
+    }
+  },
+  "CS831OE": {
+    "subject": "Algorithms Design And Analysis",
+    "units": {
+      "Introduction": "Algorithm, Performance Analysis-Space complexity, Time complexity, Asymptotic Notations- Big oh notation, Omega notation, Theta notation and Little oh notation. Divide and conquer: General method, applications-Binary search, Quick sort, Merge sort, Strassen’s matrix multiplication.",
+      "Disjoint Sets and Backtracking": "Disjoint set operations, union and find algorithms, Priority Queue- Heaps, Heapsort Backtracking: General method, applications, n-queen’s problem, sum of subsets problem, graph Coloring, Hamiltonian cycles.",
+      "Dynamic Programming": "General method, applications- Optimal binary search tree, 0/1 knapsack problem, All pairs shortest path problem, Traveling sales person problem, Reliability design.",
+      "Greedy method and Basic Traversal": "Greedy method : General method, applications- Job sequencing with deadlines, knapsack problem, Minimum cost spanning trees, Single source shortest path problem. Basic Traversal and Search Techniques: Techniques for Binary Trees, Techniques for Graphs, Connected components, Biconnected components.",
+      "Branch and Bound and NP-Hard problems": "Branch and Bound : General method, applications - Travelling sales person problem, 0/1 knapsack problem - LC Branch and Bound solution, FIFO Branch and Bound solution. NP-Hard and NP-Complete problems : Basic concepts, non-deterministic algorithms, NP - Hard and NP-Complete classes, Cook’s theorem."
+    }
+  },
+  "CS832OE": {
+    "subject": "Introduction To Computer Networks",
+    "units": {
+      "Network hardware, Network software, OSI, TCP/IP Reference models, Example Networks: ARPANET, Internet. Physical Layer": "Guided Transmission media: twisted pairs, coaxial cable, fiber optics, Wireless Transmission. Data link layer: Design issues, framing, Error detection and correction.",
+      "Elementary data link protocols: simplex protocol, A simplex stop and wait protocol for an error-free channel, A simplex stop and wait protocol for noisy channel. Sliding Window protocols": "A one-bit sliding window protocol, A protocol using Go-Back-N, A protocol using Selective Repeat, Example data link protocols. Medium Access sub layer: The channel allocation problem, Multiple access protocols: ALOHA, Carrier sense multiple access protocols, collision free protocols, Data link layer switching.",
+      "Network Layer": "Design issues, Routing algorithms: shortest path routing, Flooding, Hierarchical routing, Broadcast, Multicast, distance vector routing, Congestion Control Algorithms, Quality of Service, Internetworking",
+      "Transport Layer": "Transport Services, Elements of Transport protocols, Connection management, TCP and UDP protocols.",
+      "Application Layer": "Domain name system, Electronic Mail; the World WEB, HTTP, Streaming audio and video."
+    }
+  },
+  "MA101BS": {
+    "subject": "Matrices And Calculus \nB",
+    "units": {
+      "Matrices": "Rank of a matrix by Echelon form and Normal form, Inverse of Non-singular matrices by Gauss-Jordan method, System of linear equations: Solving system of Homogeneous and Non-Homogeneous equations by Gauss elimination method, Gauss Seidel Iteration Method.",
+      "Eigen values and Eigen vectors": "Linear Transformation and Orthogonal Transformation: Eigenvalues, Eigenvectors and their properties, Diagonalization of a matrix, Cayley-Hamilton Theorem (without proof), finding inverse and power of a matrix by Cayley-Hamilton Theorem, Quadratic forms and Nature of the Quadratic Forms, Reduction of Quadratic form to canonical forms by Orthogonal Transformation.",
+      "Calculus": "Mean value theorems: Rolle’s theorem, Lagrange’s Mean value theorem with their Geometrical Interpretation and applications, Cauchy’s Mean value Theorem, Taylor’s Series. Applications of definite integrals to evaluate surface areas and volumes of revolutions of curves (Only in Cartesian coordinates), Definition of Improper Integral: Beta and Gamma functions and their applications.",
+      "Multivariable Calculus (Partial Differentiation and applications)": "Definitions of Limit and continuity. Partial Differentiation: Euler’s Theorem, Total derivative, Jacobian, Functional dependence & independence. Applications: Maxima and minima of functions of two variables and three variables using method of Lagrange multipliers.",
+      "Multivariable Calculus (Integration)": "Evaluation of Double Integrals (Cartesian and polar coordinates), change of order of integration (only Cartesian form), Evaluation of Triple Integrals: Change of variables (Cartesian to polar) for double and (Cartesian to Spherical and Cylindrical polar coordinates) for triple integrals. Applications: Areas (by double integrals) and volumes (by double integrals and triple integrals)."
+    }
+  },
+  "CH102BS": {
+    "subject": "Engineering Chemistry  \nB",
+    "units": {
+      "Water and its treatment": "Introduction to hardness of water – Estimation of hardness of water by complexometric method and related numerical problems. Potable water and its specifications - Steps involved in the treatment of potable water - Disinfection of potable water by chlorination and break - point chlorination. Defluoridation - Determination of F- ion by ion- selective electrode method. Boiler troubles: Sludges, Scales and Caustic embrittlement. Internal treatment of Boiler feed water - Calgon conditioning - Phosphate conditioning - Colloidal conditioning, External treatment methods - Softening of water by ion- exchange processes. Desalination of water – Reverse osmosis.",
+      "Battery Chemistry & Corrosion": "Introduction - Classification of batteries- primary, secondary and reserve batteries with examples. Basic requirements for commercial batteries. Construction, working and applications of: Zn-air and Lithium ion battery, Applications of Li-ion battery to electrical vehicles. Fuel Cells- Differences between battery and a fuel cell, Construction and applications of Methanol Oxygen fuel cell and Solid oxide fuel cell. Solar cells - Introduction and applications of Solar cells. Corrosion: Causes and effects of corrosion – theories of chemical and electrochemical corrosion – mechanism of electrochemical corrosion, Types of corrosion: Galvanic, water-line and pitting corrosion. Factors affecting rate of corrosion, Corrosion control methods- Cathodic protection – Sacrificial anode and impressed current methods.",
+      "Polymeric materials": "Definition – Classification of polymers with examples – Types of polymerization – addition (free radical addition) and condensation polymerization with examples – Nylon 6:6, Terylene Plastics: Definition and characteristics- thermoplastic and thermosetting plastics, Preparation, Properties and engineering applications of PVC and Bakelite, Teflon, Fiber reinforced plastics (FRP). Rubbers: Natural rubber and its vulcanization. Elastomers: Characteristics –preparation – properties and applications of Buna-S, Butyl and Thiokol rubber. Conducting polymers: Characteristics and Classification with examples-mechanism of conduction in trans-polyacetylene and applications of conducting polymers. Biodegradable polymers: Concept and advantages - Polylactic acid and poly vinyl alcohol and their applications.",
+      "Energy Sources": "Introduction, Calorific value of fuel – HCV, LCV- Dulongs formula. Classification- solid fuels: coal – analysis of coal – proximate and ultimate analysis and their significance. Liquid fuels – petroleum and its refining, cracking types – moving bed catalytic cracking. Knocking – octane and cetane rating, synthetic petrol - Fischer-Tropsch’s process; Gaseous fuels – composition and uses of natural gas, LPG and CNG, Biodiesel – Transesterification, advantages.",
+      "Engineering Materials": "Cement: Portland cement, its composition, setting and hardening. Smart materials and their engineering applications Shape memory materials- Poly L- Lactic acid. Thermoresponse materials- Polyacryl amides, Poly vinyl amides Lubricants: Classification of lubricants with examples-characteristics of a good lubricants - mechanism of lubrication (thick film, thin film and extreme pressure)- properties of lubricants: viscosity, cloud point, pour point, flash point and fire point."
+    }
+  },
+  "CS103ES": {
+    "subject": "Programming For Problem Solving \n B",
+    "units": {
+      "Introduction to Programming": "Compilers, compiling and executing a program. Representation of Algorithm - Algorithms for finding roots of a quadratic equations, finding minimum and maximum numbers of a given set, finding if a number is prime number Flowchart/Pseudocode with examples, Program design and structured programming Introduction to C Programming Language: variables (with data types and space requirements), Syntax and Logical Errors in compilation, object and executable code, Operators, expressions and precedence, Expression evaluation, Storage classes (auto, extern, static and register), type conversion, The main method and command line arguments Bitwise operations: Bitwise AND, OR, XOR and NOT operators Conditional Branching and Loops: Writing and evaluation of conditionals and consequent branching with if, if-else, switch-case, ternary operator, goto, Iteration with for, while, do- while loops I/O: Simple input and output with scanf and printf, formatted I/O, Introduction to stdin, stdout and stderr. Command line arguments",
+      "Arrays, Strings, Structures and Pointers": "Arrays: one and two dimensional arrays, creating, accessing and manipulating elements of arrays Strings: Introduction to strings, handling strings as array of characters, basic string functions available in C (strlen, strcat, strcpy, strstr etc.), arrays of strings Structures: Defining structures, initializing structures, unions, Array of structures Pointers: Idea of pointers, Defining pointers, Pointers to Arrays and Structures, Use of Pointers in self- referential structures, usage of self referential structures in linked list (no implementation) Enumeration data type",
+      "Preprocessor and File handling in C": "Preprocessor: Commonly used Preprocessor commands like include, define, undef, if, ifdef, ifndef Files: Text and Binary files, Creating and Reading and writing text and binary files, Appending data to existing files, Writing and reading structures using binary files, Random access using fseek, ftell and rewind functions.",
+      "Function and Dynamic Memory Allocation": "Functions: Designing structured programs, Declaring a function, Signature of a function, Parameters and return type of a function, passing parameters to functions, call by value, Passing arrays to functions, passing pointers to functions, idea of call by reference, Some C standard functions and libraries Recursion: Simple programs, such as Finding Factorial, Fibonacci series etc., Limitations of Recursive functions Dynamic memory allocation: Allocating and freeing memory, Allocating memory for arrays of different data types",
+      "Searching and Sorting": "Basic searching in an array of elements (linear and binary search techniques), Basic algorithms to sort array of elements (Bubble, Insertion and Selection sort algorithms), Basic concept of order of complexity through the example programs"
+    }
+  },
+  "EE104ES": {
+    "subject": "Basic Electrical Engineering \n \nB",
+    "units": {
+      "D.C. Circuits": "Electrical circuit elements (R, L and C), voltage and current sources, KVL&KCL, analysis of simple circuits with dc excitation. Superposition, Thevenin and Norton Theorems. Time-domain analysis of first-order RL and RC circuits.",
+      "A.C. Circuits": "Representation of sinusoidal waveforms, peak and rms values, phasor representation, real power, reactive power, apparent power, power factor, Analysis of single-phase ac circuits consisting of R, L, C, RL, RC, RLC combinations (series and parallel), resonance in series R-L-C circuit. Three-phase balanced circuits, voltage and current relations in star and delta connections.",
+      "Transformers": "Ideal and practical transformer, equivalent circuit, losses in transformers, regulation and efficiency. Auto-transformer and three-phase transformer connections.",
+      "Electrical Machines": "Construction and working principle of dc machine, performance characteristics of dc shunt machine. Generation of rotating magnetic field, Construction and working of a three-phase induction motor, Significance of torque-slip characteristics. Single-phase induction motor, Construction and working. Construction and working of synchronous generator.",
+      "Electrical Installations": "Components of LT Switchgear: Switch Fuse Unit (SFU), MCB, ELCB, MCCB, Types of Wires and Cables, Earthing. Types of Batteries, Important Characteristics for Batteries. Elementary calculations for energy consumption, power factor improvement and battery backup."
+    }
+  },
+  "ME105ES": {
+    "subject": "Computer Aided Engineering Graphics \n \nB",
+    "units": {
+      "Introduction to Engineering Graphics": "Principles of Engineering Graphics and their Significance, Scales – Plain & Diagonal, Conic Sections including the Rectangular Hyperbola – General method only. Cycloid, Epicycloid and Hypocycloid, Introduction to Computer aided drafting – views, commands and conics",
+      "Orthographic Projections": "Principles of Orthographic Projections – Conventions – Projections of Points and Lines, Projections of Plane regular geometric figures. Auxiliary Planes. Computer aided orthographic projections – points, lines and planes",
+      "Projections of Regular Solids": "Auxiliary Views - Sections or Sectional views of Right Regular Solids – Prism, Cylinder, Pyramid, Cone – Auxiliary views, Computer aided projections of solids – sectional views",
+      "Development of Surfaces of Right Regular Solids": "Prism, Cylinder, Pyramid and Cone, Development of surfaces using computer aided drafting",
+      "Isometric Projections": "Principles of Isometric Projection – Isometric Scale – Isometric Views – Conventions – Isometric Views of Lines, Plane Figures, Simple and Compound Solids – Isometric Projection of objects having non- isometric lines. Isometric Projection of Spherical Parts. Conversion of Isometric Views to Orthographic Views and Vice-versa –Conventions. Conversion of orthographic projection into isometric view using computer aided drafting."
+    }
+  },
+  "CS106ES": {
+    "subject": "Elements Of Computer Science And Engineering \n \nB",
+    "units": {
+      "Basics of a Computer": "Basics of a Computer  – Hardware, Software, Generations of computers. Hardware - functional units, Components of CPU, Memory – hierarchy, types of memory, Input and output devices. Software – systems software, application software, packages, frameworks, IDEs.",
+      "Software development": "Software development  – waterfall model, Agile, Types of computer languages – Programming, markup, scripting Program Development – steps in program development, flowcharts, algorithms, data structures – definition, types of data structures",
+      "Operating systems and Database Management Systems": "Operating systems:  Functions of operating systems, types of operating systems, Device & Resource management. Database Management Systems : Data models, RDBMS, SQL, Database Transactions, data centers, cloud services",
+      "Computer Networks and World Wide Web": "Computer Networks:  Advantages of computer networks, LAN, WAN, MAN, internet, WiFi, sensor networks, vehicular networks, 5G communication. World Wide Web – Basics, role of HTML, CSS, XML, Tools for web designing, Social media, Online social networks. Security – information security, cyber security, cyber laws",
+      "Autonomous Systems and Cloud Basics": "Autonomous Systems:  IoT, Robotics, Drones, Artificial Intelligence – Learning, Game Development, natural language processing, image and video processing. Cloud Basics"
+    }
+  },
+  "CH107BS": {
+    "subject": "Engineering Chemistry Laboratory \nB",
+    "units": {
+      "Volumetric Analysis": "Estimation of Hardness of water by EDTA Complexometry method.",
+      "Conductometry": "Estimation of the concentration of an acid by Conductometry.",
+      "Potentiometry": "Estimation of the amount of Fe+2 by Potentiomentry.",
+      "pH Metry": "Determination of an acid concentration using pH meter.",
+      "Preparations": "Preparation of Bakelite. Preparation Nylon – 6.",
+      "Lubricants": "Estimation of acid value of given lubricant oil. Estimation of Viscosity of lubricant oil using Ostwald’s Viscometer.",
+      "Corrosion": "Determination of rate of corrosion of mild steel in the presence and absence of inhibitor.",
+      "Virtual lab experiments": "Construction of Fuel cell and its working. Smart materials for Biomedical applications. Batteries for electrical vehicles. Functioning of solar cell and its applications."
+    }
+  },
+  "CS108ES": {
+    "subject": "Programming For Problem Solving Laboratory \n \n B",
+    "units": {
+      "Course Objectives": "The students will learn the following: To work with an IDE to create, edit, compile, run and debug programs. To analyze the various steps in program development. To develop programs to solve basic problems by understanding basic concepts in C like operators, control statements etc. To develop modular, reusable and readable C Programs using the concepts like functions, arrays etc. To Write programs using the Dynamic Memory Allocation concept. To create, read from and write to text and binary files.",
+      "Course Outcomes": "The candidate is expected to be able to: formulate the algorithms for simple problems, translate given algorithms to a working and correct program, correct syntax errors as reported by the compilers, identify and correct logical errors encountered during execution, represent and manipulate data with arrays, strings and structures, use pointers of different types, create, read and write to and from simple text and binary files, modularize the code with functions so that they can be reused.",
+      "Practice sessions": "Write a simple program that prints the results of all the operators available in C (including pre/post increment, bitwise and/or/not, etc.). Read required operand values from standard input. Write a simple program that converts one given data type to another using auto conversion and casting. Take the values from standard input. Write a program for finding the max and min from the three numbers. Write the program for the simple, compound interest. Write a program that declares Class awarded for a given percentage of marks, where mark <40%= Failed, 40% to <60% = Second class, 60% to <70%=First class, >= 70% = Distinction. Read percentage from standard input. Write a program that prints a multiplication table for a given number and the number of rows in the table. Write a program that shows the binary equivalent of a given positive number between 0 to 255.",
+      "Expression Evaluation": "A building has 10 floors with a floor height of 3 meters each. A ball is dropped from the top of the building. Find the time taken by the ball to reach each floor. Write a C program, which takes two integer operands and one operator from the user, performs the operation and then prints the result. Write a program that finds if a given number is a prime number. Write a C program to find the sum of individual digits of a positive integer and test given number is palindrome. A Fibonacci sequence is defined as follows: the first and second terms in the sequence are 0 and 1. Subsequent terms are found by adding the preceding two terms in the sequence. Write a C program to generate the first n terms of the sequence. Write a C program to generate all the prime numbers between 1 and n, where n is a value supplied by the user. Write a C program to find the roots of a Quadratic equation. Write a C program to calculate the following, where x is a fractional value. Write a C program to read in two numbers, x and n, and then compute the sum of this geometric progression: 1+x+x^2+x^3+………….+x^n.",
+      "Arrays, Pointers and Functions": "Write a C program to find the minimum, maximum and average in an array of integers. Write a function to compute mean, variance, Standard Deviation, sorting of n elements in a single dimension array. Write a C program that uses functions to perform the following: Addition of Two Matrices, Multiplication of Two Matrices, Transpose of a matrix with memory dynamically allocated for the new matrix as row and column counts may not be the same. Write C programs that use both recursive and non-recursive functions, To find the factorial of a given integer, To find the GCD (greatest common divisor) of two given integers, To find x^n, Write a program for reading elements using a pointer into an array and display the values using the array, Write a program for display values reverse order from an array using a pointer, Write a program through a pointer variable to sum of n elements from an array.",
+      "Files": "Write a C program to display the contents of a file to standard output device. Write a C program which copies one file to another, replacing all lowercase characters with their uppercase equivalents. Write a C program to count the number of times a character occurs in a text file. The file name and the character are supplied as command line arguments. Write a C program that does the following: It should first create a binary file and store 10 integers, where the file name and 10 values are given in the command line. Now the program asks for an index and a value from the user and the value at that index should be changed to the new value in the file. The program should then read all 10 values and print them back.",
+      "Merging Files": "Write a C program to merge two files into a third file (i.e., the contents of the first file followed by those of the second are put in the third file).",
+      "Roman Numeral Conversion": "Write a C program to convert a Roman numeral ranging from I to L to its decimal equivalent. Write a C program that converts a number ranging from 1 to 50 to Roman equivalent.",
+      "String Operations": "Write a C program that uses functions to perform the following operations: To insert a sub-string into a given main string from a given position. To delete n Characters from a given position in a given string. Write a C program to determine if the given string is a palindrome or not. Write a C program that displays the position of a character ch in the string S or -1 if S doesn't contain ch. Write a C program to count the lines, words and characters in a given text.",
+      "Menu Driven Program": "Write a menu driven C program that allows a user to enter n numbers and then choose between finding the smallest, largest, sum, or average. The menu and all the choices are to be functions. Use a switch statement to determine what action to take. Display an error message if an invalid choice is entered.",
+      "Pyramid of Numbers": "Write a C program to construct a pyramid of numbers as specified.",
+      "Sorting and Searching": "Write C programs for linear search, binary search, Bubble sort, selection sort, insertion sort, and sorting array of names."
+    }
+  },
+  "EE109ES": {
+    "subject": "Basic Electrical Engineering Laboratory \n \nB",
+    "units": {
+      "Verification of KVL and KCL": "Verification of Kirchhoff's Voltage Law (KVL) and Kirchhoff's Current Law (KCL)",
+      "Verification of Thevenin’s and Norton’s theorem": "Verification of Thevenin's Theorem and Norton's Theorem",
+      "Transient Response of Series RL and RC circuits for DC excitation": "Studying the transient response of Series RL and RC circuits with DC excitation",
+      "Resonance in series RLC circuit": "Understanding resonance in series RLC circuit",
+      "Calculations and Verification of Impedance and Current of RL, RC and RLC series circuits": "Calculating and verifying impedance and current of RL, RC, and RLC series circuits",
+      "Measurement of Voltage, Current and Real Power in primary and Secondary Circuits of a Single-Phase Transformer": "Measuring voltage, current, and real power in primary and secondary circuits of a Single-Phase Transformer",
+      "Performance Characteristics of a DC Shunt Motor": "Analyzing the performance characteristics of a DC Shunt Motor",
+      "Torque-Speed Characteristics of a Three-phase Induction Motor": "Studying the torque-speed characteristics of a Three-phase Induction Motor",
+      "Verification of Superposition theorem": "Verification of Superposition Theorem",
+      "Three Phase Transformer: Verification of Relationship between Voltages and Currents (Star-Delta, Delta-Delta, Delta-star, Star-Star)": "Verifying the relationship between voltages and currents in different configurations of Three Phase Transformer",
+      "Load Test on Single Phase Transformer (Calculate Efficiency and Regulation)": "Conducting a load test on Single Phase Transformer to calculate efficiency and regulation",
+      "Measurement of Active and Reactive Power in a balanced Three-phase circuit": "Measuring active and reactive power in a balanced Three-phase circuit",
+      "No-Load Characteristics of a Three-phase Alternator": "Studying the no-load characteristics of a Three-phase Alternator"
+    }
+  },
+  "MA201BS": {
+    "subject": "Ordinary Differential Equations And Vector Calculus \n \nB",
+    "units": {
+      "First Order ODE": "Exact differential equations, Equations reducible to exact differential equations, linear and Bernoulli’s equations, Orthogonal Trajectories (only in Cartesian Coordinates). Applications: Newton’s law of cooling, Law of natural growth and decay.",
+      "Ordinary Differential Equations of Higher Order": "Second order linear differential equations with constant coefficients: Non-Homogeneous terms of the type 𝑒௔௫,sin𝑎𝑥,cos𝑎𝑥, polynomials in 𝑥, 𝑒௔௫𝑉(𝑥) and 𝑥 𝑉(𝑥), method of variation of parameters, Equations reducible to linear ODE with constant coefficients: Legendre’s equation, Cauchy-Euler equation. Applications: Electric Circuits",
+      "Laplace transforms": "Laplace Transforms: Laplace Transform of standard functions, First shifting theorem, Second shifting theorem, Unit step function, Dirac delta function, Laplace transforms of functions when they are multiplied and divided by ‘t’, Laplace transforms of derivatives and integrals of function, Evaluation of integrals by Laplace transforms, Laplace transform of periodic functions, Inverse Laplace transform by different methods, convolution theorem (without proof). Applications: solving Initial value problems by Laplace Transform method.",
+      "Vector Differentiation": "Vector point functions and scalar point functions, Gradient, Divergence and Curl, Directional derivatives, Tangent plane and normal line, Vector Identities, Scalar potential functions, Solenoidal and Irrotational vectors.",
+      "Vector Integration": "Line, Surface and Volume Integrals, Theorems of Green, Gauss and Stokes (without proofs) and their applications."
+    }
+  },
+  "PH202BS": {
+    "subject": "Applied Physics \nB",
+    "units": {
+      "QUANTUM PHYSICS AND SOLIDS": "Quantum Mechanics: Introduction to quantum physics, blackbody radiation – Stefan-Boltzmann’s law, Wein’s and Rayleigh-Jean’s law, Planck’s radiation law - photoelectric effect - Davisson and Germer experiment –Heisenberg uncertainty principle - Born interpretation of the wave function – time independent Schrodinger wave equation - particle in one dimensional potential box. Solids: Symmetry in solids, free electron theory (Drude & Lorentz, Sommerfeld) - Fermi -Dirac distribution - Bloch’s theorem -Kronig-Penney model – E-K diagram- effective mass of electron-origin of energy bands- classification of solids.",
+      "SEMICONDUCTORS AND DEVICES": "Intrinsic and extrinsic semiconductors – Hall effect - direct and indirect band gap semiconductors - construction, principle of operation and characteristics of P-N Junction diode, Zener diode and bipolar junction transistor (BJT)–LED, PIN diode, avalanche photo diode (APD) and solar cells, their structure, materials, working principle and characteristics.",
+      "DIELECTRIC, MAGNETIC AND ENERGY MATERIALS": "Dielectric Materials: Basic definitions- types of polarizations (qualitative) - ferroelectric, piezoelectric, and pyroelectric materials – applications – liquid crystal displays (LCD) and crystal oscillators. Magnetic Materials: Hysteresis - soft and hard magnetic materials - magnetostriction, magnetoresistance - applications - bubble memory devices, magnetic field sensors and multiferroics. Energy Materials: Conductivity of liquid and solid electrolytes- superionic conductors - materials and electrolytes for super capacitors - rechargeable ion batteries, solid fuel cells.",
+      "NANOTECHNOLOGY": "Nanoscale, quantum confinement, surface to volume ratio, bottom-up fabrication: sol-gel, precipitation, combustion methods – top-down fabrication: ball milling - physical vapor deposition (PVD) - chemical vapor deposition (CVD) - characterization techniques - XRD, SEM &TEM - applications of nanomaterials.",
+      "LASER AND FIBER OPTICS": "Lasers: Laser beam characteristics-three quantum processes-Einstein coefficients and their relations- lasing action - pumping methods- ruby laser, He-Ne laser , CO 2 laser, Argon ion Laser, Nd:YAG laser- semiconductor laser-applications of laser. Fiber Optics: Introduction to optical fiber- advantages of optical Fibers - total internal reflection- construction of optical fiber - acceptance angle - numerical aperture- classification of optical fibers- losses in optical fiber - optical fiber for communication system - applications."
+    }
+  },
+  "ME203ES": {
+    "subject": "Engineering Workshop \nB",
+    "units": {
+      "Study of Hand Operated Power Tools": "Different hand operated power tools, uses and their demonstration.",
+      "Basic Working Knowledge for Engineering Products": "Gain basic working knowledge required for the production of various engineering products.",
+      "Hands-on Experience with Engineering Materials and Tools": "Provide hands-on experience about use of different engineering materials, tools, equipments and processes common in the engineering field.",
+      "Attitude, Teamwork, Precision, and Safety": "Develop a right attitude, team working, precision and safety at work place.",
+      "Construction, Function, and Application of Tools and Equipment": "Explain the construction, function, use and application of different working tools, equipment and machines.",
+      "Study of Carpentry Joints": "Study commonly used carpentry joints.",
+      "Practical Exposure to Welding and Joining Processes": "Have practical exposure to various welding and joining processes.",
+      "Marking Out Tools and Measuring Equipment": "Identify and use marking out tools, hand tools, measuring equipment and work to prescribed tolerances."
+    }
+  },
+  "EN204HS": {
+    "subject": "English For Skill Enhancement \n \nB",
+    "units": {
+      "Chapter entitled ‘ Toasted English ’ by R.K.Narayan from “English: Language, Context and Culture” published by Orient BlackSwan, Hyderabad.": "Vocabulary : The Concept of Word Formation -The Use of Prefixes and Suffixes - Acquaintance with Prefixes and Suffixes from Foreign Languages to form Derivatives - Synonyms and Antonyms Grammar: Identifying Common Errors in Writing with Reference to Articles and Prepositions. Reading: Reading and Its Importance- Techniques for Effective Reading. Writing: Sentence Structures -Use of Phrases and Clauses in Sentences- Importance of Proper Punctuation- Techniques for Writing precisely – Paragraph Writing – Types, Structures and Features of a Paragraph - Creating Coherence-Organizing Principles of Paragraphs in Documents.",
+      "Chapter entitled ‘Appro JRD’ by Sudha Murthy from “English: Language, Context and Culture” published by Orient BlackSwan, Hyderabad.": "Vocabulary: Words Often Misspelt - Homophones, Homonyms and Homographs Grammar: Identifying Common Errors in Writing with Reference to Noun-pronoun Agreement and Subject-verb Agreement. Reading: Sub-Skills of Reading – Skimming and Scanning – Exercises for Practice Writing: Nature and Style of Writing- Defining /Describing People, Objects, Places and Events – Classifying- Providing Examples or Evidence."
+    }
+  },
+  "EC205ES": {
+    "subject": "Electronic Devices And Circuits \n \nB",
+    "units": {
+      "Diodes": "Diode - Static and Dynamic resistances, Equivalent circuit, Diffusion and Transition Capacitances, V-I Characteristics, Diode as a switch- switching times.",
+      "Diode Applications": "Rectifier - Half Wave Rectifier, Full Wave Rectifier, Bridge Rectifier, Rectifiers with Capacitive and Inductive Filters, Clippers-Clipping at two independent levels, Clamper-Clamping Circuit Theorem, Clamping Operation, Types of Clampers.",
+      "Bipolar Junction Transistor (BJT)": "Principle of Operation, Common Emitter, Common Base and Common Collector Configurations, Transistor as a switch, switching times.",
+      "Junction Field Effect Transistor (FET)": "Construction, Principle of Operation, Pinch-Off Voltage, Volt-Ampere Characteristic, Comparison of BJT and FET, FET as Voltage Variable Resistor, MOSFET, MOSTET as a capacitor.",
+      "Special Purpose Devices": "Zener Diode - Characteristics, Zener diode as Voltage Regulator, Principle of Operation - SCR, Tunnel diode, UJT, Varactor Diode, Photo diode, Solar cell, LED, Schottky diode."
+    }
+  },
+  "CS206ES": {
+    "subject": "Python Programming Laboratory \nB",
+    "units": {
+      "Introduction to Python": "Installing and running the Python interpreter, using Python as a calculator, handling compound interest calculations and distance calculations, reading and printing personal details",
+      "Control Structures and Loops": "Printing patterns using loops, checking input types, printing Fibonacci sequence, finding prime numbers in an interval",
+      "Arrays and Functions": "Converting lists and tuples into arrays, finding common values between arrays, implementing functions for greatest common divisor and palindrome, checking list sorting and duplicates",
+      "String Manipulation": "Adding commas between characters, removing words from a string, replacing letters in a sentence, generating binary strings recursively",
+      "Matrix Operations and Modules": "Defining and performing operations on matrices, creating modules with geometrical shapes, exception handling",
+      "Object-Oriented Programming": "Drawing shapes on canvas, demonstrating Method Resolution Order, validating phone numbers and email IDs",
+      "File Handling": "Merging file contents, checking for words in a file, finding word with most occurrences, analyzing file contents",
+      "Advanced Python Concepts": "Exploring numpy, plotpy, and scipy, implementing digital logic gates and adders, creating a GUI window wizard",
+      "Learning Python": "Mark Lutz, O'reilly",
+      "Reference Books": "1. Python for Data Science, Dr. Mohd. Abdul Hameed, Wiley Publications - 1st Ed. 2021. 2. Python Programming: A Modern Approach, Vamsi Kurama, Pearson 3. Python Programming A Modular Approach with Graphics, Database, Mobile, and Web Applications, Sheetal Taneja, Naveen Kumar, Pearson 4. Programming with Python, A User’s Book, Michael Dawson, Cengage Learning, India Edition 5. Think Python, Allen Downey, Green Tea Press 6. Core Python Programming, W. Chun, Pearson 7. Introduction to Python, Kenneth A. Lambert, Cengage"
+    }
+  },
+  "PH207BS": {
+    "subject": "Applied Physics Laboratory \n \nB",
+    "units": {
+      "Capable of handling instruments related to the Hall effect and photoelectric effect experiments and their measurements": "The objectives of this course for the student to",
+      "Understand the characteristics of various devices such as PN junction diode, Zener diode, BJT, LED, solar cell, lasers and optical fiber and measurement of energy gap and resistivity of semiconductor materials": "The objectives of this course for the student to",
+      "Able to measure the characteristics of dielectric constant of a given material": "The objectives of this course for the student to",
+      "Study the behavior of B-H curve of ferromagnetic materials": "The objectives of this course for the student to",
+      "Understanding the method of least squares fitting": "The objectives of this course for the student to"
+    }
+  },
+  "EN208HS": {
+    "subject": "English Language And Communication Skills Laboratory \n \nB",
+    "units": {
+      "CALL Lab": "Listening Skill- Its importance – Purpose- Process- Types- Barriers- Effective Listening. Introduction to Phonetics – Speech Sounds – Vowels and Consonants – Minimal Pairs- Consonant Clusters- Past Tense Marker and Plural Marker- Testing Exercises",
+      "ICS Lab": "Spoken vs. Written language- Formal and Informal English. Ice-Breaking Activity and JAM Session- Situational Dialogues – Greetings – Taking Leave – Introducing Oneself and Others. Structure of Syllables – Word Stress– Weak Forms and Strong Forms – Stress pattern in sentences – Intonation. Features of Good Conversation – Strategies for Effective Communication. Descriptions- Narrations- Giving Directions and Guidelines – Blog Writing. Listening for General Details. Public Speaking – Exposure to Structured Talks - Non-verbal Communication- Presentation Skills. Listening for Specific Details. Group Discussion",
+      "Grammar Made Easy by Darling Kindersley": "Grammar concepts and exercises",
+      "Punctuation Made Easy by Darling Kindersley": "Punctuation rules and practice",
+      "Oxford Advanced Learner’s Compass, 10th Edition": "Advanced vocabulary and usage",
+      "English in Mind (Series 1-4), Herbert Puchta and Jeff Stranks with Meredith Levy, Cambridge": "Integrated language skills practice",
+      "English Pronunciation in Use (Elementary, Intermediate, Advanced) Cambridge University Press": "Improving pronunciation at different levels",
+      "English Vocabulary in Use (Elementary, Intermediate, Advanced) Cambridge University Press": "Expanding vocabulary at different levels",
+      "TOEFL & GRE (KAPLAN, AARCO & BARRONS, USA, Cracking GRE by CLIFFS)": "Preparation for TOEFL and GRE exams",
+      "Digital All": "Utilizing digital resources for language learning",
+      "Orell Digital Language Lab (Licensed Version)": "Practical language lab activities"
+    }
+  },
+  "CS209ES": {
+    "subject": "It Workshop \nB",
+    "units": {
+      "PC Hardware": "Identify the peripherals of a computer, components in a CPU and its functions. Draw the block diagram of the CPU along with the configuration of each peripheral and submit to your instructor. Every student should disassemble and assemble the PC back to working condition. Lab instructors should verify the work and follow it up with a Viva. Also students need to go through the video which shows the process of assembling a PC. A video would be given as part of the course content. Every student should individually install MS windows on the personal computer. Lab instructor should verify the installation and follow it up with a Viva. Every student should install Linux on the computer. This computer should have windows installed. The system should be configured as dual boot with both Windows and Linux. Lab instructors should verify the installation and follow it up with a Viva",
+      "Internet & World Wide Web": "Orientation & Connectivity Boot Camp: Students should get connected to their Local Area Network and access the Internet. In the process they configure the TCP/IP setting. Finally students should demonstrate, to the instructor, how to access the websites and email. If there is no internet connectivity preparations need to be made by the instructors to simulate the WWW on the LAN. Web Browsers, Surfing the Web: Students customize their web browsers with the LAN proxy settings, bookmarks, search toolbars and pop up blockers. Also, plug-ins like Macromedia Flash and JRE for applets should be configured. Search Engines & Netiquette: Students should know what search engines are and how to use the search engines. A few topics would be given to the students for which they need to search on Google. This should be demonstrated to the instructors by the student. Cyber Hygiene: Students would be exposed to the various threats on the internet and would be asked to configure their computer to be safe on the internet. They need to customize their browsers to block pop ups, block active x downloads to avoid viruses and/or worms.",
+      "LaTeX and WORD": "Word Orientation : The mentor needs to give an overview of LaTeX and Microsoft (MS) office or equivalent (FOSS) tool word: Importance of LaTeX and MS office or equivalent (FOSS) tool Word as word Processors, Details of the four tasks and features that would be covered in each, Using LaTeX and word – Accessing, overview of toolbars, saving files, Using help and resources, rulers, format painter in word. Using LaTeX and Word to create a project certificate. Features to be covered:- Formatting Fonts in word, Drop Cap in word, Applying Text effects, Using Character Spacing, Borders and Colors, Inserting Header and Footer, Using Date and Time option in both LaTeX and Word. Creating project abstract Features to be covered:-Formatting Styles, Inserting table, Bullets and Numbering, Changing Text Direction, Cell alignment, Footnote, Hyperlink, Symbols, Spell Check, Track Changes. Creating a Newsletter : Features to be covered:- Table of Content, Newspaper columns, Images from files and clipart, Drawing toolbar and Word Art, Formatting Images, Textboxes, Paragraphs and Mail Merge in word.",
+      "Excel": "Excel Orientation: The mentor needs to tell the importance of MS office or equivalent (FOSS) tool Excel as a Spreadsheet tool, give the details of the four tasks and features that would be covered in each. Using Excel – Accessing, overview of toolbars, saving excel files, Using help and resources. Creating a Scheduler - Features to be covered: Gridlines, Format Cells, Summation, auto fill, Formatting Text. Calculating GPA - .Features to be covered:- Cell Referencing, Formulae in excel – average, std. deviation, Charts, Renaming and Inserting worksheets, Hyper linking, Count function, LOOKUP/VLOOKUP. Split cells, freeze panes, group and outline, Sorting, Boolean and logical operators, Conditional formatting",
+      "Powerpoint": "Students will be working on basic power point utilities and tools which help them create basic powerpoint presentations. PPT Orientation, Slide Layouts, Inserting Text, Word Art, Formatting Text, Bullets and Numbering, Auto Shapes, Lines and Arrows in PowerPoint. Interactive presentations - Hyperlinks, Inserting –Images, Clip Art, Audio, Video, Objects, Tables and Charts. Master Layouts (slide, template, and notes), Types of views (basic, presentation, slide slotter, notes etc), and Inserting – Background, textures, Design Templates, Hidden slides.",
+      "Introduction to IT Workshop": "Introduction to computer hardware and software, Basics of operating systems",
+      "MS Word": "Introduction to MS Word, Formatting text and paragraphs, Working with tables and images",
+      "MS Excel": "Introduction to MS Excel, Formulas and functions, Data analysis and visualization",
+      "MS PowerPoint": "Introduction to MS PowerPoint, Creating presentations, Adding multimedia elements"
+    }
+  },
+  "MC210": {
+    "subject": "Environmental Science \nB",
+    "units": {
+      "Ecosystems": "Definition, Scope, and Importance of ecosystem. Classification, structure, and function of an ecosystem, Food chains, food webs, and ecological pyramids. Flow of energy, Biogeochemical cycles, Bioaccumulation, Biomagnification, ecosystem value, services and carrying capacity, Field visits.",
+      "Natural Resources": "Classification of Resources: Living and Non-Living resources, water resources: use and overutilization of surface and ground water, floods and droughts, Dams: benefits and problems. Mineral resources: use and exploitation, environmental effects of extracting and using mineral resources, Land resources: Forest resources, Energy resources: growing energy needs, renewable and non-renewable energy sources, use of alternate energy source, case studies.",
+      "Biodiversity and Biotic Resources": "Introduction, Definition, genetic, species and ecosystem diversity. Value of biodiversity; consumptive use, productive use, social, ethical, aesthetic and optional values. India as a mega diversity nation, Hot spots of biodiversity. Field visit. Threats to biodiversity: habitat loss, poaching of wildlife, man-wildlife conflicts; conservation of biodiversity: In-Situ and Ex-situ conservation. National Biodiversity act.",
+      "Environmental Pollution and Control Technologies": "Environmental Pollution: Classification of pollution, Air Pollution: Primary and secondary pollutants, Automobile and Industrial pollution, Ambient air quality standards. Water pollution: Sources and types of pollution, drinking water quality standards. Soil Pollution: Sources and types, Impacts of modern agriculture, degradation of soil. Noise Pollution: Sources and Health hazards, standards, Solid waste: Municipal Solid Waste management, composition and characteristics of e-Waste and its management. Pollution control technologies: Wastewater Treatment methods: Primary, secondary and Tertiary. Overview of air pollution control technologies, Concepts of bioremediation. Global Environmental Issues and Global Efforts: Climate change and impacts on human environment. Ozone depletion and Ozone depleting substances (ODS). Deforestation and desertification. International conventions / Protocols: Earth summit, Kyoto protocol, and Montréal Protocol. NAPCC-GoI Initiatives.",
+      "Environmental Policy, Legislation & EIA": "Environmental Protection act, Legal aspects Air Act- 1981, Water Act, Forest Act, Wild life Act, Municipal solid waste management and handling rules, biomedical waste management and handling rules, hazardous waste management and handling rules. EIA: EIA structure, methods of baseline data acquisition. Overview on Impacts of air, water, biological and Socio-economical aspects. Strategies for risk assessment, Concepts of Environmental Management Plan (EMP). Towards Sustainable Future: Concept of Sustainable Development Goals, Population and its explosion, Crazy Consumerism, Environmental Education, Urban Sprawl, Human health, Environmental Ethics, Concept of Green Building, Ecological Foot Print, Life Cycle assessment (LCA), Low carbon life style."
+    }
+  },
+  "CS301PC": {
+    "subject": "Digital Electronics  \n \nB",
+    "units": {
+      "BOOLEAN ALGEBRA AND LOGIC GATES": "Digital Systems, Binary Numbers, Number base conversions, Octal and Hexadecimal Numbers, complements, Signed binary numbers, Binary codes, Binary Storage and Registers, Binary logic. Basic Definitions, Axiomatic definition of Boolean Algebra, Basic theorems and properties of Boolean algebra, Boolean functions, canonical and standard forms, other logic operations, Digital logic gates.",
+      "GATE – LEVEL MINIMIZATION": "The map method, Four-variable map, Five-Variable map, product of sums simplification Don’t-care conditions, NAND and NOR implementation other Two-level implementations, Exclusive – Or function.",
+      "COMBINATIONAL LOGIC": "Combinational Circuits, Analysis procedure Design procedure, Binary Adder-Subtractor Decimal Adder, Binary multiplier, magnitude comparator, Decoders, Encoders, Multiplexers, HDL for combinational circuits.",
+      "SEQUENTIAL LOGIC": "Sequential circuits, latches, Flip-Flops Analysis of clocked sequential circuits, state Reduction and Assignment, Design Procedure . Registers, shift Registers, Ripple counters, synchronous counters, other counters.",
+      "MEMORIES AND ASYNCHRONOUS SEQUENTIAL LOGIC": "Introduction, Random-Access Memory, Memory Decoding, Error Detection and correction Read-only memory, Programmable logic Array programmable Array logic, Sequential Programmable Devices. Introduction, Analysis Procedure, Circuits with Latches, Design Procedure, Reduction of state and Flow Tables, Race-Free state Assignment Hazards, Design Example."
+    }
+  },
+  "CS302PC": {
+    "subject": "Data Structures \nB",
+    "units": {
+      "Introduction to Data Structures, abstract data types, Linear list": "singly linked list implementation, insertion, deletion and searching operations on linear list, Stacks- Operations, array and linked representations of stacks, stack applications, Queues- operations, array and linked representations.",
+      "Dictionaries": "linear list representation, skip list representation, operations - insertion, deletion and searching. Hash Table Representation: hash functions, collision resolution-separate chaining, open addressing- linear probing, quadratic probing, double hashing, rehashing, extendible hashing.",
+      "Search Trees": "Binary Search Trees, Definition, Implementation, Operations- Searching, Insertion and Deletion, B- Trees, B+ Trees, AVL Trees, Definition, Height of an AVL Tree, Operations – Insertion, Deletion and Searching, Red –Black, Splay Trees.",
+      "Graphs": "Graph Implementation Methods. Graph Traversal Methods. Sorting: Quick Sort, Heap Sort, External Sorting- Model for external sorting, Merge Sort.",
+      "Pattern Matching and Tries": "Pattern matching algorithms-Brute force, the Boyer –Moore algorithm, the Knuth-Morris-Pratt algorithm, Standard Tries, Compressed Tries, Suffix tries."
+    }
+  },
+  "CS303PC": {
+    "subject": "Computer Oriented Statistical Methods \nB",
+    "units": {
+      "Probability": "Sample Space, Events, Counting Sample Points, Probability of an Event, Additive Rules, Conditional Probability, Independence, and the Product Rule, Baye’s Rule, Random Variables and Probability Distributions: Concept of a Random Variable, Discrete Probability Distributions, Continuous Probability Distributions.",
+      "Expectation and discrete distributions": "Mean of a Random Variable, Variance and Covariance of Random Variables, Means and Variances of Linear Combinations of Random Variables, Chebyshev’s Theorem. Discrete Probability Distributions: Binomial Distribution, Poisson distribution.",
+      "Continuous and Sampling Distributions": "Uniform Distribution, Normal Distribution, Areas under the Normal Curve, Applications of the Normal Distribution, Normal Approximation to the Binomial Distributions. Fundamental Sampling Distributions: Random Sampling, Some Important Statistics, Sampling Distributions, Sampling Distribution of Means and the Central Limit Theorem, t - Distribution, F- Distribution.",
+      "Sample Estimation & Tests of Hypotheses": "Introduction, Statistical Inference, Classical Methods of Estimation, Single Sample: Estimating the mean, standard error of a point estimate, prediction interval. Two sample: Estimating the difference between two means, Single sample: Estimating a proportion, Two samples: Estimating the difference between two proportions, Two samples: Estimating the ratio of two variances. Statistical Hypotheses: General Concepts, Testing a Statistical Hypothesis, Single sample: Tests concerning a single mean, Two samples: tests on two means, One sample: test on a single proportion. Two samples: tests on two proportions, Two- sample tests concerning variances.",
+      "Stochastic Processes and Markov Chains": "Introduction to Stochastic processes- Markov process. Transition Probability, Transition Probability Matrix, First order and Higher order Markov process, n-step transition probabilities, Markov chain, Steady state condition, Markov analysis."
+    }
+  },
+  "CS304PC": {
+    "subject": "Computer Organization And Architecture \n \nB",
+    "units": {
+      "Digital Computers": "Introduction, Block diagram of Digital Computer, Definition of Computer Organization, Computer Design and Computer Architecture. Register Transfer Language and Micro operations: Register Transfer language, Register Transfer, Bus and memory transfers, Arithmetic Micro operations, logic micro operations, shift micro operations, Arithmetic logic shift unit. Basic Computer Organization and Design: Instruction codes, Computer Registers Computer instructions, Timing and Control, Instruction cycle, Memory Reference Instructions, Input – Output and Interrupt.",
+      "Microprogrammed Control and Central Processing Unit": "Control memory, Address sequencing, micro program example, design of control unit. Central Processing Unit: General Register Organization, Instruction Formats, Addressing modes, Data Transfer and Manipulation, Program Control.",
+      "Data Representation and Computer Arithmetic": "Data types, Complements, Fixed Point Representation, Floating Point Representation. Computer Arithmetic: Addition and subtraction, multiplication Algorithms, Division Algorithms, Floating – point Arithmetic operations. Decimal Arithmetic unit, Decimal Arithmetic operations.",
+      "Input-Output Organization and Memory Organization": "Input-Output Interface, Asynchronous data transfer, Modes of Transfer, Priority Interrupt Direct memory Access. Memory Organization: Memory Hierarchy, Main Memory, Auxiliary memory, Associate Memory, Cache Memory.",
+      "Reduced Instruction Set Computer, Pipeline and Vector Processing, Multi Processors": "Reduced Instruction Set Computer: CISC Characteristics, RISC Characteristics. Pipeline and Vector Processing: Parallel Processing, Pipelining, Arithmetic Pipeline, Instruction Pipeline, RISC Pipeline, Vector Processing, Array Processor. Multi Processors: Characteristics of Multiprocessors, Interconnection Structures, Interprocessor arbitration, Interprocessor communication and synchronization, Cache Coherence."
+    }
+  },
+  "CS305PC": {
+    "subject": "Object Oriented Programming Through Java \n \nB",
+    "units": {
+      "Object oriented thinking and Java Basics": "Object oriented thinking and Java Basics- Need for oop paradigm, summary of oop concepts, coping with complexity, abstraction mechanisms. A way of viewing world – Agents, responsibility, messages, methods, History of Java, Java buzzwords, data types, variables, scope and lifetime of variables, arrays, operators, expressions, control statements, type conversion and casting, simple java program, concepts of classes, objects, constructors, methods, access control, this keyword, garbage collection, overloading methods and constructors, method binding, inheritance, overriding and exceptions, parameter passing, recursion, nested and inner classes, exploring string class.",
+      "Inheritance, Packages and Interfaces": "Inheritance, Packages and Interfaces – Hierarchical abstractions, Base class object, subclass, subtype, substitutability, forms of inheritance specialization, specification, construction, extension, limitation, combination, benefits of inheritance, costs of inheritance. Member access rules, super uses, using final with inheritance, polymorphism- method overriding, abstract classes, the Object class. Defining, Creating and Accessing a Package, Understanding CLASSPATH, importing packages, differences between classes and interfaces, defining an interface, implementing interface, applying interfaces, variables in interface and extending interfaces. Exploring java.io.",
+      "Exception handling and Multithreading": "Exception handling and Multithreading-- Concepts of exception handling, benefits of exception handling, Termination or resumptive models, exception hierarchy, usage of try, catch, throw, throws and finally, built in exceptions, creating own exception subclasses. String handling, Exploring java.util. Differences between multithreading and multitasking, thread life cycle, creating threads, thread priorities, synchronizing threads, inter thread communication, thread groups, daemon threads. Enumerations, autoboxing, annotations, generics.",
+      "Event Handling": "Event Handling: Events, Event sources, Event classes, Event Listeners, Delegation event model, handling mouse and keyboard events, Adapter classes. The AWT class hierarchy, user interface components- labels, button, canvas, scrollbars, text components, check box, checkbox groups, choices, lists panels – scrollpane, dialogs, menubar, graphics, layout manager – layout manager types – border, grid, flow, card and grid bag.",
+      "Applets": "Applets – Concepts of Applets, differences between applets and applications, life cycle of an applet, types of applets, creating applets, passing parameters to applets. Swing – Introduction, limitations of AWT, MVC architecture, components, containers, exploring swing- JApplet, JFrame and JComponent, Icons and Labels, text fields, buttons – The JButton class, Check boxes, Radio buttons, Combo boxes, Tabbed Panes, Scroll Panes, Trees, and Tables."
+    }
+  },
+  "CS306PC": {
+    "subject": "Data Structures Lab \nB",
+    "units": {
+      "Introduction to C Programming": "Various concepts of C programming language",
+      "Searching and Sorting Algorithms": "Introduction to searching and sorting algorithms",
+      "Data Structures - Stacks and Queues": "Understanding of data structures such as stacks and queues",
+      "Singly Linked List Operations": "Creation, Insertion, Deletion, Traversal",
+      "Doubly Linked List Operations": "Creation, Insertion, Deletion, Traversal",
+      "Circular Linked List Operations": "Creation, Insertion, Deletion, Traversal",
+      "Stack Implementation": "Using Arrays and Pointers",
+      "Queue Implementation": "Using Arrays and Pointers",
+      "Sorting Methods": "Quick sort, Heap sort, Merge sort",
+      "Tree Traversal Methods": "Recursive and Non-Recursive",
+      "Binary Search Trees and Other Trees": "Binary Search tree, B Trees, B+ Trees, AVL trees, Red - Black trees",
+      "Graph Traversal Methods": "Implementation of graph traversal methods",
+      "Pattern Matching Algorithms": "Boyer-Moore, Knuth-Morris-Pratt"
+    }
+  },
+  "CS307PC": {
+    "subject": "Object Oriented Programming Through Java Lab \n \nB",
+    "units": {
+      "Abstract Classes and Java Collection Framework": "Writing programs using abstract classes and solving real-world problems using the Java collection framework.",
+      "Multithreading and GUI Programming": "Writing multithreaded programs and GUI programs using swing controls in Java.",
+      "Java Compiler and Eclipse Platform": "Introducing Java compiler and Eclipse platform, imparting hands-on experience with Java programming."
+    }
+  },
+  "CS308PC": {
+    "subject": "Data Visualization - R Programming",
+    "units": {
+      "Course Objectives": "Effective use of Business Intelligence (BI) technology (Tableau) to apply data visualization, To discern patterns and relationships in the data, To build Dashboard applications, To communicate the results clearly and concisely, To be able to work with different formats of data sets.",
+      "Course Outcomes": "Understand How to import data into Tableau, Understand Tableau concepts of Dimensions and Measures, Develop Programs and understand how to map Visual Layouts and Graphical Properties, Create a Dashboard that links multiple visualizations, Use graphical user interfaces to create Frames for providing solutions to real world problems.",
+      "Lab Problems": "Understanding Data, What is data, where to find data, Foundations for building Data Visualizations, Creating Your First visualization?, Getting started with Tableau Software using Data file formats, connecting your Data to Tableau, creating basic charts(line, bar charts, Tree maps),Using the Show me panel, Tableau Calculations, Overview of SUM, AVR, and Aggregate features, Creating custom calculations and fields, Applying new data calculations to your visualizations, Formatting Visualizations, Formatting Tools and Menus, Formatting specific parts of the view, Editing and Formatting Axes, Manipulating Data in Tableau data, Pivoting Tableau data, Structuring your data, Sorting and filtering Tableau data, Pivoting Tableau data, Advanced Visualization Tools: Using Filters, Using the Detail panel, using the Size panels, customizing filters, Using and Customizing tooltips, Formatting your data with colors, Creating Dashboards & Storytelling, creating your first dashboard and Story, Design for different displays, adding interactivity to your Dashboard, Distributing & Publishing your Visualization, Tableau file types, publishing to Tableau Online, Sharing your visualizations, printing, and Exporting, Creating custom charts, cyclical data and circular area charts, Dual Axis charts.",
+      "REFERENCE BOOKS": "1. Microsoft Power BI cookbook, Brett Powell, 2nd edition., 2. R Programming for Data Science by Roger D. Peng (References), 3. The Art of R Programming by Norman Matloff Cengage Learning India."
+    }
+  },
+  "MC309": {
+    "subject": "Gender Sensitization Lab \n \nB",
+    "units": {
+      "UNDERSTANDING GENDER": "Introduction: Definition of Gender-Basic Gender Concepts and Terminology-Exploring Attitudes towards Gender-Construction of Gender -Socialization: Making Women, Making Men - Preparing for Womanhood. Growing up Male. First lessons in Caste.",
+      "GENDER ROLES AND RELATIONS": "Two or Many? -Struggles with Discrimination- Gender Roles and Relations-Types of Gender Roles- Gender Roles and Relationships Matrix- Missing Women-Sex Selection and Its Consequences- Declining Sex Ratio. Demographic Consequences-Gender Spectrum: Beyond the Binary",
+      "GENDER AND LABOUR": "Division and Valuation of Labour- Housework: The Invisible Labor- “My Mother doesn’t Work.” “Share the Load.”-Work: Its Politics and Economics -Fact and Fiction. Unrecognized and Unaccounted work. -Gender Development Issues-Gender, Governance and Sustainable Development-Gender and Human Rights-Gender and Mainstreaming",
+      "GENDER - BASED VIOLENCE": "The Concept of Violence- Types of Gender-based Violence-Gender-based Violence from a Human Rights Perspective- Sexual Harassment: Say No!-Sexual Harassment, not Eve-teasing- Coping with Everyday Harassment- Further Reading: “ Chupulu”. Domestic Violence: Speaking OutIs Home a Safe Place? -When Women Unite [Film]. Rebuilding Lives. Thinking about Sexual Violence Blaming the Victim-“I Fought for my Life….”",
+      "GENDER AND CULTURE": "Gender and Film-Gender and Electronic Media-Gender and Advertisement-Gender and Popular Literature- Gender Development Issues-Gender Issues-Gender Sensitive Language-Gender and Popular Literature - Just Relationships: Being Together as Equals Mary Kom and Onler. Love and Acid just do not Mix. Love Letters. Mothers and Fathers. Rosa Parks- The Brave Heart."
+    }
+  },
+  "CS401PC": {
+    "subject": "Discrete Mathematics \n \nB",
+    "units": {
+      "Mathematical logic": "Introduction, Statements and Notation, Connectives, Normal Forms, Theory of Inference for the Statement Calculus, The Predicate Calculus, Inference Theory of the Predicate Calculus.",
+      "Set theory": "Introduction, Basic Concepts of Set Theory, Representation of Discrete Structures, Relations and Ordering, Functions.",
+      "Algebraic Structures": "Introduction, Algebraic Systems, Semi groups and Monoids, Lattices as Partially Ordered Sets, Boolean Algebra.",
+      "Elementary Combinatorics": "Basics of Counting, Combinations and Permutations, Enumeration of Combinations and Permutations, Enumerating Combinations and Permutations with Repetitions, Enumerating Permutation with Constrained Repetitions, Binomial Coefficient, The Binomial and Multinomial Theorems, The Principle of Exclusion.",
+      "Graph Theory": "Basic Concepts, Isomorphism and Subgraphs, Trees and their Properties, Spanning Trees, Directed Trees, Binary Trees, Planar Graphs, Euler’s Formula, Multi-graphs and Euler Circuits, Hamiltonian Graphs, Chromatic Numbers, The Four-Color Problem."
+    }
+  },
+  "SM402MS": {
+    "subject": "Business Economics And Financial Analysis \n \nB",
+    "units": {
+      "Introduction to Business and Economics": "Business : Structure of Business Firm, Theory of Firm, Types of Business Entities, Limited Liability Companies, Sources of Capital for a Company, Non-Conventional Sources of Finance. Economics: Significance of Economics, Micro and Macro Economic Concepts, Concepts and Importance of National Income, Inflation, Money Supply and Inflation, Business Cycle, Features and Phases of Business Cycle. Nature and Scope of Business Economics, Role of Business Economist, Multidisciplinary nature of Business Economics.",
+      "Demand and Supply Analysis": "Elasticity of Demand: Elasticity, Types of Elasticity, Law of Demand, Measurement and Significance of Elasticity of Demand, Factors affecting Elasticity of Demand, Elasticity of Demand in decision making, Demand Forecasting: Characteristics of Good Demand Forecasting, Steps in Demand Forecasting, Methods of Demand Forecasting. Supply Analysis: Determinants of Supply, Supply Function and Law of Supply.",
+      "Production, Cost, Market Structures & Pricing": "Production Analysis: Factors of Production, Production Function, Production Function with one variable input, two variable inputs, Returns to Scale, Different Types of Production Functions. Cost analysis : Types of Costs, Short run and Long run Cost Functions. Market Structures : Nature of Competition, Features of Perfect competition, Monopoly, Oligopoly, Monopolistic Competition. Pricing: Types of Pricing, Product Life Cycle based Pricing, Break Even Analysis, Cost Volume Profit Analysis.",
+      "Financial Accounting": "Accounting concepts and Conventions, Accounting Equation, Double-Entry system of Accounting, Rules for maintaining Books of Accounts, Journal, Posting to Ledger, Preparation of Trial Balance, Elements of Financial Statements, Preparation of Final Accounts (Simple Problems).",
+      "Financial Ratios Analysis": "Concept of Ratio Analysis, Importance and Types of Ratios, Liquidity Ratios, Turnover Ratios, Profitability Ratios, Proprietary Ratios, Solvency, Leverage Ratios – Analysis and Interpretation (simple problems)."
+    }
+  },
+  "CS403PC": {
+    "subject": "Operating Systems \n \nB",
+    "units": {
+      "Operating System Introduction and Structures": "Operating System - Introduction , Structures - Simple Batch, Multiprogrammed, Time-shared, Personal Computer, Parallel, Distributed Systems, Real-Time Systems, System components, Operating System services, System Calls Process - Process concepts and scheduling, Operations on processes, Cooperating Processes, Threads",
+      "CPU Scheduling and Deadlocks": "CPU Scheduling - Scheduling Criteria, Scheduling Algorithms, Multiple -Processor Scheduling. System call interface for process management-fork, exit, wait, waitpid, exec Deadlocks - System Model, Deadlocks Characterization, Methods for Handling Deadlocks, Deadlock Prevention, Deadlock Avoidance, Deadlock Detection, and Recovery from Deadlock",
+      "Process Management and Synchronization": "Process Management and Synchronization - The Critical Section Problem, Synchronization Hardware, Semaphores, and Classical Problems of Synchronization, Critical Regions, Monitors Interprocess Communication Mechanisms: IPC between processes on a single computer system, IPC between processes on different systems, using pipes, FIFOs, message queues, shared memory.",
+      "Memory Management and Virtual Memory": "Memory Management and Virtual Memory - Logical versus Physical Address Space, Swapping, Contiguous Allocation, Paging, Segmentation, Segmentation with Paging, Demand Paging, Page Replacement, Page Replacement Algorithms.",
+      "File System Interface and Operations": "File System Interface and Operations - Access methods, Directory Structure, Protection, File System Structure, Allocation methods, Free-space Management. Usage of open, create, read, write, close, lseek, stat, ioctl system calls."
+    }
+  },
+  "CS404PC": {
+    "subject": "Database Management Systems \nB",
+    "units": {
+      "Database System Applications": "Database System Applications : A Historical Perspective, File Systems versus a DBMS, the Data Model, Levels of Abstraction in a DBMS, Data Independence, Structure of a DBMS Introduction to Database Design: Database Design and ER Diagrams, Entities, Attributes, and Entity Sets, Relationships and Relationship Sets, Additional Features of the ER Model, Conceptual Design With the ER Model",
+      "Introduction to the Relational Model": "Introduction to the Relational Model: Integrity constraint over relations, enforcing integrity constraints, querying relational data, logical database design, introduction to views, destroying/altering tables and views. Relational Algebra, Tuple relational Calculus, Domain relational calculus.",
+      "SQL: QUERIES, CONSTRAINTS, TRIGGERS": "SQL: QUERIES, CONSTRAINTS, TRIGGERS: form of basic SQL query, UNION, INTERSECT, and EXCEPT, Nested Queries, aggregation operators, NULL values, complex integrity constraints in SQL, triggers and active databases. Schema Refinement: Problems caused by redundancy, decompositions, problems related to decomposition, reasoning about functional dependencies, First, Second, Third normal forms, BCNF, lossless join decomposition, multivalued dependencies, Fourth normal form, Fifth normal form.",
+      "Transaction Concept": "Transaction Concept, Transaction State, Implementation of Atomicity and Durability, Concurrent Executions, Serializability, Recoverability, Implementation of Isolation, Testing for serializability, Lock Based Protocols, Timestamp Based Protocols, Validation- Based Protocols, Multiple Granularity, Recovery and Atomicity, Log–Based Recovery, Recovery with Concurrent Transactions.",
+      "Data on External Storage": "Data on External Storage, File Organization and Indexing, Cluster Indexes, Primary and Secondary Indexes, Index data Structures, Hash Based Indexing, Tree based Indexing, Comparison of File Organizations, Indexes- Intuitions for tree Indexes, Indexed Sequential Access Methods (ISAM), B+ Trees: A Dynamic Index Structure."
+    }
+  },
+  "CS405PC": {
+    "subject": "Software Engineering  \nB",
+    "units": {
+      "Introduction to Software Engineering": "The evolving role of software, changing nature of software, software myths. A Generic view of process: Software engineering- a layered technology, a process framework, the capability maturity model integration (CMMI). Process models: The waterfall model, Spiral model and Agile methodology",
+      "Software Requirements": "Functional and non-functional requirements, user requirements, system requirements, interface specification, the software requirements document. Requirements engineering process: Feasibility studies, requirements elicitation and analysis, requirements validation, requirements management.",
+      "Design Engineering": "Design process and design quality, design concepts, the design model. Creating an architectural design: software architecture, data design, architectural styles and patterns, architectural design, conceptual model of UML, basic structural modeling, class diagrams, sequence diagrams, collaboration diagrams, use case diagrams, component diagrams.",
+      "Testing Strategies": "A strategic approach to software testing, test strategies for conventional software, black-box and white-box testing, validation testing, system testing, the art of debugging. Metrics for Process and Products: Software measurement, metrics for software quality.",
+      "Risk management": "Reactive Vs proactive risk strategies, software risks, risk identification, risk projection, risk refinement, RMMM. Quality Management: Quality concepts, software quality assurance, software reviews, formal technical reviews, statistical software quality assurance, software reliability, the ISO 9000 quality standards."
+    }
+  },
+  "CS406PC": {
+    "subject": "Operating Systems Lab \nB",
+    "units": {
+      "Introduction to Operating System Concepts": "Design aspects of operating system concepts through simulation. Basic Unix commands, system call interface for process management, interprocess communication and I/O in Unix.",
+      "CPU Scheduling Algorithms Simulation": "Simulate and implement CPU scheduling algorithms such as FCFS, SJF, Round Robin, priority.",
+      "I/O System Calls in UNIX/LINUX": "Write programs using I/O system calls of UNIX/LINUX operating system (open, read, write, close, fcntl, seek, stat, opendir, readdir).",
+      "Bankers Algorithm for Deadlock Avoidance and Prevention": "Write a C program to simulate Bankers Algorithm for Deadlock Avoidance and Prevention.",
+      "Producer - Consumer Problem using Semaphores": "Write a C program to implement the Producer – Consumer problem using semaphores using UNIX/LINUX system calls.",
+      "Interprocess Communication Mechanisms": "Write C programs to illustrate IPC mechanisms such as Pipes, FIFOs, Message Queues, Shared Memory.",
+      "Memory Management Techniques Simulation": "Write C programs to simulate memory management techniques such as Paging, Segmentation.",
+      "Page Replacement Policies Simulation": "Write C programs to simulate page replacement policies such as FCFS, LRU, Optimal."
+    }
+  },
+  "CS407PC": {
+    "subject": "Database Management Systems Lab \n \nB",
+    "units": {
+      "ER Data Model and Database Design": "Introduce ER data model, database design and normalization",
+      "SQL Basics and Data Manipulation": "Learn SQL basics for data definition and data manipulation",
+      "Database Schema Design and Normalization": "Design database schema for a given application and apply normalization",
+      "SQL Commands for Data Manipulation": "Acquire skills in using SQL commands for data definition and data manipulation",
+      "Database Applications Development": "Develop solutions for database applications using procedures, cursors and triggers"
+    }
+  },
+  "CS409PC": {
+    "subject": "Node Js",
+    "units": {
+      "Static Web Pages and Client Side Validation": "Implement static web pages using HTML and do client side validation using JavaScript.",
+      "Database Design and Java Full Stack Development": "Design and work with databases using Java. Develop an end to end application using Java full stack.",
+      "Node JS Implementation": "Introduce Node JS implementation for server side programming.",
+      "Single Page Application Development using React": "Experiment with single page application development using React."
+    }
+  },
+  "MC410": {
+    "subject": "Constitution Of India \n \nB",
+    "units": {
+      "History of Making of the Indian Constitution- History of Drafting Committee": "History of Drafting Committee.",
+      "Philosophy of the Indian Constitution- Preamble Salient Features": "Preamble Salient Features",
+      "Contours of Constitutional Rights & Duties - Fundamental Rights": "Right to Equality, Right to Freedom, Right against Exploitation, Right to Freedom of Religion, Cultural and Educational Rights, Right to Constitutional Remedies, Directive Principles of State Policy, Fundamental Duties.",
+      "Organs of Governance: Parliament, Composition, Qualifications and Disqualifications, Powers and Functions, Executive, President, Governor, Council of Ministers, Judiciary, Appointment and Transfer of Judges, Qualifications, Powers and Functions": "Parliament, Composition, Qualifications and Disqualifications, Powers and Functions, Executive, President, Governor, Council of Ministers, Judiciary, Appointment and Transfer of Judges, Qualifications, Powers and Functions",
+      "Local Administration: District’s Administration head: Role and Importance, Municipalities: Introduction, Mayor and role of Elected Representative, CEO of Municipal Corporation. Panchayat raj: Introduction, PRI: Zila Panchayat. Elected officials and their roles, CEO ZilaPanchayat: Position and role. Block level: Organizational Hierarchy (Different departments), Village level: Role of Elected and Appointed officials, Importance of grass root democracy": "District’s Administration head: Role and Importance, Municipalities: Introduction, Mayor and role of Elected Representative, CEO of Municipal Corporation, Panchayat raj: Introduction, PRI: Zila Panchayat, Elected officials and their roles, CEO ZilaPanchayat: Position and role, Block level: Organizational Hierarchy (Different departments), Village level: Role of Elected and Appointed officials, Importance of grass root democracy",
+      "Election Commission: Election Commission: Role and Functioning. Chief Election Commissioner and Election Commissioners. State Election Commission: Role and Functioning. Institute and Bodies for the welfare of SC/ST/OBC and women": "Election Commission: Role and Functioning, Chief Election Commissioner and Election Commissioners, State Election Commission: Role and Functioning, Institute and Bodies for the welfare of SC/ST/OBC and women"
+    }
+  },
+  "CS501PC": {
+    "subject": "Design And Analysis Of Algorithms \n \nB",
+    "units": {
+      "Introduction": "Algorithm, Performance Analysis-Space complexity, Time complexity, Asymptotic Notations- Big oh notation, Omega notation, Theta notation and Little oh notation. Divide and conquer: General method, applications-Binary search, Quick sort, Merge sort, Strassen’s matrix multiplication.",
+      "Disjoint Sets": "Disjoint set operations, union and find algorithms, Priority Queue- Heaps, Heapsort Backtracking: General method, applications, n-queen’s problem, sum of subsets problem, graph Coloring, hamitonian cycles.",
+      "Dynamic Programming": "General method, applications- Optimal binary search tree, 0/1 knapsack problem, All pairs shortest path problem, Traveling salesperson problem, Reliability design.",
+      "Greedy method": "General method, applications-Job sequencing with deadlines, knapsack problem, Minimum cost spanning trees, Single source shortest path problem. Basic Traversal and Search Techniques: Techniques for Binary Trees, Techniques for Graphs, Connected components, Biconnected components.",
+      "Branch and Bound": "General method, applications - Traveling salesperson problem, 0/1 knapsack problem - LC Branch and Bound solution, FIFO Branch and Bound solution. NP-Hard and NP-Complete problems: Basic concepts, non-deterministic algorithms, NP-Hard and NP-Complete classes, Cook’s theorem."
+    }
+  },
+  "CS502PC": {
+    "subject": "Computer Networks \n  \nB",
+    "units": {
+      "Network Overview and Physical Layer": "Network hardware, Network software, OSI, TCP/IP Reference models, Example Networks: ARPANET, Physical Layer: Guided Transmission media: twisted pairs, coaxial cable, fiber optics, Wireless Transmission, Data link layer: Design issues, framing, Error detection and correction.",
+      "Data Link Layer and Medium Access Control": "Elementary data link protocols: simplex protocol, A simplex stop and wait protocol for an error-free channel, A simplex stop and wait protocol for noisy channel, Sliding Window protocols: A one-bit sliding window protocol, A protocol using Go-Back-N, A protocol using Selective Repeat, Example data link protocols, Medium Access sublayer: The channel allocation problem, Multiple access protocols: ALOHA, Carrier sense multiple access protocols, collision free protocols, Wireless LANs, Data link layer switching.",
+      "Network Layer and Transport Layer": "Network Layer: Design issues, Routing algorithms: shortest path routing, Flooding, Hierarchical routing, Broadcast, Multicast, distance vector routing, Congestion Control Algorithms, Quality of Service, Internetworking, The Network layer in the internet, Transport Layer: Transport Services, Elements of Transport protocols, Connection management, TCP and UDP protocols.",
+      "Application Layer": "Application Layer –Domain name system, SNMP, Electronic Mail; the World WEB, HTTP, Streaming audio and video."
+    }
+  },
+  "CS503PC": {
+    "subject": "Devops \nB",
+    "units": {
+      "Introduction to DevOps": "Introduction, Agile development model, DevOps and ITIL. DevOps process and Continuous Delivery, Release management, Scrum, Kanban, delivery pipeline, identifying bottlenecks.",
+      "Software development models and DevOps": "DevOps Lifecycle for Business Agility, DevOps, and Continuous Testing. DevOps influence on Architecture: Introducing software architecture, The monolithic scenario, Architecture rules of thumb, The separation of concerns, Handling database migrations, Micro services and the data tier, DevOps, architecture, and resilience.",
+      "Introduction to project management": "The need for source code control, the history of source code management, Roles and code, source code management system and migrations, shared authentication, Hosted Git servers, Different Git server implementations, Docker intermission, Gerrit, The pull request model, GitLab.",
+      "Integrating the system": "Build systems, Jenkins build server, Managing build dependencies, Jenkins plugins, and file system layout, The host server, Build slaves, Software on the host, Triggers, Job chaining and build pipelines, Build servers and infrastructure as code, Building by dependency order, Build phases, Alternative build servers, Collating quality measures.",
+      "Testing Tools and Deployment": "Various types of testing, Automation of testing Pros and cons, Selenium - Introduction, Selenium features, JavaScript testing, Testing backend integration points, Test-driven development, REPL-driven development. Deployment of the system: Deployment systems, Virtualization stacks, code execution at the client, Puppet master and agents, Ansible, Deployment tools: Chef, Salt Stack and Docker."
+    }
+  },
+  "CS511PE": {
+    "subject": "Quantum Computing",
+    "units": {
+      "History of Quantum Computing": "Importance of Mathematics, Physics and Biology. Introduction to Quantum Computing: Bits Vs Qubits, Classical Vs Quantum logical operations",
+      "Background Mathematics and Physics": "Basics of Linear Algebra, Hilbert space, Probabilities and measurements. Paul's exclusion Principle, Superposition, Entanglement and super-symmetry, density operators and correlation, basics of quantum mechanics, Measurements in bases other than computational basis. Basic concepts of Genomics and Proteomics (Central Dogma)",
+      "Qubit and Quantum Circuits": "Physical implementations of Qubit. Qubit as a quantum unit of information. The Bloch sphere. Quantum Circuits: single qubit gates, multiple qubit gates, designing the quantum circuits. Bell states",
+      "Quantum Algorithms": "Classical computation on quantum computers. Relationship between quantum and classical complexity classes. Deutsch’s algorithm, Deutsch’s-Jozsa algorithm, Shor’s factorization algorithm, Grover’s search algorithm",
+      "Noise and Error Correction, Quantum Information and Cryptography": "Graph states and codes, Quantum error correction, fault-tolerant computation. Comparison between classical and quantum information theory. Quantum Cryptography, Quantum teleportation"
+    }
+  },
+  "CS512PE": {
+    "subject": "Advanced Computer Architecture",
+    "units": {
+      "Theory of Parallelism": "Theory of Parallelism, Parallel computer models, The State of Computing, Multiprocessors and Multicomputers, Multivector and SIMD Computers, PRAM and VLSI models, Architectural development tracks, Program and network properties, Conditions of parallelism, Program partitioning and Scheduling, Program flow Mechanisms, System interconnect Architectures.",
+      "Principles of Scalable performance": "Principles of Scalable performance, Performance metrics and measures, Parallel Processing applications, Speed up performance laws, Scalability Analysis and Approaches, Hardware Technologies, Processes and Memory Hierarchy, Advanced Processor Technology, Superscalar and Vector Processors",
+      "Shared-Memory Organizations": "Shared-Memory Organizations, Sequential and weak consistency models, Pipelining and superscalar techniques, Linear Pipeline Processors, Non-Linear Pipeline Processors, Instruction Pipeline design, Arithmetic pipeline design, superscalar pipeline design.",
+      "Parallel and Scalable Architectures": "Parallel and Scalable Architectures, Multiprocessors and Multicomputers, Multiprocessor system interconnects, cache coherence and synchronization mechanism, Three Generations of Multicomputers, Message-passing Mechanisms, Multivetor and SIMD computers.",
+      "Vector Processing Principles": "Vector Processing Principles, Multivector Multiprocessors, Compound Vector processing, SIMD computer Organizations, The connection machine CM-5."
+    }
+  },
+  "CS513PE": {
+    "subject": "Data Analytics",
+    "units": {
+      "Data Management": "Design Data Architecture and manage the data for analysis, understand various sources of Data like Sensors/Signals/GPS etc. Data Management, Data Quality(noise, outliers, missing values, duplicate data) and Data Processing & Processing.",
+      "Data Analytics": "Introduction to Analytics, Introduction to Tools and Environment, Application of Modeling in Business, Databases & Types of Data and Variables, Data Modeling Techniques, Missing Imputations etc. Need for Business Modeling.",
+      "Regression and Logistic Regression": "Regression – Concepts, Blue property assumptions, Least Square Estimation, Variable Rationalization, and Model Building etc. Logistic Regression: Model Theory, Model fit Statistics, Model Construction, Analytics applications to various Business Domains etc.",
+      "Object Segmentation and Time Series Methods": "Object Segmentation: Regression Vs Segmentation – Supervised and Unsupervised Learning, Tree Building – Regression, Classification, Overfitting, Pruning and Complexity, Multiple Decision Trees etc. Time Series Methods: Arima, Measures of Forecast Accuracy, STL approach, Extract features from generated model as Height, Average Energy etc and Analyze for prediction",
+      "Data Visualization": "Pixel-Oriented Visualization Techniques, Geometric Projection Visualization Techniques, Icon-Based Visualization Techniques, Hierarchical Visualization Techniques, Visualizing Complex Data and Relations."
+    }
+  },
+  "CS514PE": {
+    "subject": "Image Processing",
+    "units": {
+      "Digital Image Fundamentals": "Digital Image through Scanner, Digital Camera. Concept of Gray Levels. Gray Level to Binary Image Conversion. Sampling and Quantization. Relationship between Pixels. Imaging Geometry. 2D Transformations-DFT, DCT, KLT and SVD.",
+      "Image Enhancement in Spatial Domain": "Point Processing, Histogram Processing, Spatial Filtering, Enhancement in Frequency Domain, Image Smoothing, Image Sharpening.",
+      "Image Restoration": "Degradation Model, Algebraic Approach to Restoration, Inverse Filtering, Least Mean Square Filters, Constrained Least Squares Restoration, Interactive Restoration.",
+      "Image Segmentation": "Detection of Discontinuities, Edge Linking and Boundary Detection, Thresholding, Region Oriented Segmentation.",
+      "Image Compression": "Redundancies and their Removal Methods, Fidelity Criteria, Image Compression Models, Source Encoder and Decoder, Error Free Compression, Lossy Compression."
+    }
+  },
+  "CS515PE": {
+    "subject": "Principles Of Programming Languages",
+    "units": {
+      "Preliminary Concepts": "Reasons for Studying Concepts of Programming Languages, Programming Domains, Language Evaluation Criteria, Influences on Language Design, Language Categories, Language Design Trade-Offs, Implementation Methods, Programming Environments Syntax and Semantics: General Problem of Describing Syntax and Semantics, Formal Methods of Describing Syntax, Attribute Grammars, Describing the Meanings of Programs",
+      "Names, Bindings, and Scopes": "Introduction, Names, Variables, Concept of Binding, Scope, Scope and Lifetime, Referencing Environments, Named Constants Data Types: Introduction, Primitive Data Types, Character String Types, User Defined Ordinal Types, Array, Associative Arrays, Record, Union, Tuple Types, List Types, Pointer and Reference Types, Type Checking, Strong Typing, Type Equivalence Expressions and Statements, Arithmetic Expressions, Overloaded Operators, Type Conversions, Relational and Boolean Expressions, Short Circuit Evaluation, Assignment Statements, Mixed-Mode Assignment Control Structures – Introduction, Selection Statements, Iterative Statements, Unconditional Branching, Guarded Commands.",
+      "Subprograms and Blocks": "Fundamentals of Sub-Programs, Design Issues for Subprograms, Local Referencing Environments, Parameter Passing Methods, Parameters that Are Subprograms, Calling Subprograms Indirectly, Overloaded Subprograms, Generic Subprograms, Design Issues for Functions, User Defined Overloaded Operators, Closures, Coroutines Implementing Subprograms: General Semantics of Calls and Returns, Implementing Simple Subprograms, Implementing Subprograms with Stack-Dynamic Local Variables, Nested Subprograms, Blocks, Implementing Dynamic Scoping Abstract Data Types: The Concept of Abstraction, Introductions to Data Abstraction, Design Issues, Language Examples, Parameterized ADT, Encapsulation Constructs, Naming Encapsulations",
+      "Concurrency": "Introduction, Introduction to Subprogram Level Concurrency, Semaphores, Monitors, Message Passing, Java Threads, Concurrency in Function Languages, Statement Level Concurrency. Exception Handling and Event Handling: Introduction, Exception Handling in Ada, C++, Java, Introduction to Event Handling, Event Handling with Java and C#.",
+      "Functional Programming Languages": "Introduction, Mathematical Functions, Fundamentals of Functional Programming Language, LISP, Support for Functional Programming in Primarily Imperative Languages, Comparison of Functional and Imperative Languages Logic Programming Language: Introduction, an Overview of Logic Programming, Basic Elements of Prolog, Applications of Logic Programming.",
+      "Scripting Language": "Pragmatics, Key Concepts, Case Study: Python – Values and Types, Variables, Storage and Control, Bindings and Scope, Procedural Abstraction, Data Abstraction, Separate Compilation, Module Library. (Text Book 2)"
+    }
+  },
+  "CS521PE": {
+    "subject": "Computer Graphics",
+    "units": {
+      "Introduction": "Application areas of Computer Graphics, overview of graphics systems, video-display devices, raster-scan systems, random-scan systems, graphics monitors and work stations and input devices. Output primitives: Points and lines, line drawing algorithms (DDA and Bresenham’s Algorithm) circle-generating algorithms and ellipse-generating algorithms. Polygon Filling: Scan-line algorithm, boundary-fill and flood-fill algorithms.",
+      "2-D Geometric Transformations": "Translation, scaling, rotation, reflection and shear transformations, matrix representations and homogeneous coordinates, composite transforms, transformations between coordinate systems. 2-D viewing: The viewing pipeline, viewing coordinate reference frame, window to view-port coordinate transformation, viewing functions, clipping operations, point clipping, Line clipping-Cohen Sutherland algorithms, Polygon clipping-Sutherland Hodgeman polygon clipping algorithm.",
+      "3-D Object Representation": "Polygon surfaces, quadric surfaces, spline representation, Hermite curve, Bezier curve and B-Spline curves, Bezier and B-Spline surfaces, Polygon rendering methods, color models and color applications.",
+      "3-D Geometric Transformations": "Translation, rotation, scaling, reflection and shear transformations, composite transformations. 3-D viewing: Viewing pipeline, viewing coordinates, projections, view volume and general projection transforms and clipping.",
+      "Computer Animation": "Design of animation sequence, general computer animation functions, raster animations, computer animation languages, key frame systems, motion specifications. Visible surface detection methods: Classification, back-face detection, depth-buffer method, BSP-tree method, area sub-division method and octree method."
+    }
+  },
+  "CS522PE": {
+    "subject": "Embedded Systems",
+    "units": {
+      "Introduction to Embedded Systems": "Processor embedded into a system, Embedded Hardware units and devices in a system, Embedded software in a system, Design process of an embedded system, classification of embedded systems, characteristics and quality attributes of an embedded systems",
+      "Introduction to processor/microcontroller architecture, Real world interfacing, processor and memory organization, memory types, memory maps and addresses, interrupt sources and interrupt service mechanism": "Topics text...",
+      "On board Communication Basics: serial; communication devices, Parallel devices, Wireless devices, Real time clock, Serial bus communication Protocols - I2C, SPI; Parallel buss communication - ISA, PCI": "Topics text...",
+      "Embedded Firmware Development: Overview of programming concepts - in assembly language and in high level language ‘C’, C Program elements- Heads, Source files, Processor Directives, Macros, Functions, Data types and Data Structures": "Topics text...",
+      "OS Based Embedded Systems: OS services - Process/Task Management, Memory Management, I/O subsystem manager, Inter Process/Task communications - Tasks, Task states, Shared data, Signals, Message Queues, Mailbox, Pipes and concepts of Semaphores": "Topics text..."
+    }
+  },
+  "CS523PE": {
+    "subject": "Information Retrieval Systems",
+    "units": {
+      "Introduction to Information Retrieval Systems": "Introduction to Information Retrieval Systems: Definition of Information Retrieval System, Objectives of Information Retrieval Systems, Functional Overview, Relationship to Database Management Systems, Digital Libraries and Data Warehouses Information Retrieval System Capabilities: Search Capabilities, Browse Capabilities, Miscellaneous Capabilities",
+      "Cataloging and Indexing": "Cataloging and Indexing: History and Objectives of Indexing, Indexing Process, Automatic Indexing, Information Extraction Data Structure: Introduction to Data Structure, Stemming Algorithms, Inverted File Structure, N-Gram Data Structures, PAT Data Structure, Signature File Structure, Hypertext and XML Data Structures, Hidden Markov Models",
+      "Automatic Indexing and Document Clustering": "Automatic Indexing: Classes of Automatic Indexing, Statistical Indexing, Natural Language, Concept Indexing, Hypertext Linkages Document and Term Clustering: Introduction to Clustering, Thesaurus Generation, Item Clustering, Hierarchy of Clusters",
+      "User Search Techniques and Information Visualization": "User Search Techniques: Search Statements and Binding, Similarity Measures and Ranking, Relevance Feedback, Selective Dissemination of Information Search, Weighted Searches of Boolean Systems, Searching the INTERNET and Hypertext Information Visualization: Introduction to Information Visualization, Cognition and Perception, Information Visualization Technologies",
+      "Text Search Algorithms and Multimedia Information Retrieval": "Text Search Algorithms: Introduction to Text Search Techniques, Software Text Search Algorithms, Hardware Text Search Systems Multimedia Information Retrieval: Spoken Language Audio Retrieval, Non-Speech Audio Retrieval, Graph Retrieval, Imagery Retrieval, Video Retrieval"
+    }
+  },
+  "CS524PE": {
+    "subject": "Distributed Databases",
+    "units": {
+      "Introduction; Distributed Data Processing, Distributed Database System, Promises of DDBSs, Problem areas. Distributed DBMS Architecture: Architectural Models for Distributed DBMS, DDMBS Architecture. Distributed Database Design : Alternative Design Strategies, Distribution Design issues, Fragmentation, Allocation.": "Introduction; Distributed Data Processing, Distributed Database System, Promises of DDBSs, Problem areas. Distributed DBMS Architecture: Architectural Models for Distributed DBMS, DDMBS Architecture. Distributed Database Design : Alternative Design Strategies, Distribution Design issues, Fragmentation, Allocation.",
+      "Query processing and decomposition: Query processing objectives, characterization of query processors, layers of query processing, query decomposition, localization of distributed data. Distributed query Optimization: Query optimization, centralized query optimization, distributed query optimization algorithms.": "Query processing and decomposition: Query processing objectives, characterization of query processors, layers of query processing, query decomposition, localization of distributed data. Distributed query Optimization: Query optimization, centralized query optimization, distributed query optimization algorithms.",
+      "Transaction Management: Definition, properties of transaction, types of transactions, distributed concurrency control: serializability, concurrency control mechanisms & algorithms, time - stamped & optimistic concurrency control Algorithms, deadlock Management.": "Transaction Management: Definition, properties of transaction, types of transactions, distributed concurrency control: serializability, concurrency control mechanisms & algorithms, time - stamped & optimistic concurrency control Algorithms, deadlock Management.",
+      "Distributed DBMS Reliability: Reliability concepts and measures, fault-tolerance in distributed systems, failures in Distributed DBMS, local & distributed reliability protocols, site failures and network partitioning. Parallel Database Systems: Parallel database system architectures, parallel data placement, parallel query processing, load balancing, database clusters.": "Distributed DBMS Reliability: Reliability concepts and measures, fault-tolerance in distributed systems, failures in Distributed DBMS, local & distributed reliability protocols, site failures and network partitioning. Parallel Database Systems: Parallel database system architectures, parallel data placement, parallel query processing, load balancing, database clusters.",
+      "Distributed object Database Management Systems: Fundamental object concepts and models, object distributed design, architectural issues, object management, distributed object storage, object query Processing. Object Oriented Data Model: Inheritance, object identity, persistent programming languages, persistence of objects, comparison OODBMS and ORDBMS": "Distributed object Database Management Systems: Fundamental object concepts and models, object distributed design, architectural issues, object management, distributed object storage, object query Processing. Object Oriented Data Model: Inheritance, object identity, persistent programming languages, persistence of objects, comparison OODBMS and ORDBMS"
+    }
+  },
+  "CS525PE": {
+    "subject": "Natural Language Processing",
+    "units": {
+      "Finding the Structure of Words": "Words and Their Components, Issues and Challenges, Morphological Models",
+      "Finding the Structure of Documents": "Introduction, Methods, Complexity of the Approaches, Performances of the Approaches, Features",
+      "Syntax I": "Parsing Natural Language, Treebanks: A Data-Driven Approach to Syntax, Representation of Syntactic Structure, Parsing Algorithms",
+      "Syntax II": "Models for Ambiguity Resolution in Parsing, Multilingual Issues",
+      "Semantic Parsing I": "Introduction, Semantic Interpretation, System Paradigms, Word Sense",
+      "Semantic Parsing II": "Predicate-Argument Structure, Meaning Representation Systems",
+      "Language Modeling": "Introduction, N-Gram Models, Language Model Evaluation, Bayesian parameter estimation, Language Model Adaptation, Language Models- class based, variable length, Bayesian topic based, Multilingual and Cross Lingual Language Modeling"
+    }
+  },
+  "CS504PC": {
+    "subject": "Computer Networks Lab \nB",
+    "units": {
+      "Course Objectives": "To understand the working principle of various communication protocols. To understand the network simulator environment and visualize a network topology and observe its performance. To analyze the traffic flow and the contents of protocol frames.",
+      "Course Outcomes": "Implement data link layer framing methods. Analyze error detection and error correction codes. Implement and analyze routing and congestion issues in network design. Implement Encoding and Decoding techniques used in presentation layer. To be able to work with different network tools.",
+      "List of Experiments": "Implement the data link layer framing methods such as character, character-stuffing and bit stuffing. Write a program to compute CRC code for the polynomials CRC-12, CRC-16 and CRC CCIP. Develop a simple data link layer that performs the flow control using the sliding window protocol, and loss recovery using the Go-Back-N mechanism. Implement Dijsktra’s algorithm to compute the shortest path through a network. Take an example subnet of hosts and obtain a broadcast tree for the subnet. Implement distance vector routing algorithm for obtaining routing tables at each node. Implement data encryption and data decryption. Write a program for congestion control using Leaky bucket algorithm. Write a program for frame sorting techniques used in buffers. Wireshark Packet Capture Using Wireshark, Starting Wireshark, Viewing Captured Traffic, Analysis and Statistics & Filters. How to run Nmap scan, Operating System Detection using Nmap, NS2 Simulator-Introduction, Simulate to Find the Number of Packets Dropped, Simulate to Find the Number of Packets Dropped by TCP/UDP, Simulate to Find the Number of Packets Dropped due to Congestion, Simulate to Compare Data Rate & Throughput, Simulate to Plot Congestion for Different Source/Destination, Simulate to Determine the Performance with respect to Transmission of Packets."
+    }
+  },
+  "CS505PC": {
+    "subject": "Devops Lab \n \nB",
+    "units": {
+      "Course Objectives": "Develop a sustainable infrastructure for applications and ensure high scalability. DevOps aims to shorten the software development lifecycle to provide continuous delivery with high-quality.",
+      "Course Outcomes": "1. Understand the need of DevOps tools\n2. Understand the environment for a software application development\n3. Apply different project management, integration and development tools\n4. Use Selenium tool for automated testing of application",
+      "List of Experiments": "1. Write code for a simple user registration form for an event.\n2. Explore Git and GitHub commands.\n3. Practice Source code management on GitHub. Experiment with the source code in exercise 1.\n4. Jenkins installation and setup, explore the environment.\n5. Demonstrate continuous integration and development using Jenkins.\n6. Explore Docker commands for content management.\n7. Develop a simple containerized application using Docker.\n8. Integrate Kubernetes and Docker\n9. Automate the process of running containerized application for exercise 7 using Kubernetes.\n10. Install and Explore Selenium for automated testing.\n11. Write a simple program in JavaScript and perform testing using Selenium.\n12. Develop test cases for the above containerized application using selenium."
+    }
+  },
+  "EN508HS": {
+    "subject": "Advanced English Communication Skills Lab \n \nB",
+    "units": {
+      "Introduction": "The introduction of the Advanced English Communication Skills Lab is considered essential at the B.Tech 3rd year level. At this stage, the students need to prepare themselves for their career which may require them to listen to, read, speak and write in English both for their professional and interpersonal communication in the globalised context. The proposed course should be a laboratory course to enable students to use appropriate English and perform various communication tasks.",
+      "Objectives": "This Lab focuses on using multi-media instruction for language development to improve students' fluency in English, listening skills, appropriate responses in different contexts, coherent writing, and preparation for placements.",
+      "Activities on Listening and Reading Comprehension": "Activities include developing listening skills through audio clips, benefits of reading, techniques of reading, effective reading steps, common obstacles, discourse markers, sub-skills of reading, reading for facts and details, critical reading, and comprehension exercises.",
+      "Activities on Writing Skills": "Activities focus on vocabulary development, planning for writing, improving writing skills, different types of writing structures, letter writing, resume writing, email etiquette, report writing, and various writing exercises.",
+      "Activities on Presentation Skills": "Activities include starting conversations, role-playing in different situations, oral presentations, importance of presentation skills, dealing with stage fear, understanding delivery nuances, and various presentation exercises.",
+      "Activities on Group Discussion (GD)": "Activities cover types of group discussions, dynamics of GD, intervention techniques, voice modulation, body language, fluency, organization of ideas, GD strategies, and practice exercises.",
+      "Interview Skills": "Topics include interview concepts, preparation techniques, types of interview questions, planning strategies, answering strategies, mock interviews, and interview through tele-conference and video-conference."
+    }
+  },
+  "MC510": {
+    "subject": "Intellectual Property Rights \n \nB",
+    "units": {
+      "Introduction to Intellectual property": "Introduction, types of intellectual property, international organizations, agencies and treaties, importance of intellectual property rights.",
+      "Trade Marks": "Purpose and function of trademarks, acquisition of trade mark rights, protectable matter, selecting, and evaluating trade mark, trade mark registration processes.",
+      "Law of copyrights": "Fundamental of copyright law, originality of material, rights of reproduction, rights to perform the work publicly, copyright ownership issues, copyright registration, notice of copyright, International copyright law. Law of patents: Foundation of patent law, patent searching process, ownership rights and transfer",
+      "Trade Secrets": "Trade secret law, determination of trade secret status, liability for misappropriations of trade secrets, protection for submission, trade secret litigation. Unfair competition: Misappropriation right of publicity, false advertising.",
+      "New development of intellectual property": "New developments in trade mark law; copyright law, patent law, intellectual property audits. International overview on intellectual property, international – trade mark law, copyright law, international patent law, and international development in trade secrets law."
+    }
+  },
+  "CS601PC": {
+    "subject": "Machine Learning \n \nB",
+    "units": {
+      "Learning Types and Supervised Learning": "Types of Machine Learning, The Brain and the Neuron, Design a Learning System, Perspectives and Issues in Machine Learning, Concept Learning Task, Concept Learning as Search, Finding a Maximally Specific Hypothesis, Version Spaces and the Candidate Elimination Algorithm, Linear Discriminants, Perceptron, Linear Separability, Linear Regression",
+      "Multi-layer Perceptron and Support Vector Machines": "Multi-layer Perceptron, Back Propagation Error, Radial Basis Functions and Splines, RBF Network, Curse of Dimensionality, Interpolations and Basis Functions, Support Vector Machines",
+      "Decision Trees and Ensemble Learning": "Decision Trees, Constructing Decision Trees, Classification and Regression Trees, Ensemble Learning, Boosting, Bagging, Different ways to Combine Classifiers, Basic Statistics, Gaussian Mixture Models, Nearest Neighbor Methods, Unsupervised Learning, K means Algorithms",
+      "Dimensionality Reduction and Evolutionary Learning": "Linear Discriminant Analysis, Principal Component Analysis, Factor Analysis, Independent Component Analysis, Locally Linear Embedding, Isomap, Least Squares Optimization, Evolutionary Learning, Genetic algorithms, Genetic Offspring, Genetic Operators, Using Genetic Algorithms",
+      "Reinforcement Learning and Markov Chain Monte Carlo Methods": "Reinforcement Learning, Overview, Getting Lost Example, Markov Chain Monte Carlo Methods, Sampling, Proposal Distribution, Markov Chain Monte Carlo, Graphical Models, Bayesian Networks, Markov Random Fields, Hidden Markov Models, Tracking Methods"
+    }
+  },
+  "CS602PC": {
+    "subject": "Formal Languages And Automata Theory  \n \nB",
+    "units": {
+      "Introduction to Finite Automata": "Structural Representations, Automata and Complexity, the Central Concepts of Automata Theory – Alphabets, Strings, Languages, Problems. Nondeterministic Finite Automata: Formal Definition, an application, Text Search, Finite Automata with Epsilon-Transitions. Deterministic Finite Automata: Definition of DFA, How A DFA Process Strings, The language of DFA, Conversion of NFA with €-transitions to NFA without €-transitions. Conversion of NFA to DFA, Moore and Melay machines",
+      "Regular Expressions": "Finite Automata and Regular Expressions, Applications of Regular Expressions, Algebraic Laws for Regular Expressions, Conversion of Finite Automata to Regular Expressions. Pumping Lemma for Regular Languages, Statement of the pumping lemma, Applications of the Pumping Lemma. Closure Properties of Regular Languages: Closure properties of Regular languages, Decision Properties of Regular Languages, Equivalence and Minimization of Automata.",
+      "Context-Free Grammars": "Definition of Context-Free Grammars, Derivations Using a Grammar, Leftmost and Rightmost Derivations, the Language of a Grammar, Sentential Forms, Parse Trees, Applications of Context-Free Grammars, Ambiguity in Grammars and Languages. Push Down Automata: Definition of the Pushdown Automaton, the Languages of a PDA, Equivalence of PDA's and CFG's, Acceptance by final state, Acceptance by empty stack, Deterministic Pushdown Automata. From CFG to PDA, From PDA to CFG.",
+      "Normal Forms for Context-Free Grammars": "Eliminating useless symbols, Eliminating €-Productions. Chomsky Normal form Greibach Normal form. Pumping Lemma for Context-Free Languages: Statement of pumping lemma, Applications Closure Properties of Context-Free Languages: Closure properties of CFL’s, Decision Properties of CFL's Turing Machines: Introduction to Turing Machine, Formal Description, Instantaneous description, The language of a Turing machine Types of Turing machine: Turing machines and halting Undecidability: Undecidability, A Language that is Not Recursively Enumerable, An Undecidable Problem That is RE, Undecidable Problems about Turing Machines, Recursive languages, Properties of recursive languages, Post's Correspondence Problem, Modified Post Correspondence problem, Other Undecidable Problems, Counter machines."
+    }
+  },
+  "CS603PC": {
+    "subject": "Artificial Intelligence \nB",
+    "units": {
+      "Introduction to AI, Intelligent Agents, problem-Solving Agents, Searching for Solutions, Uninformed Search Strategies": "Breadth-first search, Uniform cost search, Depth-first search, Iterative deepening Depth-first search, Bidirectional search, Informed (Heuristic) Search Strategies: Greedy best-first search, A* search, Heuristic Functions, Beyond Classical Search: Hill-climbing search, Simulated annealing search, Local Search in Continuous Spaces",
+      "Problem Solving by Search-II and Propositional Logic": "Adversarial Search: Games, Optimal Decisions in Games, Alpha–Beta Pruning, Imperfect Real-Time Decisions. Constraint Satisfaction Problems: Defining Constraint Satisfaction Problems, Constraint Propagation, Backtracking Search for CSPs, Local Search for CSPs, The Structure of Problems. Propositional Logic: Knowledge-Based Agents, The Wumpus World, Logic, Propositional Logic, Propositional Theorem Proving: Inference and proofs, Proof by resolution, Horn clauses and definite clauses, Forward and backward chaining, Effective Propositional Model Checking, Agents Based on Propositional Logic",
+      "Logic and Knowledge Representation": "First-Order Logic: Representation, Syntax and Semantics of First-Order Logic, Using First-Order Logic, Knowledge Engineering in First-Order Logic. Inference in First-Order Logic: Propositional vs. First-Order Inference, Unification and Lifting, Forward Chaining, Backward Chaining, Resolution",
+      "Knowledge Representation": "Ontological Engineering, Categories and Objects, Events. Mental Events and Mental Objects, Reasoning Systems for Categories, Reasoning with Default Information. Classical Planning: Definition of Classical Planning, Algorithms for Planning with State-Space Search, Planning Graphs, other Classical Planning Approaches, Analysis of Planning approaches",
+      "Uncertain knowledge and Learning Uncertainty": "Acting under Uncertainty, Basic Probability Notation, Inference Using Full Joint Distributions, Independence, Bayes’ Rule and Its Use Probabilistic Reasoning: Representing Knowledge in an Uncertain Domain, The Semantics of Bayesian Networks, Efficient Representation of Conditional Distributions, Approximate Inference in Bayesian Networks, Relational and First-Order Probability, Other Approaches to Uncertain Reasoning; Dempster-Shafer theory"
+    }
+  },
+  "CS631PE": {
+    "subject": "Full Stack Development",
+    "units": {
+      "Introduction to Full Stack Development": "Understanding the Basic Web Development Framework- User, Browser, Webserver, Backend Services, Full Stack Components - Node.js, MongoDB, Express, React, Angular. Java Script Fundamentals, NodeJS- Understanding Node.js, Installing Node.js, Working with Node Packages, creating a Node.js Application, Understanding the Node.js Event Model, Adding Work to the Event Queue, Implementing Callbacks",
+      "Node.js": "Working with JSON, Using the Buffer Module to Buffer Data, Using the Stream Module to Stream Data, Accessing the File System from Node.js- Opening, Closing, Writing, Reading Files and other File System Tasks. Implementing HTTP Services in Node.js- Processing URLs, Processing Query Strings and Form Parameters, Understanding Request, Response, and Server Objects, Implementing HTTP Clients and Servers in Node.js, Implementing HTTPS Servers and Clients. Using Additional Node.js Modules-Using the os Module, Using the util Module, Using the dns Module, Using the crypto Module",
+      "MongoDB": "Need of NoSQL, Understanding MongoDB, MongoDB Data Types, Planning Your Data Model, Building the MongoDB Environment, Administering User Accounts, Configuring Access Control, Administering Databases, Managing Collections, Adding the MongoDB Driver to Node.js, Connecting to MongoDB from Node.js, Understanding the Objects Used in the MongoDB Node.js Driver, Accessing and Manipulating Databases, Accessing and Manipulating Collections",
+      "Express and Angular": "Getting Started with Express, Configuring Routes, Using Requests Objects, Using Response Objects. Angular: importance of Angular, Understanding Angular, creating a Basic Angular Application, Angular Components, Expressions, Data Binding, Built-in Directives, Custom Directives, Implementing Angular Services in Web Applications",
+      "React": "Need of React, Simple React Structure, The Virtual DOM, React Components, Introducing React Components, Creating Components in React, Data and Data Flow in React, Rendering and Life Cycle Methods in React, Working with forms in React, integrating third party libraries, Routing in React"
+    }
+  },
+  "CS632PE": {
+    "subject": "Internet Of Things",
+    "units": {
+      "Introduction to Internet of Things": "Introduction to Internet of Things  –Definition and Characteristics of IoT, Physical Design of IoT, Logical Design of IoT, IoT Enabling Technologies, IoT Levels and Deployment Templates Domain Specific IoTs  – Home automation, Environment, Agriculture, Health and Lifestyle",
+      "IoT and M2M": "IoT and M2M  – M2M, Difference between IoT and M2M, SDN and NFV for IoT, IoT System Management with NETCOZF, YANG-  Need for IoT system Management, Simple Network management protocol, Network operator requirements, NETCONF, YANG, IoT Systems Management with NETCONF-YANG",
+      "IoT Systems": "IoT Systems – Logical design using Python- Introduction to Python – Python Data types & Data structures, Control flow, Functions, Modules, Packaging, File handling, Data/Time operations, Classes, Exception, Python packages of Interest for IoT",
+      "IoT Physical Devices and Endpoints": "IoT Physical Devices and Endpoints - Raspberry Pi, Linux on Raspberry Pi, Raspberry Pi Interfaces, Programming Raspberry PI with Python, Other IoT devices.",
+      "IoT Physical Servers and Cloud Offerings": "IoT Physical Servers and Cloud Offerings –  Introduction to Cloud Storage models and communication APIs, WAMP-AutoBahn for IoT, Xively Cloud for IoT, Python web application framework –Django, Designing a RESTful web API",
+      "Case studies": "Case studies- Home Automation, Environment-weather monitoring-weather reporting- air pollution monitoring, Agriculture."
+    }
+  },
+  "CS633PE": {
+    "subject": "Scripting Languages",
+    "units": {
+      "Introduction": "Ruby, Rails, The structure and Execution of Ruby Programs, Package Management with RUBYGEMS, Ruby and web: Writing CGI scripts, cookies, Choice of Webservers, SOAP and web services RubyTk – Simple Tk Application, widgets, Binding events, Canvas, scrolling",
+      "Extending Ruby": "Ruby Objects in C, the Jukebox extension, Memory allocation, Ruby Type System, Embedding Ruby to Other Languages, Embedding a Ruby Interpreter",
+      "Introduction to PERL and Scripting": "Scripts and Programs, Origin of Scripting, Scripting Today, Characteristics of Scripting Languages, Uses for Scripting Languages, Web Scripting, and the universe of Scripting Languages. PERL- Names and Values, Variables, Scalar Expressions, Control Structures, arrays, list, hashes, strings, pattern and regular expressions, subroutines.",
+      "Advanced perl": "Finer points of looping, pack and unpack, filesystem, eval, data structures, packages, modules, objects, interfacing to the operating system, Creating Internet ware applications, Dirty Hands Internet Programming, security Issues.",
+      "TCL": "TCL Structure, syntax, Variables and Data in TCL, Control Flow, Data Structures, input/output, procedures, strings, patterns, files, Advance TCL- eval, source, exec and uplevel commands, Name spaces, trapping errors, event driven programs, making applications internet aware, Nuts and Bolts Internet Programming, Security Issues, C Interface. Tk Tk-Visual Tool Kits, Fundamental Concepts of Tk, Tk by example, Events and Binding, Perl-Tk."
+    }
+  },
+  "CS634PE": {
+    "subject": "Mobile Application Development",
+    "units": {
+      "Introduction to Android Operating System": "Android OS design and Features – Android development framework, SDK features, Installing and running applications on Android Studio, Creating AVDs, Types of Android applications, Best practices in Android programming, Android tools Android application components – Android Manifest file, Externalizing resources like values, themes, layouts, Menus etc, Resources for different devices and languages, Runtime Configuration Changes Android Application Lifecycle – Activities, Activity lifecycle, activity states, monitoring state changes",
+      "Android User Interface": "Measurements – Device and pixel density independent measuring unit - s Layouts – Linear, Relative, Grid and Table Layouts User Interface (UI) Components –Editable and non-editable TextViews, Buttons, Radio and Toggle Buttons, Checkboxes, Spinners, Dialog and pickers Event Handling – Handling clicks or changes of various UI components Fragments – Creating fragments, Lifecycle of fragments, Fragment states, Adding fragments to Activity, adding, removing and replacing fragments with fragment transactions, interfacing between fragments and Activities, Multi-screen Activities",
+      "Intents and Broadcasts": "Intent – Using intents to launch Activities, Explicitly starting new Activity, Implicit Intents, Passing data to Intents, Getting results from Activities, Native Actions, using Intent to dial a number or to send SMS Broadcast Receivers – Using Intent filters to service implicit Intents, Resolving Intent filters, finding and using Intents received within an Activity Notifications – Creating and Displaying notifications, Displaying Toasts",
+      "Persistent Storage": "Files – Using application specific folders and files, creating files, reading data from files, listing contents of a directory Shared Preferences – Creating shared preferences, saving and retrieving data using Shared Preference",
+      "Database": "Introduction to SQLite database, creating and opening a database, creating tables, inserting retrieving and etindelg data, Registering Content Providers, Using content Providers (insert, delete, retrieve and update)"
+    }
+  },
+  "CS635PE": {
+    "subject": "Software Testing Methodologies",
+    "units": {
+      "Introduction": "Purpose of testing, Dichotomies, model for testing, consequences of bugs, taxonomy of bugs Flow graphs and Path testing: Basics concepts of path testing, predicates, path predicates and achievable paths, path sensitizing, path instrumentation, application of path testing.",
+      "Transaction Flow Testing and Data Flow Testing": "Transaction flows, transaction flow testing techniques. Basics of data flow testing, strategies in data flow testing, application of data flow testing.",
+      "Domain Testing": "Domains and paths, Nice & ugly domains, domain testing, domains and interfaces testing, domain and interface testing, domains and testability.",
+      "Paths, Path products and Regular expressions": "Path products & path expression, reduction procedure, applications, regular expressions & flow anomaly detection.",
+      "Logic Based Testing and State Graphs": "Overview, decision tables, path expressions, kv charts, specifications. State graphs, good & bad state graphs, state testing, Testability tips.",
+      "Graph Matrices and Application": "Motivational overview, matrix of graph, relations, power of a matrix, node reduction algorithm, building tools. (Student should be given an exposure to a tool like Jmeter/selenium/soapUI/Catalon)."
+    }
+  },
+  "CS604PC": {
+    "subject": "Machine Learning Lab  \n \nB",
+    "units": {
+      "Course Objective": "The objective of this lab is to get an overview of the various machine learning techniques and can demonstrate them using python.",
+      "Course Outcomes": "Understand modern notions in predictive data analysis, Select data, model selection, model complexity and identify the trends, Understand a range of machine learning algorithms along with their strengths and weaknesses, Build predictive models from data and analyze their performance",
+      "List of Experiments": "1. Write a python program to compute Central Tendency Measures: Mean, Median, Mode Measure of Dispersion: Variance, Standard Deviation, 2. Study of Python Basic Libraries such as Statistics, Math, Numpy and Scipy, 3. Study of Python Libraries for ML application such as Pandas and Matplotlib, 4. Write a Python program to implement Simple Linear Regression, 5. Implementation of Multiple Linear Regression for House Price Prediction using sklearn, 6. Implementation of Decision tree using sklearn and its parameter tuning, 7. Implementation of KNN using sklearn, 8. Implementation of Logistic Regression using sklearn, 9. Implementation of K-Means Clustering, 10. Performance analysis of Classification Algorithms on a specific dataset (Mini Project)"
+    }
+  },
+  "CS605PC": {
+    "subject": "Artificial Intelligence Lab \n \nB",
+    "units": {
+      "Introduction to AI": "Basic principles of AI toward problem solving, knowledge representation, and learning.",
+      "Experiments": "1. Breadth First Search\n2. Depth First Search\n3. Tic-Tac-Toe game\n4. 8-Puzzle problem\n5. Water-Jug problem\n6. Travelling Salesman Problem\n7. Tower of Hanoi\n8. Monkey Banana Problem\n9. Alpha-Beta Pruning\n10. 8-Queens Problem"
+    }
+  },
+  "CS611PE": {
+    "subject": "Full Stack Development Lab",
+    "units": {
+      "Introduction to Full Stack Development": "Introduce fast, efficient, interactive and scalable web applications using run time environment provided by the full stack components.",
+      "Node JS and React Applications": "Design flexible and responsive Web applications using Node JS, React, Express and Angular. Perform CRUD operations with MongoDB on huge amount of data. Develop real time applications using react components. Use various full stack modules to handle http requests and responses.",
+      "Experiments": "1. Create an application to setup node JS environment and display “Hello World”. 2. Create a Node JS application for user login system. 3. Write a Node JS program to perform read, write and other operations on a file. 4. Write a Node JS program to read form data from query string and generate response using NodeJS. 5. Create a food delivery website where users can order food from a particular restaurant listed in the website for handling http requests and responses using NodeJS. 6. Implement a program with basic commands on databases and collections using MongoDB. 7. Implement CRUD operations on the given dataset using MongoDB. 8. Perform Count, Limit, Sort, and Skip operations on the given collections using MongoDB. 9. Develop an angular JS form to apply CSS and Events. 10. Develop a Job Registration form and validate it using angular JS. 11. Write an angular JS application to access JSON file data of an employee from a server using $http service. 12. Develop a web application to manage student information using Express and Angular JS. 13. Write a program to create a simple calculator Application using React JS. 14. Write a program to create a voting application using React JS. 15. Develop a leave management system for an organization where users can apply different types of leaves such as casual leave and medical leave. They also can view the available number of days using react application. 16. Build a music store application using react components and provide routing among the web pages. 17. Create a react application for an online store which consist of registration, login, product information pages and implement routing to navigate through these pages."
+    }
+  },
+  "CS612PE": {
+    "subject": "Internet Of Things Lab",
+    "units": {
+      "Introduction to Raspberry Pi Platform": "To introduce the raspberry PI platform, that is widely used in IoT applications",
+      "Implementation of Distance Sensor on IoT Devices": "To introduce the implementation of distance sensor on IoT devices"
+    }
+  },
+  "CS613PE": {
+    "subject": "Scripting Languages Lab",
+    "units": {
+      "Introduction to Scripting Languages": "Concepts of scripting languages for developing web based projects, applications of Ruby, TCL, Perl scripting languages",
+      "Ruby Programming": "Ruby script to create a new string, compute circle parameter and area, reverse order of names, find file extension, find greatest of three numbers, print odd numbers, check integers and temperatures, print array elements, retrieve total marks",
+      "TCL Programming": "TCL script to find factorial, multiply numbers, sort a list, create, append, traverse, concatenate a list, compare file modified times, copy and translate a file",
+      "Perl Programming": "Perl script to find the largest number, print multiplication tables, implement list manipulating functions, substitute word in a string, validate IP and email addresses, print file in reverse order"
+    }
+  },
+  "CS614PE": {
+    "subject": "Mobile Application Development Lab",
+    "units": {
+      "Introduction to Android Development": "Developing Applications in an android environment, developing user interface applications, developing URL related applications",
+      "Android Application Development Experiments": "1. Creating Android applications to display user input, 2. Creating screens with various input fields and layouts, 3. Developing applications with fragments and rotation events, 4. Implementing actions using intents, 5. Inserting notifications and displaying toast messages, 6. Implementing login verification using text file data, 7. Creating user registration application with database storage, 8. Verifying login details with database, 9. Creating admin application for user table management, 10. Displaying phone contacts details, 11. Saving and retrieving user information using shared preferences, 12. Creating and modifying alarms"
+    }
+  },
+  "CS615PE": {
+    "subject": "Software Testing Methodologies Lab",
+    "units": {
+      "Prerequisites": "A basic knowledge of programming.",
+      "Course Objectives": "To provide knowledge of software testing methods. To develop skills in automation of software testing and software test automation management using the latest tools.",
+      "Course Outcomes": "Design and develop the best test strategies in accordance with the development model. Design and develop GUI, Bitmap and database checkpoints. Develop database checkpoints for different checks. Perform batch testing with and without parameter passing.",
+      "List of Experiments": "1. Recording in context sensitive mode and analog mode. 2. GUI checkpoint for single property. 3. GUI checkpoint for single object/window. 4. GUI checkpoint for multiple objects. 5. a. Bitmap checkpoint for object/window. b. Bitmap checkpoint for screen area. 6. Database checkpoint for Default check. 6. Database checkpoint for custom check. 6. Database checkpoint for runtime record check. 6. a. Data driven test for dynamic test data submission. b. Data driven test through flat files. c. Data driven test through front grids. d. Data driven test through excel test. a. Batch testing without parameter passing. b. Batch testing with parameter passing. 11. Data driven batch. 11. Silent mode test execution without any interruption. 12. Test case for calculator in windows application.",
+      "TEXT BOOKS": "1. Software Testing techniques, Baris Beizer, 2nd Edition, Dreamtech. 2. Software Testing Tools, Dr. K.V.K.K.Prasad, Dreamtech.",
+      "REFERENCE BOOKS": "1. The craft of software testing, Brian Marick, Pearson Education. 2. Software Testing Techniques – SPD(Oreille). 3. Software Testing in the Real World, Edward Kit, Pearson. 4. Effective methods of Software Testing, Perry, John Wiley. 5. Art of Software Testing, Meyers, John Wiley."
+    }
+  },
+  "CS606PC": {
+    "subject": "Big Data-Spark  \n \nB",
+    "units": {
+      "Big Data Analytics and Hadoop Architecture": "Study of big data architecture, Hadoop architecture",
+      "Loading DataSet in to HDFS for Spark Analysis": "Installation of Hadoop, cluster management, single node cluster setup, multi-node cluster differences, accessing WEB-UI and ports, installing and accessing environments like Hive and Sqoop",
+      "File management tasks & Basic linux commands": "Creating directory in HDFS, moving directories, listing contents, uploading and downloading files in HDFS, file content checks, copying and moving files, local to HDFS file operations, file and path removal, displaying file lines and length, file permissions check, zipping and unzipping files, copy and paste commands",
+      "Map-reducing": "Map-reduce definition, stages and terminologies, Word-count program explanation",
+      "Implementing Matrix-Multiplication with Hadoop Map-reduce": "Matrix multiplication implementation",
+      "Compute Average Salary and Total Salary by Gender for an Enterprise": "Salary computation by gender",
+      "Creating hive tables and operations": "Creating hive tables, loading data to external hive tables, filterations, updates, joins, user-defined functions on hive tables",
+      "Creating SQL table of employees and encryption": "Creating SQL tables, moving data to Hive, filtering tables, UDF encryption with AES-algorithm, decryption",
+      "Pyspark Definition and RDDs": "Pyspark introduction, RDDs creation, Spark RDD operations",
+      "Performing pyspark transformations": "Map and flatMap operations, word removal, groupBy, word count, partition-based tasks, RDD unions, RDD joins",
+      "Pyspark sparkconf-Attributes and applications": "Pyspark spark conf, creating spark session, reading and moving CSV files"
+    }
+  },
+  "MC609": {
+    "subject": "Environmental Science \nB",
+    "units": {
+      "Ecosystems": "Ecosystems: Definition, Scope, and Importance of ecosystem. Classification, structure, and function of an ecosystem, Food chains, food webs, and ecological pyramids. Flow of energy, Biogeochemical cycles, Bioaccumulation, Biomagnification, ecosystem value, services and carrying capacity, Field visits.",
+      "Natural Resources": "Natural Resources: Classification of Resources: Living and Non-Living resources, water resources: use and over utilization of surface and ground water, floods and droughts, Dams: benefits and problems. Mineral resources: use and exploitation, environmental effects of extracting and using mineral resources, Land resources: Forest resources, Energy resources: growing energy needs, renewable and non-renewable energy sources, use of alternate energy source, case studies.",
+      "Biodiversity and Biotic Resources": "Biodiversity and Biotic Resources: Introduction, Definition, genetic, species and ecosystem diversity. Value of biodiversity; consumptive use, productive use, social, ethical, aesthetic and optional values. India as a mega diversity nation, Hot spots of biodiversity. Field visit. Threats to biodiversity: habitat loss, poaching of wildlife, man-wildlife conflicts; conservation of biodiversity: In-Situ and Ex-situ conservation. National Biodiversity act.",
+      "Environmental Pollution and Control Technologies": "Environmental Pollution and Control Technologies: Environmental Pollution: Classification of pollution, Air Pollution: Primary and secondary pollutants, Automobile and Industrial pollution, Ambient air quality standards. Water pollution: Sources and types of pollution, drinking water quality standards. Soil Pollution: Sources and types, Impacts of modern agriculture, degradation of soil. Noise Pollution: Sources and Health hazards, standards, Solid waste: Municipal Solid Waste management, composition and characteristics of e-Waste and its management. Pollution control technologies: Wastewater Treatment methods: Primary, secondary and Tertiary. Overview of air pollution control technologies, Concepts of bioremediation. Global Environmental Issues and Global Efforts: Climate change and impacts on human environment. Ozone depletion and Ozone depleting substances (ODS). Deforestation and desertification. International conventions / Protocols: Earth summit, Kyoto protocol, and Montréal Protocol. NAPCC-GoI Initiatives.",
+      "Environmental Policy, Legislation & EIA": "Environmental Policy, Legislation & EIA: Environmental Protection act, Legal aspects Air Act- 1981, Water Act, Forest Act, Wild life Act, Municipal solid waste management and handling rules, biomedical waste management and handling rules, hazardous waste management and handling rules. EIA: EIA structure, methods of baseline data acquisition. Overview on Impacts of air, water, biological and Socio-economical aspects. Strategies for risk assessment, Concepts of Environmental Management Plan (EMP). Towards Sustainable Future: Concept of Sustainable Development Goals, Population and its explosion, Crazy Consumerism, Environmental Education, Urban Sprawl, Human health, Environmental Ethics, Concept of Green Building, Ecological Foot Print, Life Cycle assessment (LCA), Low carbon life style."
+    }
+  },
+  "CS701PC": {
+    "subject": "Cryptography And Network Security \n \nB",
+    "units": {
+      "Security Concepts": "Introduction, The need for security, Security approaches, Principles of security, Types of Security attacks, Security services, Security Mechanisms, A model for Network Security Cryptography Concepts and Techniques: Introduction, plain text and cipher text, substitution techniques, transposition techniques, encryption and decryption, symmetric and asymmetric key cryptography, steganography, key range and key size, possible types of attacks.",
+      "Symmetric key Ciphers": "Block Cipher principles, DES, AES, Blowfish, RC5, IDEA, Block cipher operation, Stream ciphers, RC4. Asymmetric key Ciphers: Principles of public key cryptosystems, RSA algorithm, Elgamal Cryptography, Diffie-Hellman Key Exchange, Knapsack Algorithm.",
+      "Cryptographic Hash Functions": "Message Authentication, Secure Hash Algorithm (SHA-512), Message authentication codes: Authentication requirements, HMAC, CMAC, Digital signatures, Elgamal Digital Signature Scheme. Key Management and Distribution: Symmetric Key Distribution Using Symmetric & Asymmetric Encryption, Distribution of Public Keys, Kerberos, X.509 Authentication Service, Public – Key Infrastructure",
+      "Transport-level Security": "Web security considerations, Secure Socket Layer and Transport Layer Security, HTTPS, Secure Shell (SSH) Wireless Network Security: Wireless Security, Mobile Device Security, IEEE 802.11 Wireless LAN, IEEE 802.11i Wireless LAN Security",
+      "E-Mail Security": "Pretty Good Privacy, S/MIME IP Security: IP Security overview, IP Security architecture, Authentication Header, Encapsulating security payload, Combining security associations, Internet Key Exchange Case Studies on Cryptography and security: Secure Multiparty Calculation, Virtual Elections, Single sign On, Secure Inter-branch Payment Transactions, Cross site Scripting Vulnerability."
+    }
+  },
+  "CS702PC": {
+    "subject": "Compiler Design \n \nB",
+    "units": {
+      "Introduction": "The structure of a compiler, the science of building a compiler, programming language basics Lexical Analysis: The Role of the Lexical Analyzer, Input Buffering, Recognition of Tokens, The Lexical-Analyzer Generator Lex, Finite Automata, From Regular Expressions to Automata, Design of a Lexical-Analyzer Generator, Optimization of DFA-Based Pattern Matchers.",
+      "Syntax Analysis": "Introduction, Context-Free Grammars, Writing a Grammar, Top-Down Parsing, Bottom-Up Parsing, Introduction to LR Parsing: Simple LR, More Powerful LR Parsers, Using Ambiguous Grammars and Parser Generators.",
+      "Syntax-Directed Translation": "Syntax-Directed Definitions, Evaluation Orders for SDD's, Applications of Syntax-Directed Translation, Syntax-Directed Translation Schemes, Implementing L-Attributed SDD's. Intermediate-Code Generation: Variants of Syntax Trees, Three-Address Code, Types and Declarations, Type Checking, Control Flow, Switch-Statements, Intermediate Code for Procedures.",
+      "Run-Time Environments": "Stack Allocation of Space, Access to Nonlocal Data on the Stack, Heap Management, Introduction to Garbage Collection, Introduction to Trace-Based Collection. Code Generation: Issues in the Design of a Code Generator, The Target Language, Addresses in the Target Code, Basic Blocks and Flow Graphs, Optimization of Basic Blocks, A Simple Code Generator, Peephole Optimization, Register Allocation and Assignment, Dynamic Programming Code-Generation",
+      "Machine-Independent Optimization": "The Principal Sources of Optimization, Introduction to Data-Flow Analysis, Foundations of Data-Flow Analysis, Constant Propagation, Partial-Redundancy Elimination, Loops in Flow Graphs."
+    }
+  },
+  "CS741PE": {
+    "subject": "Graph Theory",
+    "units": {
+      "Introduction": "Introduction -Discovery of graphs, Definitions, Subgraphs, Isomorphic graphs, Matrix representations of graphs, Degree of a vertex, Directed walks, paths and cycles, Connectivity in digraphs, Eulerian and Hamilton digraphs, Eulerian digraphs, Hamilton digraphs, Special graphs, Complements, Larger graphs from smaller graphs, Union, Sum, Cartesian Product, Composition, Graphic sequences, Graph theoretic model of the LAN problem, Havel-Hakimi criterion, Realization of a graphic sequence.",
+      "Connected graphs and shortest paths": "Connected graphs and shortest paths - Walks, trails, paths, cycles, Connected graphs, Distance, Cut-vertices and cut-edges, Blocks, Connectivity, Weighted graphs and shortest paths, Weighted graphs, Dijkstra's shortest path algorithm, Floyd-Warshall shortest path algorithm.",
+      "Trees": "Trees- Definitions and characterizations, Number of trees, Cayley's formula, Kircho ↵-matrix-tree theorem, Minimum spanning trees, Kruskal's algorithm, Prim's algorithm, Special classes of graphs, Bipartite Graphs, Line Graphs, Chordal Graphs, Eulerian Graphs, Fleury's algorithm, Chinese Postman problem, Hamilton Graphs, Introduction, Necessary conditions and sufficient conditions.",
+      "Independent sets coverings and matchings": "Independent sets coverings and matchings – Introduction, Independent sets and coverings: basic equations, Matchings in bipartite graphs, Hall's Theorem, König's Theorem, Perfect matchings in graphs, Greedy and approximation algorithms.",
+      "Vertex Colorings": "Vertex Colorings- Basic definitions , Cliques and chromatic number, Mycielski's theorem, Greedy coloring algorithm, Coloring of chordal graphs, Brooks theorem, Edge Colorings, Introduction and Basics, Gupta-Vizing theorem, Class-1 and Class-2 graphs, Edge-coloring of bipartite graphs, Class-2 graphs, Hajos union and Class-2 graphs, A scheduling problem and equitable edge-coloring."
+    }
+  },
+  "CS742PE": {
+    "subject": "Cyber Security",
+    "units": {
+      "Introduction to Cyber Security": "Basic Cyber Security Concepts, layers of security, Vulnerability, threat, Harmful acts, Internet Governance – Challenges and Constraints, Computer Criminals, CIA Triad, Assets and Threat, motive of attackers, active attacks, passive attacks, Software attacks, hardware attacks, Cyber Threats-Cyber Warfare, Cyber Crime, Cyber terrorism, Cyber Espionage, etc., Comprehensive Cyber Security Policy.",
+      "Cyberspace and the Law & Cyber Forensics": "Introduction, Cyber Security Regulations, Roles of International Law. The INDIAN Cyberspace, National Cyber Security Policy. Introduction, Historical background of Cyber forensics, Digital Forensics Science, The Need for Computer Forensics, Cyber Forensics and Digital evidence, Forensics Analysis of Email, Digital Forensics Lifecycle, Forensics Investigation, Challenges in Computer Forensics.",
+      "Cybercrime: Mobile and Wireless Devices": "Introduction, Proliferation of Mobile and Wireless Devices, Trends in Mobility, Credit card Frauds in Mobile and Wireless Computing Era, Security Challenges Posed by Mobile Devices, Registry Settings for Mobile Devices, Authentication service Security, Attacks on Mobile/Cell Phones, Organizational security Policies and Measures in Mobile Computing Era, Laptops.",
+      "Cyber Security: Organizational Implications": "Introduction, cost of cybercrimes and IPR issues, web threats for organizations, security and privacy implications, social media marketing: security risks and perils for organizations, social computing and the associated challenges for organizations.",
+      "Privacy Issues: Basic Data Privacy Concepts": "Fundamental Concepts, Data Privacy Attacks, Data linking and profiling, privacy policies and their specifications, privacy policy languages, privacy in different domains- medical, financial, etc. Cybercrime: Examples and Mini-Cases Examples: Official Website of Maharashtra Government Hacked, Indian Banks Lose Millions of Rupees, Parliament Attack, Pune City Police Bust Nigerian Racket, e-mail spoofing instances. Mini-Cases: The Indian Case of online Gambling, An Indian Case of Intellectual Property Crime, Financial Frauds in Cyber Domain."
+    }
+  },
+  "CS743PE": {
+    "subject": "Soft Computing",
+    "units": {
+      "Introduction to Soft Computing": "Evolutionary Computing, \"Soft\" computing versus \"Hard\" computing, Soft Computing Methods, Recent Trends in Soft Computing, Characteristics of Soft computing, Applications of Soft Computing Techniques.",
+      "Fuzzy Systems": "Fuzzy Sets, Fuzzy Relations, Fuzzy Logic, Fuzzy Rule-Based Systems",
+      "Fuzzy Decision Making, Particle Swarm Optimization": "",
+      "Genetic Algorithms": "Basic Concepts, Basic Operators for Genetic Algorithms, Crossover and Mutation Properties, Genetic Algorithm Cycle, Fitness Function, Applications of Genetic Algorithm.",
+      "Rough Sets, Rule Induction, and Discernibility Matrix, Integration of Soft Computing Techniques": ""
+    }
+  },
+  "CS744PE": {
+    "subject": "Cloud Computing",
+    "units": {
+      "Computing Paradigms, Cloud Computing Fundamentals, Cloud Computing Architecture and Management": "Cloud Computing Fundamentals, Cloud Computing Architecture and Management",
+      "Cloud Deployment Models, Cloud Service Models, Technological Drivers for Cloud Computing: SOA and Cloud, Multicore Technology, Web 2.0 and Web 3.0, Pervasive Computing, Operating System, Application Environment": "Cloud Deployment Models, Cloud Service Models, Technological Drivers for Cloud Computing: SOA and Cloud, Multicore Technology, Web 2.0 and Web 3.0, Pervasive Computing, Operating System, Application Environment",
+      "Virtualization, Programming Models for Cloud Computing: MapReduce, Cloud Haskell, Software Development in Cloud": "Virtualization, Programming Models for Cloud Computing: MapReduce, Cloud Haskell, Software Development in Cloud",
+      "Networking for Cloud Computing: Introduction, Overview of Data Center Environment, Networking Issues in Data Centers, Transport Layer Issues in DCNs, Cloud Service Providers": "Networking for Cloud Computing: Introduction, Overview of Data Center Environment, Networking Issues in Data Centers, Transport Layer Issues in DCNs, Cloud Service Providers",
+      "Security in Cloud Computing, and Advanced Concepts in Cloud Computing": "Security in Cloud Computing, and Advanced Concepts in Cloud Computing"
+    }
+  },
+  "CS745PE": {
+    "subject": "Ad-Hoc & Sensor Networks",
+    "units": {
+      "Introduction to Ad Hoc Networks": "Characteristics of MANETs, Applications of MANETs and Challenges of MANETs. Routing in MANETs Criteria for classification, Taxonomy of MANET routing algorithms, Topology-based routing algorithms- Proactive: DSDV, WRP; Reactive: DSR, AODV, TORA; Hybrid: ZRP; Position- based routing algorithms- Location Services-DREAM, Quorum-based, GLS; Forwarding Strategies, Greedy Packet, Restricted Directional Flooding-DREAM, LAR; Other routing algorithms-QoS Routing, CEDAR.",
+      "Data Transmission": "Broadcast Storm Problem, Rebroadcasting Schemes-Simple-flooding, Probability-based Methods, Area- based Methods, Neighbour Knowledge-based: SBA, Multipoint Relaying, AHBP. Multicasting: Tree-based: AMRIS, MAODV; Mesh-based: ODMRP, CAMP; Hybrid: AMRoute, MCEDAR.",
+      "Geocasting": "Data-transmission Oriented-LBM; Route Creation Oriented-GeoTORA, MGR .",
+      "TCP over Ad Hoc": "TCP protocol overview, TCP and MANETs, Solutions for TCP over Ad hoc",
+      "Basics of Wireless Sensors and Lower Layer Issues": "Applications, Classification of sensor networks, Architecture of sensor network, Physical layer, MAC layer, Link layer, Routing Layer.",
+      "Upper Layer Issues of WSN": "Transport layer, High-level application layer support, Adapting to the inherent dynamic nature of WSNs."
+    }
+  },
+  "CS751PE": {
+    "subject": "Advanced Algorithms",
+    "units": {
+      "Introduction to Algorithms, Classification of Algorithms, Asymptotic Analysis, Introduction to Recurrence equations": "Linear recurrences, Non-linear recurrences, Formulation of recurrence equations, techniques for solving recurrence equations, Solving recurrence equations using polynomial reduction, Master’s theorem, Graph: Definitions and Elementary Algorithms: Shortest path by BFS, shortest path in edge-weighted case (Dijkstra's), depth-first search and computation of strongly connected components, Multistage Graph, topological sorting",
+      "Graph Matching, Matroids, Shortest Path in Graphs": "Algorithm to compute maximum matching, Characterization of maximum matching by augmenting paths, Edmond's Blossom algorithm to compute augmenting path, Bipartite matching problem, Introduction to greedy paradigm, algorithm to compute a maximum weight maximal independent set, Optimal tree problems- optimal merge, huffman coding, tree vertex splitting problem, Floyd-Warshall algorithm, Travelling Sales Person Problem and introduction to dynamic programming paradigm, Optimal Graph Problems - Minimum Spanning Tree, Single source shortest path",
+      "Flow-Networks, Matrix Computations": "Maxflow - mincut theorem, Ford-Fulkerson Method to compute maximum flow, Edmond-Karp maximum-flow algorithm, Strassen's algorithm and introduction to divide and conquer paradigm, Chain Matrix Multiplication, Matrix operations – Gaussian Elimination method, LUP-decomposition, Crout’s method of decomposition, inverse of a triangular matrix",
+      "Modulo Representation of integers/polynomials, String Algorithms": "Chinese Remainder Theorem, Conversion between base-representation and modulo-representation, interpolation problem, Multiplication of long integers by using Divide and Conquer paradigm, Schonhage-Strassen’s Integer Multiplication algorithm, Naïve String, Rabin Karp, KMP, Boyer Moore, Harspool algorithms",
+      "Basics of Computational Complexity, Randomized algorithms, Approximation algorithms": "Introduction to computational complexity, complexity classes, Satisfiability problem and Cook’s theorem, Examples of NP- Complete problems, Introduction, Types of Randomized algorithms, Example of Randomized algorithms, Introduction, Types of Approximation algorithms, Examples of Approximation algorithms"
+    }
+  },
+  "CS752PE": {
+    "subject": "Agile Methodology",
+    "units": {
+      "Introduction Extreme Programming (XP) - Agile Development": "Why Agile?, Understanding Success, Beyond Deadlines, Importance of Organizational Success, Introduction to Agility, Agile methods-Scrum and XP, Manifesto for Agile Software Development, Principles of Agile Process. Understanding XP (Extreme Programming) - XP life cycle, XP team, XP Concepts, Adopting XP - Knowing whether XP is suitable, Implementing XP, assessing Agility, Practicing XP - Thinking, Pair Programming, Energized work, Informative Workspace, Root cause Analysis, Retrospectives.",
+      "Collaborating": "Trust, Sit together, Real customer involvement, Ubiquitous language, Stand-Up meetings, coding standards, Iteration demo, Reporting.",
+      "Releasing": "Bugfree Release, Version Control, Ten-Minute Build, continuous integration, Collective ownership and Documentation.",
+      "Planning": "Version, Release Planning, The Planning Game, Risk Management, Iteration Planning, Slack, Stories, and Estimating",
+      "Developing": "Incremental requirements, Customer tests, Test driven development, Refactoring, Incremental design and architecture, spike solutions, Performance optimization, Exploratory testing."
+    }
+  },
+  "CS753PE": {
+    "subject": "Robotic Process Automation",
+    "units": {
+      "Robotic Process Automation": "Introduction , Scope and techniques of automation, Robotic process automation, Components of RPA, RPA platforms, About UiPath, UIPath Stack Uipath Studio, Uipath Robot, Types of Robots, UiPath Orchestrator, UIPath Studio Projects, User interface, The User Interface: Task recorder, Advanced UI interactions: Input methods, Output methods",
+      "Sequence, Flowchart, and Control Flow": "Sequencing the workflow, Activities, Control Flow, various types of loops and decision making, Data Manipulation: Variables and scope, Collections, Arguments – Purpose and use, Data table usage with examples, File operation with step-by-step example, CSV/Excel to data table and vice versa",
+      "Taking Control of the Controls": "Finding and attaching windows, Finding the control, Techniques for waiting for a control, Act on controls – mouse and keyboard activities, Handling events, revisit recorder, When to use OCR, Types of OCR available, How to use OCR, Plugins and Extensions: Terminal Plugin, SAP Automation, Citrix automation and Credential management",
+      "Handling User Events and Assistant Bots": "Assistant bots, Monitoring system event triggers, Monitoring image and element triggers, Launching an assistant bot on a keyboard event, Exception Handling, Debugging, and Logging: Exception handling, Common exceptions and ways to handle them, Logging and taking screenshots, Debugging techniques, Collecting crash dumps, Error reporting",
+      "Managing and Maintaining the Code": "Project organization, nesting workflows, Reusability of workflows, Commenting techniques, State Machine, When to use Flowcharts, State Machines, or Sequences, Using config files, Deploying and Maintaining the Bot: Publishing using publish utility, using Orchestration Server to control bots, deploy bots, License Management, Publishing and Managing updates"
+    }
+  },
+  "CS754PE": {
+    "subject": "Blockchain Technology",
+    "units": {
+      "Fundamentals of Blockchain": "Introduction, Origin of Blockchain, Blockchain Solution, Components of Blockchain, Block in a Blockchain, The Technology and the Future. Blockchain Types and Consensus Mechanism: Introduction, Decentralization and Distribution, Types of Blockchain, Consensus Protocol. Cryptocurrency – Bitcoin, Altcoin and Token: Introduction, Bitcoin and the Cryptocurrency, Cryptocurrency Basics, Types of Cryptocurrencies, Cryptocurrency Usage.",
+      "Public Blockchain System": "Introduction, Public Blockchain, Popular Public Blockchains, The Bitcoin Blockchain, Ethereum Blockchain. Smart Contracts: Introduction, Smart Contract, Characteristics of a Smart Contract, Types of Smart Contracts, Types of Oracles, Smart Contracts in Ethereum, Smart Contracts in Industry.",
+      "Private Blockchain System": "Introduction, Key Characteristics of Private Blockchain, Need of Private Blockchain, Private Blockchain Examples, Private Blockchain and Open Source, E-commerce Site Example, Various Commands (Instructions) in E-commerce Blockchain, Smart Contract in Private Environment, State Machine, Different Algorithms of Permissioned Blockchain, ByzantineFault, Multichain. Consortium Blockchain: Introduction, Key Characteristics of Consortium Blockchain, Need of Consortium Blockchain, Hyperledger Platform, Overview of Ripple, Overview of Corda. Initial Coin Offering: Introduction, Blockchain Fundraising Methods, Launching an ICO, Investing in an ICO, Pros and Cons of Initial Coin Offering, Successful Initial Coin Offerings, Evolution of ICO, ICO Platforms.",
+      "Security in Blockchain": "Introduction, Security Aspects in Bitcoin, Security and Privacy Challenges of Blockchain in General, Performance and Scalability, Identity Management and Authentication, Regulatory Compliance and Assurance, Safeguarding Blockchain Smart Contract (DApp), Security Aspects in Hyperledger Fabric. Applications of Blockchain: Introduction, Blockchain in Banking and Finance, Blockchain in Education, Blockchain in Energy, Blockchain in Healthcare, Blockchain in Real-estate, Blockchain In Supply Chain, The Blockchain and IoT. Limitations and Challenges of Blockchain.",
+      "Blockchain Case Studies": "Case Study 1 – Retail, Case Study 2 – Banking and Financial Services, Case Study 3 – Healthcare, Case Study 4 – Energy and Utilities. Blockchain Platform using Python: Introduction, Learn How to Use Python Online Editor, Basic Programming Using Python, Python Packages for Blockchain. Blockchain platform using Hyperledger Fabric: Introduction, Components of Hyper ledger Fabric Network, Chain codes from Developer.ibm.com, Blockchain Application Using Fabric Java SDK."
+    }
+  },
+  "CS755PE": {
+    "subject": "Software Process & Project Management",
+    "units": {
+      "Software Process Maturity": "Software maturity Framework, Principles of Software Process Change, Software Process Assessment, The Initial Process, The Repeatable Process, The Defined Process, The Managed Process, The Optimizing Process, Process Reference Models Capability Maturity Model (CMM), CMMI, PCMM, PSP, TSP)",
+      "Software Project Management Renaissance": "Conventional Software Management, Evolution of Software Economics, Improving Software Economics, Life-Cycle Phases and Process artifacts Engineering and Production stages, inception phase, elaboration phase, construction phase, transition phase, artifact sets, management artifacts, engineering artifacts and pragmatic artifacts, model-based software architectures",
+      "Workflows and Checkpoints of process": "Software process workflows, Iteration workflows, Major milestones, minor milestones, periodic status assessments, Process Planning Work breakdown structures, Planning guidelines, cost and schedule estimating process, iteration planning process, Pragmatic planning",
+      "Project Organizations": "Line-of- business organizations, project organizations, evolution of organizations, process automation. Project Control and process instrumentation, The seven-core metrics, management indicators, quality indicators, life-cycle expectations, Pragmatic software metrics, metrics automation",
+      "CCPDS-R Case Study and Future Software Project Management Practices": "Modern Project Profiles, Next-Generation software Economics, Modern Process Transitions"
+    }
+  },
+  "CS703PC": {
+    "subject": "Cryptography And Network Security Lab  \n \nB",
+    "units": {
+      "Introduction to Information Security": "Explain the objectives of information security. Explain the importance and application of confidentiality, integrity, authentication, and availability.",
+      "Cryptographic Algorithms": "Understand various cryptographic algorithms.",
+      "Basic Cryptographic Algorithms and Security Issues": "Understand basic cryptographic algorithms, message and web authentication, and security issues. Identify information system requirements for both client and server. Understand the current legal issues towards information security.",
+      "Experiments": {
+        "Experiment 1": "Write a C program that contains a string (char pointer) with a value ‘Hello world’. The program should XOR each character in this string with 0 and display the result.",
+        "Experiment 2": "Write a C program that contains a string (char pointer) with a value ‘Hello world’. The program should AND or and XOR each character in this string with 127 and display the result.",
+        "Experiment 3": "Write a Java program to perform encryption and decryption using the following algorithms: a. Ceaser cipher b. Substitution cipher c. Hill Cipher",
+        "Experiment 4": "Write a C/JAVA program to implement the DES algorithm logic.",
+        "Experiment 5": "Write a C/JAVA program to implement the Blowfish algorithm logic.",
+        "Experiment 6": "Write a C/JAVA program to implement the Rijndael algorithm logic.",
+        "Experiment 7": "Write the RC4 logic in Java Using Java cryptography; encrypt the text “Hello world” using Blowfish. Create your own key using Java key tool.",
+        "Experiment 8": "Write a Java program to implement the RSA algorithm.",
+        "Experiment 9": "Implement the Diffie-Hellman Key Exchange mechanism using HTML and JavaScript.",
+        "Experiment 10": "Calculate the message digest of a text using the SHA-1 algorithm in JAVA.",
+        "Experiment 11": "Calculate the message digest of a text using the MD5 algorithm in JAVA."
+      }
+    }
+  },
+  "CS704PC": {
+    "subject": "Compiler Design Lab  \n \nB",
+    "units": {
+      "Introduction to Compiler Design": "Various phases in the design of a compiler, design of top-down and bottom-up parsers, syntax directed translation schemes, introduction to lex and yacc tools.",
+      "Symbol Table Implementation": "Implementation of symbol table.",
+      "Lexical Analysis": "Develop a lexical analyzer to recognize patterns like identifiers, constants, comments, operators, etc. Implementation of lexical analyzer using lex tool.",
+      "Yacc Specification": "Generate yacc specification for recognizing valid arithmetic expressions and variables. Implementation of a calculator using lex and yacc.",
+      "Abstract Syntax Tree Generation": "Convert BNF rules into yacc form and write code to generate abstract syntax tree.",
+      "Type Checking and Storage Allocation": "Implement type checking and any one storage allocation strategy (heap, stack, static).",
+      "Lex Program": "Write a lex program to count the number of words and lines in a given file or program.",
+      "Lexical Analyzer Implementation": "Write a 'C' program to implement a lexical analyzer using a C program.",
+      "Recursive Descent Parser": "Write recursive descent parsers for given grammars.",
+      "First Function Calculation": "Write a C program to calculate the first function for a given grammar.",
+      "Top-Down Parser Implementation": "Write a YACC program to implement a top-down parser for a given grammar.",
+      "Algebraic Expression Evaluation": "Write a YACC program to evaluate algebraic expressions."
+    }
+  },
+  "CS801PC": {
+    "subject": "Organizational Behaviour \n \nB",
+    "units": {
+      "Organizational Behaviour": "Definition, need and importance of organizational behaviour – Nature and scope – Frame work – Organizational behaviour models.",
+      "Individual Behaviour": "Personality – types – Factors influencing personality – Theories – Learning – Types of learners – The learning process – Learning theories – Organizational behaviour modification, Misbehaviour – Types – Management Intervention. Emotions - Emotional Labour – Emotional Intelligence – Theories. Attitudes – Characteristics – Components – Formation – Measurement- Values. Perceptions – Importance – Factors influencing perception – Interpersonal perception- Impression Management. Motivation – importance – Types – Effects on work behavior.",
+      "Group Behaviour": "Organization structure – Formation – Groups in organizations – Influence – Group dynamics – Emergence of informal leaders and working norms – Group decision making techniques – Team building - Interpersonal relations – Communication – Control.",
+      "Leadership and Power": "Meaning – Importance – Leadership styles – Theories of leadership – Leaders Vs Managers – Sources of power – Power centers – Power and Politics.",
+      "Dynamics of Organizational Behaviour": "Organizational culture and climate – Factors affecting organizational climate – Importance. Job satisfaction – Determinants – Measurements – Influence on behavior. Organizational change – Importance – Stability Vs Change – Proactive Vs Reaction change – the change process – Resistance to change – Managing change. Stress – Work Stressors – Prevention and Management of stress – Balancing work and Life. Organizational development – Characteristics – objectives –. Organizational effectiveness"
+    }
+  },
+  "CS861PE": {
+    "subject": "Computational Complexity",
+    "units": {
+      "Introduction": "Algorithms and complexity, Basic Complexity Classes-Deterministic time and the class P. Computational Tasks and models: Computational tasks – Search problems, Decision problems, Uniform models- Overview, General Principles, Concrete Model, Halting problem, restricted models.",
+      "P vs. NP": "Efficient Computation, The Search Version (Finding vs. Checking), The Decision Version (Proving Vs Verifying), Equivalence of the two formulations, Optimal Search Algorithms for NP Polynomial time reduction: The general notation of a Reduction, Reducing Optimization Problems to search problems, Self-Reducibility of search problems",
+      "NP – Completeness": "Definition, Cook’s theorem, Existence of NP Complete Problems bounded halting and non-halting, Natural NP Complete Problems – The NP completeness of CSAT, The NP Completeness of SAT, Combinatorics and Graph Theory, additional properties of the standard reductions, Negative applications of NP Completeness, Positive applications of NP Completeness, NP Sets, Reflections on Complete problems, NP –complete optimization problems.",
+      "Diagonalization": "Time Hierarchy theorem, Space Hierarchy theorem, Non-deterministic Time Hierarchy theorem, Ladner’s theorem. Space Complexity: Definition of space bounded computation, PSPACE completeness, NL Completeness, some space complexity classes– Savitch’s theorem, Savitch’s theorem, The essence of PSPACE The polynomial time hierarchy and alternations: polynomial hierarchy, time versus alternations, properties of polynomial hierarchy, Complete problems in PH.",
+      "Randomized computation": "Probabilistic Turing machine, one sided and zero-sided error, Randomized reduction, Randomized space bounded computation. Decision trees: Graphs and Decision Trees, Monotonic Graph properties, Topological criterion, Randomized decision trees."
+    }
+  },
+  "CS862PE": {
+    "subject": "Distributed Systems",
+    "units": {
+      "Characterization of Distributed Systems": "Examples of Distributed systems, Resource sharing and web, challenges System models: Architectural and Fundamental models, Networking and Internetworking, Interprocess Communication Distributed objects and Remote Invocation: Communication between distributed objects, RPC, Events and notifications, Case study-Java RMI.",
+      "Operating System Support": "OS layer, Protection, Processes and Threads, Communication and Invocation, Operating system architecture. Distributed File Systems -Introduction, File Service architecture.",
+      "Peer to Peer Systems": "Napster and its legacy, Peer to Peer middleware Time and Global States -Introduction, Clocks, events and Process states, Synchronizing physical clocks, logical time and logical clocks, global states, distributed debugging. Coordination and Agreement - Distributed mutual exclusion, Elections, Multicast communication, consensus and related problems.",
+      "Transactions and Concurrency Control": "Introduction, Transactions, Nested Transactions, Locks, Optimistic concurrency control, Timestamp ordering. Distributed Transactions -Introduction, Flat and Nested Distributed Transactions, Atomic commit protocols, Concurrency control in distributed transactions Distributed deadlocks: Transaction recovery.",
+      "Replication": "Introduction, System model and group communication, Fault tolerant services, Transactions with replicated data. Distributed shared memory: Design and Implementation issues, Consistency models."
+    }
+  },
+  "CS863PE": {
+    "subject": "Deep Learning",
+    "units": {
+      "Machine Learning Basics": "Learning Algorithms, Capacity, Overfitting and Underfitting, Hyperparameters and Validation Sets, Estimators, Bias and Variance, Maximum Likelihood Estimation, Bayesian Statistics, Supervised Learning Algorithms, Unsupervised Learning Algorithms, Stochastic Gradient Descent, Building a Machine Learning Algorithm, Challenges Motivating Deep Learning, Deep Feedforward Networks Learning XOR, Gradient-Based Learning, Hidden Units, Architecture Design, Back-Propagation and Other Differentiation Algorithms",
+      "Regularization for Deep Learning": "Parameter Norm Penalties, Norm Penalties as Constrained Optimization, Regularization and Under-Constrained Problems, Dataset Augmentation, Noise Robustness, Semi-Supervised Learning, Multi-Task Learning, Early Stopping, Parameter Tying and Parameter Sharing, Sparse Representations, Bagging and Other Ensemble Methods, Dropout, Adversarial Training, Tangent Distance, Tangent Prop, and Manifold Tangent Classifier, Optimization for Training Deep Models, Learning vs Pure Optimization, Challenges in Neural Network Optimization, Basic Algorithms, Parameter Initialization Strategies, Algorithms with Adaptive Learning Rates",
+      "Convolutional Networks": "The Convolution Operation, Motivation, Pooling, Convolution and Pooling as an Infinitely Strong Prior, Variants of the Basic Convolution Function, Structured Outputs, Data Types, Efficient Convolution Algorithms, Random or Unsupervised Features",
+      "Recurrent and Recursive Nets": "Unfolding Computational Graphs, Recurrent Neural Networks, Bidirectional RNNs, Encoder-Decoder Sequence-to-Sequence Architectures, Deep Recurrent Networks, Recursive Neural Networks, The Challenge of Long-Term Dependencies, Echo State Networks, Leaky Units and Other Strategies for Multiple Time Scales, The Long Short-Term Memory and Other Gated RNNs, Optimization for Long-Term Dependencies, Explicit Memory",
+      "Practical Methodology": "Performance Metrics, Default Baseline Models, Determining Whether to Gather More Data , Selecting Hyperparameters, Debugging Strategies, Example: Multi-Digit Number Recognition Applications: Large-Scale Deep Learning, Computer Vision, Speech Recognition, Natural Language Processing, Other Applications."
+    }
+  },
+  "CS864PE": {
+    "subject": "Human Computer Interaction",
+    "units": {
+      "Introduction": "Importance of user Interface – definition, importance of good design. Benefits of good design, A brief history of Screen design. The graphical user interface – popularity of graphics, the concept of direct manipulation, graphical system, Characteristics, Web user – Interface popularity, characteristics- Principles of user interface.",
+      "Design process": "Human interaction with computers, importance of human characteristics, human consideration, Human interaction speeds, understanding business junctions. Screen Designing: Design goals – Screen planning and purpose, organizing screen elements, ordering of screen data and content – screen navigation and flow – Visually pleasing composition – amount of information – focus and emphasis – presentation information simply and meaningfully – information retrieval on web – statistical graphics – Technological consideration in interface design.",
+      "Windows": "New and Navigation schemes selection of window, selection of devices based and screen-based controls. Components – text and messages, Icons and increases – Multimedia, colors, uses problems, choosing colors.",
+      "HCI in the software process": "The software life cycle, Usability engineering, Iterative design and prototyping, Design Focus: Prototyping in practice, Design rationale, Design rules, Principles to support usability Standards, Golden rules and heuristics, HCI patterns, Evaluation techniques, Goals of evaluation, Evaluation through expert analysis, Evaluation through user participation, Choosing an evaluation method, Universal design, Universal design principles Multimodal interaction",
+      "Cognitive models": "Goal and task hierarchies Design Focus: GOMS saves money, Linguistic models, The challenge of display-based systems, Physical and device models, Cognitive architectures, Ubiquitous computing and augmented realities, Ubiquitous computing applications research, Design Focus: Ambient Wood – augmenting the physical, Virtual and augmented reality, Design Focus: Shared experience Design Focus: Applications of augmented reality Information and data visualization"
+    }
+  },
+  "CS865PE": {
+    "subject": "Cyber Forensics",
+    "units": {
+      "Introduction of Cybercrime": "Types, The Internet spawns crime, Worms versus viruses, Computers' roles in crimes, Introduction to digital forensics, Introduction to Incident - Incident Response Methodology – Steps - Activities in Initial Response, Phase after detection of an incident",
+      "Initial Response and forensic duplication": "Initial Response & Volatile Data Collection from Windows system -Initial Response & Volatile Data Collection from Unix system – Forensic Duplication: Forensic duplication: Forensic Duplicates as Admissible Evidence, Forensic Duplication Tool Requirements, Creating a Forensic. Duplicate/Qualified Forensic Duplicate of a Hard Drive",
+      "Forensics analysis and validation": "Determining what data to collect and analyze, validating forensic data, addressing data-hiding techniques, performing remote acquisitions Network Forensics: Network forensics overview, performing live acquisitions, developing standard procedures for network forensics, using network tools, examining the honeynet project.",
+      "Current Forensic tools": "evaluating computer forensic tool needs, computer forensics software tools, computer forensics hardware tools, validating and testing forensics software E-Mail Investigations: Exploring the role of e-mail in investigation, exploring the roles of the client and server in e-mail, investigating e-mail crimes and violations, understanding e-mail servers, using specialized e-mail forensic tools. Cell phone and mobile device forensics: Understanding mobile device forensics, understanding acquisition procedures for cell phones and mobile devices.",
+      "Working with Windows and DOS Systems": "understanding file systems, exploring Microsoft File Structures, Examining NTFS disks, Understanding whole disk encryption, windows registry, Microsoft startup tasks, MS-DOS startup tasks, virtual machines."
+    }
+  }
+}

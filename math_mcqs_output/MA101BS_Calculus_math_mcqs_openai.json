@@ -1,0 +1,46 @@
+[
+  {
+    "question": "What is the value of the integral from 0 to π/2 of sin(x)?",
+    "options": [
+      "A. 0",
+      "B. 1",
+      "C. π/2",
+      "D. π"
+    ],
+    "answer": "B",
+    "explanation": "The integral of sin(x) from 0 to π/2 is 1."
+  },
+  {
+    "question": "According to Rolle's Theorem, if a function f is continuous on [a, b] and differentiable on (a, b), and f(a) equals to f(b), what is f'(c) for some c in (a, b)?",
+    "options": [
+      "A. 0",
+      "B. 1",
+      "C. a",
+      "D. b"
+    ],
+    "answer": "A",
+    "explanation": "According to Rolle's Theorem, if a function is continuous on a closed interval [a, b], differentiable on the open interval (a, b), and f(a) = f(b), then there exists at least one c in the interval (a, b) such that f'(c) = 0."
+  },
+  {
+    "question": "What is the Beta function B(x, y) in terms of the Gamma function Γ(x) and Γ(y)?",
+    "options": [
+      "A. Γ(x) * Γ(y)",
+      "B. Γ(x) + Γ(y)",
+      "C. Γ(x) / Γ(y)",
+      "D. Γ(x) * Γ(y) / Γ(x + y)"
+    ],
+    "answer": "D",
+    "explanation": "The Beta function B(x, y) is defined as B(x, y) = Γ(x) * Γ(y) / Γ(x + y)."
+  },
+  {
+    "question": "What is the Taylor series expansion of e^x at x = 0?",
+    "options": [
+      "A. 1 + x + x^2/2 + x^3/6 + ...",
+      "B. 1 - x + x^2/2 - x^3/6 + ...",
+      "C. 1 + x - x^2/2 + x^3/6 - ...",
+      "D. 1 - x - x^2/2 - x^3/6 - ..."
+    ],
+    "answer": "A",
+    "explanation": "The Taylor series expansion of e^x at x = 0 is 1 + x + x^2/2 + x^3/6 + ..."
+  }
+]

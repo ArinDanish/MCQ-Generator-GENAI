@@ -1,0 +1,352 @@
+{
+  "questions": [
+    {
+      "question_number": "1.a",
+      "section": "PART-A",
+      "content": "Write the row elementary transformations on a matrix. [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "b",
+      "section": "PART-A",
+      "content": "State the conditions for the existence of solution of AX=B. [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "c",
+      "section": "PART-A",
+      "content": "Define the Eigenvalues and Eigenvectors of a matrix A. [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "d",
+      "section": "PART-A",
+      "content": "What is meant by index of a quadratic form? [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "e",
+      "section": "PART-A",
+      "content": "Is f(x) = |x| in [-1, 1] differentiable. [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "f",
+      "section": "PART-A",
+      "content": "State Rolle’s Mean value theorem. [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "g",
+      "section": "PART-A",
+      "content": "When we say the function is homogeneous? [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "h",
+      "section": "PART-A",
+      "content": "Write the relation between Gamma and Beta functions. [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "i",
+      "section": "PART-A",
+      "content": "Change the order of integral in \n   \\[\n   \\int_0^\\infty \\int_y^\\infty e^{-y} \\, dy \\, dx\n   \\]\n   [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "j",
+      "section": "PART-A",
+      "content": "Is \n   \\[\n   \\int_0^1 \\int_0^2 \\int_0^3 dxdydz = \\int_0^3 \\int_0^2 \\int_0^1 dzdydx?\n   \\]\n   [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "2",
+      "section": "PART-B",
+      "content": "Reduce the following matrix \n   \\[\n   A = \\begin{bmatrix} \n   2 & 1 & 3 & 4 \\\\ \n   0 & 3 & 4 & 1 \\\\ \n   2 & 3 & 7 & 5 \\\\ \n   2 & 3 & 11 & 6 \n   \\end{bmatrix}\n   \\]\n   to the (a) Echelon form, (b) Normal form and hence find its rank. [5+5]  \n   OR  \n3. Using the Gauss-Seidel iteration method, solve the system of equations:  \n   \\[\n   \\begin{align*}\n   2x_1 + 4x_2 + 3x_3 &= 2, \\\\\n   6x_1 + 2x_2 + 5x_3 &= 3, \\\\\n   4x_1 + 3x_2 + 2x_3 &= 1.\n   \\end{align*}\n   \\]\n   [10]",
+      "marks": "[5+5]"
+    },
+    {
+      "question_number": "4",
+      "section": "PART-B",
+      "content": "Verify Cayley-Hamilton theorem for  \n   \\[\n   A = \\begin{bmatrix} \n   2 & 1 & 1 \\\\ \n   0 & 1 & 0 \\\\ \n   1 & 1 & 2 \n   \\end{bmatrix}\n   \\]\n   and hence find \\( A^{-1} \\) and  \n   \\[\n   A^8 - 7A^7 + 6A^5 - 5A^4 + 3A^3 - 2A^2 + A - I.\n   \\]\n   [10]  \n   OR  \n5. Reduce the quadratic form  \n   \\[\n   3x^2 + 2y^2 + 3z^2 - 2xy - 2yz\n   \\]\n   to the canonical form. Hence find its rank, nature, index and signature. [10]",
+      "marks": "[10]"
+    },
+    {
+      "question_number": "6.a",
+      "section": "PART-B",
+      "content": "If \\( f(x) = \\log x \\) and \\( g(x) = x^2 \\) in [a, b] with \\( 1 < a < b \\) using Cauchy’s mean value theorem, prove or disprove that  \n   \\[\n   \\frac{\\log b - \\log a}{b - a} = \\frac{2c}{a + b}\n   \\]\n   for \\( a < c < b \\).",
+      "marks": "[4+6]"
+    },
+    {
+      "question_number": "b",
+      "section": "PART-B",
+      "content": "Evaluate the Taylor series expansion of  \n   \\[\n   f(x) = \\tan^{-1} x\n   \\]\n   about \\( x = 0 \\). [4+6]  \n   OR  \n7. Determine the following  \n   a)  \n   \\[\n   \\int_0^1 \\ln(1 + x^3) \\, dx\n   \\]\n   b)  \n   \\[\n   \\int_0^{\\pi/2} \\tan \\theta \\sec \\theta \\, d\\theta.\n   \\]\n   [5+5]",
+      "marks": "[4+6]"
+    },
+    {
+      "question_number": "8.a",
+      "section": "PART-B",
+      "content": "If  \n   \\[\n   x^2 + y^2 - z^2 = 0,\n   \\]\n   then show that  \n   \\[\n   \\frac{\\partial^2 z}{\\partial x^2} + \\frac{\\partial^2 z}{\\partial y^2} = 0.\n   \\]",
+      "marks": "[5+5]"
+    },
+    {
+      "question_number": "b",
+      "section": "PART-B",
+      "content": "Given that  \n   \\[\n   x = x_1 x_2 x_3, \\quad y = x_1^2 x_2^3 x_3, \\quad z = x_1^3 x_2 x_3^2,\n   \\]\n   show that  \n   \\[\n   \\frac{\\partial(y, z)}{\\partial(x_1, x_2)} = 4x_1^2 x_2^3 x_3^2.\n   \\]\n   [5+5]  \n   OR  \n9. Discuss the maxima and minima of  \n   \\[\n   x^3 y^2 (1 - x - y).\n   \\]\n   [10]",
+      "marks": "[5+5]"
+    },
+    {
+      "question_number": "10.a",
+      "section": "PART-B",
+      "content": "Compute the double integral  \n   \\[\n   \\int \\int_D (x^2 + y^2) \\, dx \\, dy,\n   \\]\n   where D is bounded by \\( y = x \\) and \\( y = x^2 \\).",
+      "marks": "[4+6]"
+    },
+    {
+      "question_number": "b",
+      "section": "PART-B",
+      "content": "Evaluate  \n   \\[\n   \\int_0^a \\int_0^a \\frac{x}{x^2 + y^2} \\, dx \\, dy\n   \\]\n   by transforming into polar coordinates. [4+6]  \n   OR  \n11.a) Obtain the value of  \n   \\[\n   \\int_0^1 \\int_0^2 \\int_0^3 x y z \\, dx \\, dy \\, dz.\n   \\]\n   b) Determine the triple integral  \n   \\[\n   \\int \\int \\int xyz \\, dx \\, dy \\, dz\n   \\]\n   taken through the positive octant of the sphere  \n   \\[\n   x^2 + y^2 + z^2 = a^2,\n   \\]\n   where a is a constant. [3+7]",
+      "marks": "[4+6]"
+    },
+    {
+      "question_number": "1.a",
+      "section": "PART-A",
+      "content": "What is the value of ‘k’ if the rank of the matrix  \n   \\[\n   \\begin{bmatrix} \n   1 & 2 & 3 \\\\ \n   2 & k & 7 \\\\ \n   3 & 6 & 10 \n   \\end{bmatrix}\n   \\]\n   is 2? [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "b",
+      "section": "PART-A",
+      "content": "Find the value of ‘a’ for which the equations have infinite number of solutions:  \n   \\[\n   x+y+z=1; \\quad ax-ay+3z = 5; \\quad 5x-3y +az =6.\n   \\]\n   [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "c",
+      "section": "PART-A",
+      "content": "If the eigenvalues of  \n   \\[\n   A= \\begin{bmatrix} \n   5 & -2 & 0 \\\\ \n   -2 & 6 & 2 \\\\ \n   0 & 2 & 7 \n   \\end{bmatrix}\n   \\]\n   are 3, 6 and 9, then what are the eigenvalues of adj A? [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "d",
+      "section": "PART-A",
+      "content": "What is the nature of the quadratic form \\( 2xy + 6xz - 4yz \\)? [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "e",
+      "section": "PART-A",
+      "content": "Find the value of the constant in Cauchy’s mean value theorem for \\( f(x) = e^x \\) and \\( g(x) = e^{-x} \\) defined on [a, b], \\( 0 < a < b \\). [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "f",
+      "section": "PART-A",
+      "content": "Find the Taylor’s expansion of \\( f(x) = e^x \\) around \\( x=1 \\). [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "g",
+      "section": "PART-A",
+      "content": "If \\( u = \\frac{y}{x}, \\, v = xy \\), then find \\( J \\left( \\frac{u,v}{x,y} \\right) \\). [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "h",
+      "section": "PART-A",
+      "content": "Find the stationary points of the function \\( x^2+2xy+2y^2+2x+2y \\). [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "i",
+      "section": "PART-A",
+      "content": "Evaluate  \n   \\[\n   \\int_0^2 \\int_1^4 xy \\, dx \\, dy.\n   \\]\n   [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "j",
+      "section": "PART-A",
+      "content": "In the integral  \n   \\[\n   \\int_0^4 \\int_x^4 f(x, y) \\, dx \\, dy,\n   \\]\n   write the limits after changing the order of integration. [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "2.a",
+      "section": "PART-B",
+      "content": "Find rank of matrix  \n   \\[\n   A = \\begin{bmatrix} \n   1 & 2 & 1 & 0 \\\\ \n   2 & 4 & 3 & 4 \\\\ \n   1 & 2 & 3 & 4 \\\\ \n   1 & 2 & 6 & 7 \n   \\end{bmatrix}\n   \\]\n   by reducing it into normal form.",
+      "marks": "[5+5]"
+    },
+    {
+      "question_number": "b",
+      "section": "PART-B",
+      "content": "Solve the system of equations:  \n   \\[\n   x+y+54z=110; \\quad 27x +6y –z =85; \\quad 6x+15y +2z =72\n   \\]\n   using Gauss-Seidel method. [5+5]  \n   OR  \n3.a) Solve the system of equations by Gauss-elimination method  \n   \\[\n   \\begin{align*}\n   x + y + z + w &= 5, \\\\\n   x + y + z + w &= 7, \\\\\n   x + y + z + w &= 6, \\\\\n   x + y + z + w &= 4.\n   \\end{align*}\n   \\]\n   b) Find the inverse of  \n   \\[\n   A = \\begin{bmatrix} \n   0 & 1 & 1 \\\\ \n   1 & 0 & 1 \\\\ \n   1 & 1 & 0 \n   \\end{bmatrix}\n   \\]\n   using Gauss-Jordan method. [5+5]",
+      "marks": "[5+5]"
+    },
+    {
+      "question_number": "4.a",
+      "section": "PART-B",
+      "content": "Find the eigenvalues and the corresponding eigenvectors of  \n   \\[\n   \\begin{bmatrix} \n   3 & -1 & 2 \\\\ \n   -1 & 3 & 2 \\\\ \n   2 & 2 & 6 \n   \\end{bmatrix}\n   \\]",
+      "marks": "[5+5]"
+    },
+    {
+      "question_number": "b",
+      "section": "PART-B",
+      "content": "Using Cayley Hamilton theorem for the matrix  \n   \\[\n   A= \\begin{bmatrix} \n   1 & -3 & 1 \\\\ \n   6 & 3 & 1 \\\\ \n   1 & 3 & 1 \n   \\end{bmatrix}\n   \\]\n   find \\( A^4 \\). [5+5]  \n   OR  \n5. Reduce the quadratic form  \n   \\[\n   3x^2 + 2y^2 + 3z^2 - 2xy - 2yz\n   \\]\n   to the canonical form by orthogonal transformations and find rank, index, signature, nature of the quadratic form. [10]",
+      "marks": "[5+5]"
+    },
+    {
+      "question_number": "6.a",
+      "section": "PART-B",
+      "content": "Find the region in which \\( f(x) = 1-4x-x^2 \\) is increasing and the region in which it is decreasing using Mean Value Theorem.",
+      "marks": "[5+5]"
+    },
+    {
+      "question_number": "b",
+      "section": "PART-B",
+      "content": "Find the volume of the solid generated by the revolution of the area bounded by \\( y = x^2 \\) and \\( y = x \\) about y-axis. [5+5]  \n   OR  \n7.a) Expand  \n   \\[\n   \\tan^{-1} x\n   \\]\n   in powers of \\( (x – 1) \\) up to the term containing fourth degree.  \n   b) Evaluate  \n   \\[\n   \\int_0^1 \\frac{\\log(1 + x^3)}{x} \\, dx.\n   \\]\n   [5+5]",
+      "marks": "[5+5]"
+    },
+    {
+      "question_number": "8.a",
+      "section": "PART-B",
+      "content": "If  \n   \\[\n   u = \\sin^{-1} \\left( \\frac{x + y}{x^2 + y^2} \\right)\n   \\]\n   find the value of  \n   \\[\n   x \\frac{\\partial u}{\\partial x} + y \\frac{\\partial u}{\\partial y}.\n   \\]",
+      "marks": "[5+5]"
+    },
+    {
+      "question_number": "b",
+      "section": "PART-B",
+      "content": "If  \n   \\[\n   x + y + z = u, \\quad y + z = uv, \\quad z = uvw,\n   \\]\n   then evaluate  \n   \\[\n   \\frac{\\partial(x, y, z)}{\\partial(u, v, w)}.\n   \\]\n   [5+5]  \n   OR  \n9.a) If  \n   \\[\n   x = r \\sec \\theta, \\quad y = r \\tan \\theta,\n   \\]\n   prove that  \n   \\[\n   \\frac{\\partial(x, y)}{\\partial(r, \\theta)} \\cdot \\frac{\\partial(r, \\theta)}{\\partial(x, y)} = 1.\n   \\]\n   b) The Temperature T at any point (x, y, z) in space is  \n   \\[\n   T = 400xyz^2.\n   \\]\n   Find the highest temperature at the surface of the unit sphere  \n   \\[\n   x^2 + y^2 + z^2 = 1.\n   \\]\n   [5+5]",
+      "marks": "[5+5]"
+    },
+    {
+      "question_number": "10.a",
+      "section": "PART-B",
+      "content": "By changing the order of integration, evaluate  \n   \\[\n   \\int_{-a}^a \\int_{-a}^a \\sqrt{a^2 - x^2} \\, dy \\, dx.\n   \\]",
+      "marks": "[5+5]"
+    },
+    {
+      "question_number": "b",
+      "section": "PART-B",
+      "content": "Find the volume bounded by the cylinder \\( x^2 + y^2 = 4 \\) and the plane \\( z = 0, y + z = 4 \\). [5+5]  \n   OR  \n11.a) Evaluate  \n   \\[\n   \\int_0^a \\int_0^a \\frac{x}{x^2 + y^2} \\, dx \\, dy\n   \\]\n   by changing into polar coordinates.  \n   b) Using spherical polar coordinates, evaluate  \n   \\[\n   \\int \\int \\int \\frac{xyz}{\\sqrt{x^2 + y^2 + z^2}} \\, dx \\, dy \\, dz\n   \\]\n   taken over the volume bounded by the sphere \\( x^2 + y^2 + z^2 = a^2 \\) in the first octant. [5+5]",
+      "marks": "[5+5]"
+    },
+    {
+      "question_number": "1.a",
+      "section": "PART-A",
+      "content": "Define rank of a matrix. [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "b",
+      "section": "PART-A",
+      "content": "What do you mean by indirect methods? [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "c",
+      "section": "PART-A",
+      "content": "What is characteristic equation of a matrix? [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "d",
+      "section": "PART-A",
+      "content": "Write the symmetric matrix in the matrix notation of the quadratic form: \\( 2xy + 2yz + 2zx \\). [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "e",
+      "section": "PART-A",
+      "content": "State Lagrange’s mean value theorem. [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "f",
+      "section": "PART-A",
+      "content": "Define improper integral. [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "g",
+      "section": "PART-A",
+      "content": "State Euler’s theorem. [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "h",
+      "section": "PART-A",
+      "content": "What are stationary points of \\( z = f(x, y) \\)? [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "i",
+      "section": "PART-A",
+      "content": "Define volume integral of a vector point function \\( F \\) over a region V. [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "j",
+      "section": "PART-A",
+      "content": "For finding the area of a plane region R, which double integral is to be evaluated. [1]",
+      "marks": "[1]"
+    },
+    {
+      "question_number": "2.a",
+      "section": "PART-B",
+      "content": "Determine the rank of the matrix by reducing it into normal form  \n   \\[\n   \\begin{bmatrix} \n   1 & 2 & 1 & 4 \\\\ \n   2 & 4 & 3 & 4 \\\\ \n   1 & 2 & 3 & 4 \\\\ \n   1 & 2 & 6 & 7 \n   \\end{bmatrix}\n   \\]",
+      "marks": "[5+5]"
+    },
+    {
+      "question_number": "b",
+      "section": "PART-B",
+      "content": "Apply Gauss elimination method to solve the equations  \n   \\[\n   x + 4y - z = -5; \\quad x + y - 6z = -12; \\quad 3x - y - z = 4.\n   \\]\n   [5+5]  \n   OR  \n3.a) Apply Gauss-Jordan method to solve the equations:  \n   \\[\n   2x + 3y - z = -1, \\quad x + 4y + 5z = 25, \\quad 3x - 4y + z = 2.\n   \\]\n   b) Apply Gauss-Siedel method to solve the equations:  \n   \\[\n   2x + y + 6z = 9, \\quad 8x + 3y + 2z = 13, \\quad x + 5y + z = 7.\n   \\]\n   [5+5]",
+      "marks": "[5+5]"
+    },
+    {
+      "question_number": "4.a",
+      "section": "PART-B",
+      "content": "Find the Eigen values and Eigen vectors of the following matrix  \n   \\[\n   \\begin{bmatrix} \n   8 & -6 & 2 \\\\ \n   -6 & 7 & -4 \\\\ \n   1 & -4 & 3 \n   \\end{bmatrix}\n   \\]",
+      "marks": "[5+5]"
+    },
+    {
+      "question_number": "b",
+      "section": "PART-B",
+      "content": "Using Cayley-Hamilton theorem the matrix  \n   \\[\n   A= \\begin{bmatrix} \n   2 & 1 & 1 \\\\ \n   0 & 1 & 0 \\\\ \n   1 & 1 & 2 \n   \\end{bmatrix}\n   \\]\n   compute \\( A^{-1} \\). Also find for  \n   \\[\n   A^8 - 5A^7 + 7A^6 - 3A^5 + A^4 - 5A^3 + 8A^2 - 2A + I.\n   \\]\n   [5+5]  \n   OR  \n5.a) Using Cayley Hamilton theorem for the matrix  \n   \\[\n   \\begin{bmatrix} \n   1 & 1 & 2 \\\\ \n   0 & -2 & 0 \\\\ \n   0 & 0 & 3 \n   \\end{bmatrix}\n   \\]\n   and find its inverse.  \n   b) Reduce the quadratic form  \n   \\[\n   8x^2 + 7y^2 + 3z^2 - 12xy - 8yz + 4zx\n   \\]\n   into a sum of squares by an orthogonal transformation and also discuss its nature. [5+5]",
+      "marks": "[5+5]"
+    },
+    {
+      "question_number": "6.a",
+      "section": "PART-B",
+      "content": "Verify Rolle's theorem for the function  \n   \\[\n   f(x) = \\log_e x\n   \\]\n   in \\([1, e]\\).",
+      "marks": "[5+5]"
+    },
+    {
+      "question_number": "b",
+      "section": "PART-B",
+      "content": "Expand  \n   \\[\n   f(x, y) = \\sin(xy)\n   \\]\n   in powers of \\((x - 1)\\) and \\((y - \\frac{\\pi}{2})\\) up to second degree terms. [5+5]  \n   OR  \n7.a) Find the volume of the revolution of a loop of the curve  \n   \\[\n   y^2 = x^2 (3 - x)\n   \\]\n   about x-axis.  \n   b) Prove that  \n   \\[\n   \\Gamma(m) \\Gamma\\left(m + \\frac{1}{2}\\right) = \\frac{\\sqrt{\\pi}}{2^{2m - 1}} \\Gamma(2m).\n   \\]\n   [5+5]",
+      "marks": "[5+5]"
+    },
+    {
+      "question_number": "8.a",
+      "section": "PART-B",
+      "content": "If  \n   \\[\n   u = \\cos^{-1} \\left( \\frac{x + y}{x^2 + y^2} \\right)\n   \\]\n   then prove that  \n   \\[\n   \\left( \\frac{\\partial u}{\\partial x} \\right)^2 + \\left( \\frac{\\partial u}{\\partial y} \\right)^2 = \\frac{1}{x^2 + y^2}.\n   \\]",
+      "marks": "[5+5]"
+    },
+    {
+      "question_number": "b",
+      "section": "PART-B",
+      "content": "If  \n   \\[\n   u = \\tan^{-1} \\left( \\frac{x + y}{1 - xy} \\right), \\quad v = \\tan^{-1} \\left( \\frac{x - y}{1 + xy} \\right),\n   \\]\n   find  \n   \\[\n   \\frac{\\partial(u, v)}{\\partial(x, y)}.\n   \\]\n   Are u and v functionally related? If so find its relation. [5+5]  \n   OR  \n9.a) Find the maximum and minimum values of  \n   \\[\n   x^3 y^2 (1 - x - y).\n   \\]\n   b) A rectangular box open at top is to have a volume of 32 cubic feet. Find the dimensions of the box requiring least material for its construction. [5+5]",
+      "marks": "[5+5]"
+    },
+    {
+      "question_number": "10.a",
+      "section": "PART-B",
+      "content": "Evaluate  \n   \\[\n   \\int \\int x y \\, dx \\, dy\n   \\]\n   over the positive quadrant of the circle \\( x^2 + y^2 = a^2 \\).",
+      "marks": "[5+5]"
+    },
+    {
+      "question_number": "b",
+      "section": "PART-B",
+      "content": "Evaluate the integral  \n   \\[\n   \\int_0^\\infty \\int_x^\\infty e^{-y} \\, dy \\, dx\n   \\]\n   by changing the order of integration. [5+5]  \n   OR  \n11.a) Find by double integration the area of the lemniscate \\( r^2 = a^2 \\cos 2\\theta \\).  \n   b) Find the volume bounded by the cylinder  \n   \\[\n   x^2 + y^2 = 4\n   \\]\n   and the planes  \n   \\[\n   y + z = 4\n   \\]\n   and  \n   \\[\n   z = 0.\n   \\]\n   [5+5]",
+      "marks": "[5+5]"
+    }
+  ]
+}

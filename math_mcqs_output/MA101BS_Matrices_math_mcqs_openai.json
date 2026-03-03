@@ -1,0 +1,79 @@
+[
+  {
+    "question": "What is the rank of the matrix [[2, 3, 4], [4, 9, 12], [6, 15, 18]]?",
+    "options": [
+      "A. 0",
+      "B. 1",
+      "C. 2",
+      "D. 3"
+    ],
+    "answer": "C",
+    "explanation": "The matrix has linearly dependent rows (row2 = 2*row1, row3 = 3*row1), so its rank is 2."
+  },
+  {
+    "question": "If A is a nonsingular matrix, which of the following is not true?",
+    "options": [
+      "A. A is invertible",
+      "B. det(A) ≠ 0",
+      "C. rank(A) = number of columns in A",
+      "D. All eigenvalues of A are zero"
+    ],
+    "answer": "D",
+    "explanation": "If A is nonsingular, it means it's invertible, has a non-zero determinant and full rank. However, it doesn't imply that all its eigenvalues are zero."
+  },
+  {
+    "question": "Which of the following methods is not used to solve system of linear equations?",
+    "options": [
+      "A. Gauss elimination method",
+      "B. Gauss Seidel Iteration Method",
+      "C. Cramer's rule",
+      "D. Taylor's theorem"
+    ],
+    "answer": "D",
+    "explanation": "Taylor's theorem is used for approximation and is not a method for solving systems of linear equations."
+  },
+  {
+    "question": "What is the determinant of a singular matrix?",
+    "options": [
+      "A. 0",
+      "B. 1",
+      "C. Infinity",
+      "D. The determinant does not exist"
+    ],
+    "answer": "A",
+    "explanation": "The determinant of a singular matrix (a matrix that does not have an inverse) is 0."
+  },
+  {
+    "question": "What does the echelon form of a matrix represent?",
+    "options": [
+      "A. The rank of the matrix",
+      "B. The determinant of the matrix",
+      "C. The inverse of the matrix",
+      "D. The eigenvalues of the matrix"
+    ],
+    "answer": "A",
+    "explanation": "The echelon form of a matrix is used to determine the rank of the matrix."
+  },
+  {
+    "question": "If A and B are non-singular matrices of the same order, then which of the following is true?",
+    "options": [
+      "A. AB is non-singular",
+      "B. AB is singular",
+      "C. AB has no determinant",
+      "D. None of the above"
+    ],
+    "answer": "A",
+    "explanation": "The product of two non-singular matrices is also non-singular."
+  },
+  {
+    "question": "What is the solution to the homogeneous system of linear equations represented by Ax = 0?",
+    "options": [
+      "A. A unique solution",
+      "B. No solution",
+      "C. Infinitely many solutions",
+      "D. The solution is non-homogeneous"
+    ],
+    "answer": "C",
+    "explanation": "A homogeneous system of linear equations always has at least one solution, the trivial solution (x=0). If the system has non-zero solutions, there are infinitely many of them."
+  }
+]

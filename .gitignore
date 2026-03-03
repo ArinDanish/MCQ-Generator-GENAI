@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+lambda_build/
+
+extracted_images/
+inline_images/
+auspicious-life-447011-r5-bfb89e0cd2c9.json
+debug_pdf.py
+desktop.ini
+Thumbs.db
+auspicious-life-447011-r5-bfb89e0cd2c9.json

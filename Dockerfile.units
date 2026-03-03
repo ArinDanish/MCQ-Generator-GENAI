@@ -1,0 +1,24 @@
+# Use AWS Lambda Python base image
+FROM public.ecr.aws/lambda/python:3.11
+
+# Install system dependencies and Python packages
+RUN yum -y install \
+  gcc \
+  gcc-c++ \
+  make \
+  cmake \
+  libgcc \
+  libgomp \
+  && yum clean all
+
+# Install Python dependencies
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy function code and data
+
+COPY lambda_function.py .
+
+
+# Set Lambda handler
+CMD ["lambda_function.lambda_function"]

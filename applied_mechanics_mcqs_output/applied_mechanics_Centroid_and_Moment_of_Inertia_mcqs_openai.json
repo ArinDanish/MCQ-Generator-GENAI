@@ -1,0 +1,98 @@
+[
+  {
+    "question": "A rectangular plate of dimensions 2m x 3m is suspended from a point on its top edge. Where is the centroid of the plate located from the suspension point?",
+    "options": [
+      "A. 1m, 1.5m",
+      "B. 1m, -1.5m",
+      "C. -1m, 1.5m",
+      "D. -1m, -1.5m"
+    ],
+    "answer": "A",
+    "explanation": "The centroid of a rectangle is located at its geometric center. So, it is 1m away horizontally and 1.5m vertically downward from the suspension point.",
+    "figure_reference": "Diagram showing a rectangle with indicated suspension point and dimensions"
+  },
+  {
+    "question": "What is the moment of inertia of a circular disc of radius 4m and mass 10kg about an axis passing through its center and perpendicular to the plane of the disc?",
+    "options": [
+      "A. 80 kg·m²",
+      "B. 160 kg·m²",
+      "C. 320 kg·m²",
+      "D. 640 kg·m²"
+    ],
+    "answer": "B",
+    "explanation": "The moment of inertia of a disc about an axis through its center and perpendicular to its plane is given by (1/2)mr². So, it is (1/2)*10*(4)² = 160 kg·m².",
+    "figure_reference": "Diagram showing a circular disc with indicated center and radius"
+  },
+  {
+    "question": "A triangular plate with base 3m and height 4m is placed on a horizontal surface. Where is the centroid of the plate from the base?",
+    "options": [
+      "A. 1m",
+      "B. 1.33m",
+      "C. 2m",
+      "D. 2.67m"
+    ],
+    "answer": "B",
+    "explanation": "The centroid of a triangle from the base is located at 1/3 of its height. So, it is 4/3 = 1.33m from the base.",
+    "figure_reference": "Diagram showing a triangular plate with indicated base and height"
+  },
+  {
+    "question": "What is the moment of inertia of a rod of length 2m and mass 5kg about an axis passing through one end and perpendicular to the rod?",
+    "options": [
+      "A. 5 kg·m²",
+      "B. 10 kg·m²",
+      "C. 20 kg·m²",
+      "D. 40 kg·m²"
+    ],
+    "answer": "C",
+    "explanation": "The moment of inertia of a rod about an axis through one end and perpendicular to the rod is given by (1/3)ml². So, it is (1/3)*5*(2)² = 20 kg·m².",
+    "figure_reference": "Diagram showing a rod with indicated length"
+  },
+  {
+    "question": "A square plate of side 2m is hung from a corner. Where is the centroid of the plate from the corner?",
+    "options": [
+      "A. 1m, 1m",
+      "B. 1m, -1m",
+      "C. -1m, 1m",
+      "D. -1m, -1m"
+    ],
+    "answer": "A",
+    "explanation": "The centroid of a square is located at its geometric center. So, it is 1m away horizontally and 1m vertically from the corner.",
+    "figure_reference": "Diagram showing a square with indicated corner and side"
+  },
+  {
+    "question": "What is the moment of inertia of a rectangular plate of length 3m, width 2m, and mass 6kg about an axis passing through its center and parallel to the length?",
+    "options": [
+      "A. 4 kg·m²",
+      "B. 8 kg·m²",
+      "C. 12 kg·m²",
+      "D. 16 kg·m²"
+    ],
+    "answer": "B",
+    "explanation": "The moment of inertia of a rectangle about an axis through its center and parallel to one dimension is given by (1/12)m*(length² + width²). So, it is (1/12)*6*(3² + 2²) = 8 kg·m².",
+    "figure_reference": "Diagram showing a rectangle with indicated center, length, and width"
+  },
+  {
+    "question": "A triangular plate with base 4m and height 3m is placed on a vertical wall. Where is the centroid of the plate from the base?",
+    "options": [
+      "A. 1m",
+      "B. 1.33m",
+      "C. 2m",
+      "D. 2.67m"
+    ],
+    "answer": "B",
+    "explanation": "The centroid of a triangle from the base is located at 1/3 of its height. So, it is 3/3 = 1m from the base.",
+    "figure_reference": "Diagram showing a triangular plate with indicated base and height"
+  },
+  {
+    "question": "What is the moment of inertia of a cylinder of radius 2m and mass 5kg about an axis passing through its center and parallel to the height?",
+    "options": [
+      "A. 10 kg·m²",
+      "B. 20 kg·m²",
+      "C. 30 kg·m²",
+      "D. 40 kg·m²"
+    ],
+    "answer": "A",
+    "explanation": "The moment of inertia of a cylinder about an axis through its center and parallel to its height is given by (1/2)mr². So, it is (1/2)*5*(2)² = 10 kg·m².",
+    "figure_reference": "Diagram showing a cylinder with indicated center and radius"
+  }
+]

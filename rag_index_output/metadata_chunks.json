@@ -1,0 +1,524 @@
+[
+  {
+    "chunk_id": "c0",
+    "question_id": "1.a",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "What is the concept of a free body diagram?",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c1",
+    "question_id": "1.a",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "What is the concept of a free body diagram?",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c2",
+    "question_id": "1.b",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "What are the key differences between statically determinate and indeterminate structures?",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c3",
+    "question_id": "1.b",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "What are the key differences between statically determinate and indeterminate structures?",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c4",
+    "question_id": "1.c",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Why is the centroid of a body important in the context of equilibrium?",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c5",
+    "question_id": "1.c",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Why is the centroid of a body important in the context of equilibrium?",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c6",
+    "question_id": "1.d",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "What is angle of friction?",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c7",
+    "question_id": "1.d",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "What is angle of friction?",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c8",
+    "question_id": "1.e",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "What is the significance of the perpendicular-axis theorem in the calculation of area moment of inertia?",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c9",
+    "question_id": "1.e",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "What is the significance of the perpendicular-axis theorem in the calculation of area moment of inertia?",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c10",
+    "question_id": "1.f",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "What is the difference between the first moment of area and the second moment of area?",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c11",
+    "question_id": "1.f",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "What is the difference between the first moment of area and the second moment of area?",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c12",
+    "question_id": "1.g",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "What is the fundamental concept of Newton's second law of motion?",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c13",
+    "question_id": "1.g",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "What is the fundamental concept of Newton's second law of motion?",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c14",
+    "question_id": "1.h",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Define instantaneous velocity and instantaneous acceleration.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c15",
+    "question_id": "1.h",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Define instantaneous velocity and instantaneous acceleration.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c16",
+    "question_id": "1.i",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "How is the principle of Virtual Work used to analyze the equilibrium of structures?",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c17",
+    "question_id": "1.i",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "How is the principle of Virtual Work used to analyze the equilibrium of structures?",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c18",
+    "question_id": "1.j",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Define impulse in the context of the impulse-momentum principle.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c19",
+    "question_id": "1.j",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Define impulse in the context of the impulse-momentum principle.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c20",
+    "question_id": "2.a",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": "G:\\.shortcut-targets-by-id\\1y37HXSWykYsR_dvcAiS9598g9Fh13KTa\\MCQ-Gen-AI\\HumeraAI\\MCQ-GEN-AI\\extracted_figures\\page1_fig1.png",
+    "figure_caption": "",
+    "orig_question_text": "A bracket is constructed by attaching member ABC to wall CD with a frictionless hinge at C and a horizontal cable at A, as shown in Figure 1. A smooth cylinder of weight 1.2 kN is placed in the bracket as shown. Determine the force acting on the cylinder at contact points B and D and the tension in the cable and reactions at support C.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c21",
+    "question_id": "2.a",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "A bracket is constructed by attaching member ABC to wall CD with a frictionless hinge at C and a horizontal cable at A, as shown in Figure 1. A smooth cylinder of weight 1.2 kN is placed in the bracket as shown. Determine the force acting on the cylinder at contact points B and D and the tension in the cable and reactions at support C.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c22",
+    "question_id": "2.b",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": "G:\\.shortcut-targets-by-id\\1y37HXSWykYsR_dvcAiS9598g9Fh13KTa\\MCQ-Gen-AI\\HumeraAI\\MCQ-GEN-AI\\extracted_figures\\page2_fig2.png",
+    "figure_caption": "",
+    "orig_question_text": "Determine tension in cable and horizontal and vertical component of reactions at pin A. The pulley P is frictionless as shown in figure 2.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c23",
+    "question_id": "2.b",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Determine tension in cable and horizontal and vertical component of reactions at pin A. The pulley P is frictionless as shown in figure 2.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c24",
+    "question_id": "3.a",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": "G:\\.shortcut-targets-by-id\\1y37HXSWykYsR_dvcAiS9598g9Fh13KTa\\MCQ-Gen-AI\\HumeraAI\\MCQ-GEN-AI\\extracted_figures\\page2_fig1.png",
+    "figure_caption": "150N\n\n150N",
+    "orig_question_text": "Two identical iron spheres each of radius 5cm and weight 150 N is connected with a string of length 16cm, and rest on a horizontal smooth floor. Another sphere of radius 6cm and weight 200N rest over them. Determine the tension in the string and reaction at all contact surfaces as shown in figure 3.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c25",
+    "question_id": "3.a",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Two identical iron spheres each of radius 5cm and weight 150 N is connected with a string of length 16cm, and rest on a horizontal smooth floor. Another sphere of radius 6cm and weight 200N rest over them. Determine the tension in the string and reaction at all contact surfaces as shown in figure 3.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c26",
+    "question_id": "3.b",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": "G:\\.shortcut-targets-by-id\\1y37HXSWykYsR_dvcAiS9598g9Fh13KTa\\MCQ-Gen-AI\\HumeraAI\\MCQ-GEN-AI\\extracted_figures\\page2_fig4.png",
+    "figure_caption": "",
+    "orig_question_text": "In the four bar mechanism ABCD, as shown in figure 4 below, determine the force P for equilibrium.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c27",
+    "question_id": "3.b",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "In the four bar mechanism ABCD, as shown in figure 4 below, determine the force P for equilibrium.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c28",
+    "question_id": "4",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": "G:\\.shortcut-targets-by-id\\1y37HXSWykYsR_dvcAiS9598g9Fh13KTa\\MCQ-Gen-AI\\HumeraAI\\MCQ-GEN-AI\\extracted_figures\\page2_fig3.png",
+    "figure_caption": "",
+    "orig_question_text": "Determine the force P required to start the movement of the wedge as shown in Figure 5. The angle of friction for all surfaces of contact is 15°.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c29",
+    "question_id": "4",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Determine the force P required to start the movement of the wedge as shown in Figure 5. The angle of friction for all surfaces of contact is 15°.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c30",
+    "question_id": "5.a",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": "G:\\.shortcut-targets-by-id\\1y37HXSWykYsR_dvcAiS9598g9Fh13KTa\\MCQ-Gen-AI\\HumeraAI\\MCQ-GEN-AI\\extracted_figures\\page3_fig2.png",
+    "figure_caption": "",
+    "orig_question_text": "Two blocks, connected by a horizontal link AB are supported on two rough planes as shown in Figure 6. The coefficient for friction of block A on the horizontal plane is µ = 0.4. The angle of friction for block B on the inclined plane is θ =150. What is the smallest weight W of block A for which equilibrium of the system?",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c31",
+    "question_id": "5.a",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Two blocks, connected by a horizontal link AB are supported on two rough planes as shown in Figure 6. The coefficient for friction of block A on the horizontal plane is µ = 0.4. The angle of friction for block B on the inclined plane is θ =150. What is the smallest weight W of block A for which equilibrium of the system?",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c32",
+    "question_id": "5.b",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": "G:\\.shortcut-targets-by-id\\1y37HXSWykYsR_dvcAiS9598g9Fh13KTa\\MCQ-Gen-AI\\HumeraAI\\MCQ-GEN-AI\\extracted_figures\\page3_fig1.png",
+    "figure_caption": "10,000 N\n\n—\n2500N",
+    "orig_question_text": "Determine the force ‘P’ required to start the wedge shown in figure 7. The angle of friction for all surface contact is 150.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c33",
+    "question_id": "5.b",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Determine the force ‘P’ required to start the wedge shown in figure 7. The angle of friction for all surface contact is 150.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c34",
+    "question_id": "6.a",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Explain the transfer formula for product of inertia.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c35",
+    "question_id": "6.a",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Explain the transfer formula for product of inertia.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c36",
+    "question_id": "6.b",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": "G:\\.shortcut-targets-by-id\\1y37HXSWykYsR_dvcAiS9598g9Fh13KTa\\MCQ-Gen-AI\\HumeraAI\\MCQ-GEN-AI\\extracted_figures\\page3_fig3.png",
+    "figure_caption": "‘ >\n\nlig ———",
+    "orig_question_text": "Find the moment of inertia for the shaded area parallel to x – axis. As shown in the Figure 8.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c37",
+    "question_id": "6.b",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Find the moment of inertia for the shaded area parallel to x – axis. As shown in the Figure 8.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c38",
+    "question_id": "7.a",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Derive the expression for the moment of inertia of a homogeneous sphere of radius ‘r’ and mass density ‘w’ with reference to its diameter.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c39",
+    "question_id": "7.a",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Derive the expression for the moment of inertia of a homogeneous sphere of radius ‘r’ and mass density ‘w’ with reference to its diameter.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c40",
+    "question_id": "7.b",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Explain the terms: i) Moment of inertia ii) Polar moment of inertia iii) Product of inertia.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c41",
+    "question_id": "7.b",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Explain the terms: i) Moment of inertia ii) Polar moment of inertia iii) Product of inertia.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c42",
+    "question_id": "8.a",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Explain the terms displacement, velocity and acceleration connected to rectilinear translation.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c43",
+    "question_id": "8.a",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Explain the terms displacement, velocity and acceleration connected to rectilinear translation.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c44",
+    "question_id": "8.b",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "A particle falling under gravity travels 25m in a particular second. Find the distance travelled by it in next three seconds.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c45",
+    "question_id": "8.b",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "A particle falling under gravity travels 25m in a particular second. Find the distance travelled by it in next three seconds.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c46",
+    "question_id": "9.a",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Two balls of the masses 10 kg and 20 kg are moving along a straight line towards each other at velocities of 4m/s and 1m/s respectively. If e=0.6, determine the velocities of the balls just after collision.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c47",
+    "question_id": "9.a",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Two balls of the masses 10 kg and 20 kg are moving along a straight line towards each other at velocities of 4m/s and 1m/s respectively. If e=0.6, determine the velocities of the balls just after collision.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c48",
+    "question_id": "9.b",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "A particle moves in x-y plane and its position is given by r = (3t)i + (4t-3t2)j, where r is the position vector of particle in meters at time t sec. Find the radius of curvature of the path and normal and tangential components of acceleration when it crosses X-axes again.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c49",
+    "question_id": "9.b",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "A particle moves in x-y plane and its position is given by r = (3t)i + (4t-3t2)j, where r is the position vector of particle in meters at time t sec. Find the radius of curvature of the path and normal and tangential components of acceleration when it crosses X-axes again.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c50",
+    "question_id": "10.a",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": "G:\\.shortcut-targets-by-id\\1y37HXSWykYsR_dvcAiS9598g9Fh13KTa\\MCQ-Gen-AI\\HumeraAI\\MCQ-GEN-AI\\extracted_figures\\page4_fig3.png",
+    "figure_caption": "",
+    "orig_question_text": "A beam of span 5 meters is carrying a point load of 2kN at a distance of 2 meters from A. Determine the beam reactions, by using the principle of the virtual work.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c51",
+    "question_id": "10.a",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "A beam of span 5 meters is carrying a point load of 2kN at a distance of 2 meters from A. Determine the beam reactions, by using the principle of the virtual work.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c52",
+    "question_id": "10.b",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": "G:\\.shortcut-targets-by-id\\1y37HXSWykYsR_dvcAiS9598g9Fh13KTa\\MCQ-Gen-AI\\HumeraAI\\MCQ-GEN-AI\\extracted_figures\\page4_fig2.png",
+    "figure_caption": "",
+    "orig_question_text": "Determine force in member CD by using the method of virtual work.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c53",
+    "question_id": "10.b",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Determine force in member CD by using the method of virtual work.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c54",
+    "question_id": "11.a",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": "G:\\.shortcut-targets-by-id\\1y37HXSWykYsR_dvcAiS9598g9Fh13KTa\\MCQ-Gen-AI\\HumeraAI\\MCQ-GEN-AI\\extracted_figures\\page4_fig1.png",
+    "figure_caption": "",
+    "orig_question_text": "Find reaction at E by using method of virtual work.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c55",
+    "question_id": "11.a",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Find reaction at E by using method of virtual work.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c56",
+    "question_id": "11.b",
+    "chunk_type": "chunk_with_figure",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Explain the principle of Virtual Work and its application in structural analysis.",
+    "source_file": "cleaned_questions_with_figures.json"
+  },
+  {
+    "chunk_id": "c57",
+    "question_id": "11.b",
+    "chunk_type": "chunk_text_only",
+    "figure_image": null,
+    "figure_caption": null,
+    "orig_question_text": "Explain the principle of Virtual Work and its application in structural analysis.",
+    "source_file": "cleaned_questions_with_figures.json"
+  }
+]

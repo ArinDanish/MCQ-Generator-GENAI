@@ -1,0 +1,122 @@
+[
+  {
+    "question": "A column of height 10m is fixed at the base and free at the top. It carries a load of 5kN at the top. What is the maximum bending moment at the base?",
+    "options": [
+      "A. 50 kN·m",
+      "B. 55 kN·m",
+      "C. 45 kN·m",
+      "D. 60 kN·m"
+    ],
+    "answer": "A",
+    "explanation": "For a column fixed at the base and free at the top, the maximum bending moment at the base = P×h = 5kN×10m = 50 kN·m",
+    "figure_reference": "Column loading diagram showing column fixed at base with top load",
+    "matched_figure": {
+      "figure_id": "figure_1",
+      "filename": "figure_1.jpeg",
+      "filepath": "applied_mechanics_processed\\figures\\figure_1.jpeg",
+      "caption": "Figure 1",
+      "matching_score": 4,
+      "match_type": "extracted"
+    }
+  },
+  {
+    "question": "A cantilever beam of length 4m carries a uniformly distributed load of 2kN/m. What is the maximum bending moment at the fixed end?",
+    "options": [
+      "A. 16 kN·m",
+      "B. 20 kN·m",
+      "C. 24 kN·m",
+      "D. 28 kN·m"
+    ],
+    "answer": "A",
+    "explanation": "For a cantilever beam with uniformly distributed load, maximum bending moment at the fixed end = wL^2/2 = 2kN/m × (4m)^2/2 = 16 kN·m",
+    "figure_reference": "Beam loading diagram showing cantilever beam with uniformly distributed load",
+    "matched_figure": {
+      "figure_id": "figure_1",
+      "filename": "figure_1.jpeg",
+      "filepath": "applied_mechanics_processed\\figures\\figure_1.jpeg",
+      "caption": "Figure 1",
+      "matching_score": 8,
+      "match_type": "extracted"
+    }
+  },
+  {
+    "question": "A simply supported beam of length 8m carries a uniformly distributed load of 3kN/m. What is the maximum bending moment?",
+    "options": [
+      "A. 24 kN·m",
+      "B. 36 kN·m",
+      "C. 48 kN·m",
+      "D. 60 kN·m"
+    ],
+    "answer": "C",
+    "explanation": "For a simply supported beam with uniformly distributed load, maximum bending moment = wL^2/8 = 3kN/m × (8m)^2/8 = 48 kN·m",
+    "figure_reference": "Beam loading diagram showing simply supported beam with uniformly distributed load",
+    "matched_figure": {
+      "figure_id": "figure_1",
+      "filename": "figure_1.jpeg",
+      "filepath": "applied_mechanics_processed\\figures\\figure_1.jpeg",
+      "caption": "Figure 1",
+      "matching_score": 10,
+      "match_type": "extracted"
+    }
+  },
+  {
+    "question": "A 5m long ladder leans against a vertical wall making an angle of 60 degrees with the ground. If the weight of the ladder is 200N, what is the reaction at the wall?",
+    "options": [
+      "A. 100 N",
+      "B. 173.2 N",
+      "C. 200 N",
+      "D. 346.4 N"
+    ],
+    "answer": "B",
+    "explanation": "The ladder forms a right triangle with the ground and the wall. The reaction force at the wall would be the horizontal component of the ladder's weight, which is weight × cos(60) = 200 N × cos(60) = 173.2 N",
+    "figure_reference": "Free body diagram showing the ladder, the wall, and the ground",
+    "matched_figure": {
+      "figure_id": "figure_1",
+      "filename": "figure_1.jpeg",
+      "filepath": "applied_mechanics_processed\\figures\\figure_1.jpeg",
+      "caption": "Figure 1",
+      "matching_score": 8,
+      "match_type": "extracted"
+    }
+  },
+  {
+    "question": "A simply supported beam of length 6m carries a point load of 4kN at a distance of 2m from one end. What is the reaction at the other end?",
+    "options": [
+      "A. 1 kN",
+      "B. 2 kN",
+      "C. 3 kN",
+      "D. 4 kN"
+    ],
+    "answer": "C",
+    "explanation": "The reaction at the other end = Load × (distance from the load point to the other end) / total length = 4kN × 4m / 6m = 2.67 kN ≈ 3 kN",
+    "figure_reference": "Beam loading diagram showing simply supported beam with off-center point load",
+    "matched_figure": {
+      "figure_id": "figure_1",
+      "filename": "figure_1.jpeg",
+      "filepath": "applied_mechanics_processed\\figures\\figure_1.jpeg",
+      "caption": "Figure 1",
+      "matching_score": 10,
+      "match_type": "extracted"
+    }
+  },
+  {
+    "question": "A 15m long ladder leans against a vertical wall making an angle of 45 degrees with the ground. If the weight of the ladder is 150N, what is the reaction at the ground?",
+    "options": [
+      "A. 75 N",
+      "B. 106.1 N",
+      "C. 150 N",
+      "D. 212.1 N"
+    ],
+    "answer": "D",
+    "explanation": "The ladder forms a right triangle with the ground and the wall. The reaction force at the ground would be the vertical component of the ladder's weight, which is weight × cos(45) = 150N × cos(45) = 212.1 N",
+    "figure_reference": "Free body diagram showing the ladder, the wall, and the ground",
+    "matched_figure": {
+      "figure_id": "figure_1",
+      "filename": "figure_1.jpeg",
+      "filepath": "applied_mechanics_processed\\figures\\figure_1.jpeg",
+      "caption": "Figure 1",
+      "matching_score": 8,
+      "match_type": "extracted"
+    }
+  }
+]

@@ -1,0 +1,257 @@
+{
+  "figure_1": {
+    "type": "image",
+    "figure_id": "figure_1",
+    "filename": "figure_1.jpeg",
+    "filepath": "applied_mechanics_processed\\figures\\figure_1.jpeg",
+    "bbox": [
+      204.0,
+      610.3200073242188,
+      407.6400146484375,
+      723.1199951171875
+    ],
+    "page": 1,
+    "caption": "Figure 1",
+    "detected_number": "1"
+  },
+  "figure_2": {
+    "type": "image",
+    "figure_id": "figure_2",
+    "filename": "figure_2.png",
+    "filepath": "applied_mechanics_processed\\figures\\figure_2.png",
+    "bbox": [
+      223.1999969482422,
+      84.23998260498047,
+      388.67999267578125,
+      204.3599853515625
+    ],
+    "page": 2,
+    "caption": "Figure 5",
+    "detected_number": "5"
+  },
+  "figure_3": {
+    "type": "image",
+    "figure_id": "figure_3",
+    "filename": "figure_3.jpeg",
+    "filepath": "applied_mechanics_processed\\figures\\figure_3.jpeg",
+    "bbox": [
+      231.0,
+      287.1600036621094,
+      380.6400146484375,
+      379.55999755859375
+    ],
+    "page": 2,
+    "caption": "",
+    "detected_number": null
+  },
+  "figure_4": {
+    "type": "image",
+    "figure_id": "figure_4",
+    "filename": "figure_4.jpeg",
+    "filepath": "applied_mechanics_processed\\figures\\figure_4.jpeg",
+    "bbox": [
+      225.60000610351562,
+      421.55999755859375,
+      386.4000244140625,
+      522.0
+    ],
+    "page": 2,
+    "caption": "",
+    "detected_number": null
+  },
+  "figure_5": {
+    "type": "image",
+    "figure_id": "figure_5",
+    "filename": "figure_5.jpeg",
+    "filepath": "applied_mechanics_processed\\figures\\figure_5.jpeg",
+    "bbox": [
+      222.72000122070312,
+      577.3200073242188,
+      388.91998291015625,
+      716.52001953125
+    ],
+    "page": 2,
+    "caption": "",
+    "detected_number": null
+  },
+  "figure_6": {
+    "type": "image",
+    "figure_id": "figure_6",
+    "filename": "figure_6.png",
+    "filepath": "applied_mechanics_processed\\figures\\figure_6.png",
+    "bbox": [
+      241.55999755859375,
+      111.84001159667969,
+      369.8399963378906,
+      220.20001220703125
+    ],
+    "page": 3,
+    "caption": "Figure 8",
+    "detected_number": "8"
+  },
+  "figure_7": {
+    "type": "image",
+    "figure_id": "figure_7",
+    "filename": "figure_7.png",
+    "filepath": "applied_mechanics_processed\\figures\\figure_7.png",
+    "bbox": [
+      244.1999969482422,
+      261.6000061035156,
+      367.79998779296875,
+      365.2799987792969
+    ],
+    "page": 3,
+    "caption": "",
+    "detected_number": null
+  },
+  "figure_8": {
+    "type": "image",
+    "figure_id": "figure_8",
+    "filename": "figure_8.png",
+    "filepath": "applied_mechanics_processed\\figures\\figure_8.png",
+    "bbox": [
+      225.60000610351562,
+      434.2799987792969,
+      386.4000244140625,
+      532.3200073242188
+    ],
+    "page": 3,
+    "caption": "",
+    "detected_number": null
+  },
+  "figure_9": {
+    "type": "image",
+    "figure_id": "figure_9",
+    "filename": "figure_9.png",
+    "filepath": "applied_mechanics_processed\\figures\\figure_9.png",
+    "bbox": [
+      189.72000122070312,
+      346.44000244140625,
+      421.55999755859375,
+      403.44000244140625
+    ],
+    "page": 4,
+    "caption": "",
+    "detected_number": null
+  },
+  "figure_10": {
+    "type": "image",
+    "figure_id": "figure_10",
+    "filename": "figure_10.png",
+    "filepath": "applied_mechanics_processed\\figures\\figure_10.png",
+    "bbox": [
+      223.1999969482422,
+      431.0400390625,
+      388.79998779296875,
+      540.9600219726562
+    ],
+    "page": 4,
+    "caption": "",
+    "detected_number": null
+  },
+  "figure_11": {
+    "type": "image",
+    "figure_id": "figure_11",
+    "filename": "figure_11.png",
+    "filepath": "applied_mechanics_processed\\figures\\figure_11.png",
+    "bbox": [
+      135.72000122070312,
+      582.3600463867188,
+      475.9200134277344,
+      668.1600341796875
+    ],
+    "page": 4,
+    "caption": "",
+    "detected_number": null
+  },
+  "figure_12": {
+    "type": "image",
+    "figure_id": "figure_12",
+    "filename": "figure_12.jpeg",
+    "filepath": "applied_mechanics_processed\\figures\\figure_12.jpeg",
+    "bbox": [
+      221.27999877929688,
+      575.280029296875,
+      390.3599853515625,
+      707.4000244140625
+    ],
+    "page": 5,
+    "caption": "Figure 1    OR",
+    "detected_number": "1"
+  },
+  "figure_13": {
+    "type": "image",
+    "figure_id": "figure_13",
+    "filename": "figure_13.jpeg",
+    "filepath": "applied_mechanics_processed\\figures\\figure_13.jpeg",
+    "bbox": [
+      226.55999755859375,
+      104.39999389648438,
+      385.55999755859375,
+      250.79998779296875
+    ],
+    "page": 6,
+    "caption": "Figure 4",
+    "detected_number": "4"
+  },
+  "figure_14": {
+    "type": "image",
+    "figure_id": "figure_14",
+    "filename": "figure_14.png",
+    "filepath": "applied_mechanics_processed\\figures\\figure_14.png",
+    "bbox": [
+      189.0,
+      403.1999816894531,
+      423.0,
+      545.0399780273438
+    ],
+    "page": 6,
+    "caption": "Figure 4",
+    "detected_number": "4"
+  },
+  "figure_15": {
+    "type": "image",
+    "figure_id": "figure_15",
+    "filename": "figure_15.png",
+    "filepath": "applied_mechanics_processed\\figures\\figure_15.png",
+    "bbox": [
+      207.60000610351562,
+      614.6400146484375,
+      404.4000244140625,
+      744.239990234375
+    ],
+    "page": 6,
+    "caption": "Figure 4",
+    "detected_number": "4"
+  },
+  "figure_16": {
+    "type": "image",
+    "figure_id": "figure_16",
+    "filename": "figure_16.jpeg",
+    "filepath": "applied_mechanics_processed\\figures\\figure_16.jpeg",
+    "bbox": [
+      223.55999755859375,
+      283.79998779296875,
+      388.55999755859375,
+      433.79998779296875
+    ],
+    "page": 7,
+    "caption": "Figure 6",
+    "detected_number": "6"
+  },
+  "figure_17": {
+    "type": "image",
+    "figure_id": "figure_17",
+    "filename": "figure_17.jpeg",
+    "filepath": "applied_mechanics_processed\\figures\\figure_17.jpeg",
+    "bbox": [
+      162.0,
+      558.0,
+      449.3999938964844,
+      706.6799926757812
+    ],
+    "page": 7,
+    "caption": "Figure 6",
+    "detected_number": "6"
+  }
+}

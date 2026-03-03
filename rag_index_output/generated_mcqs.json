@@ -1,0 +1,38 @@
+[
+  {
+    "query": "cylinder inside bracket forces",
+    "chunk_id": "c21",
+    "figure_image": null,
+    "mcq": "Q: What is the primary purpose of the horizontal cable at point A in the bracket system described?  \nA) To support the weight of the cylinder  \nB) To prevent vertical movement of the bracket  \nC) To provide horizontal stability to the bracket  \nD) To increase the friction at hinge C  \nCorrect: C  \nExplanation: The horizontal cable at A provides horizontal stability to the bracket by counteracting horizontal forces."
+  },
+  {
+    "query": "",
+    "chunk_id": "c37",
+    "figure_image": null,
+    "mcq": "Q: What is the moment of inertia for a rectangular area of width \\( b \\) and height \\( h \\) about an axis parallel to the x-axis and passing through its base?\nA) \\(\\frac{1}{12} bh^3\\)\nB) \\(\\frac{1}{3} bh^3\\)\nC) \\(\\frac{1}{2} bh^3\\)\nD) \\(\\frac{1}{4} bh^3\\)\nCorrect: A\nExplanation: The moment of inertia for a rectangle about its base is \\(\\frac{1}{12} bh^3\\)."
+  },
+  {
+    "query": "cylinder inside bracket forces",
+    "chunk_id": "c21",
+    "figure_image": null,
+    "mcq": "Q: In the described bracket system, what type of force is primarily resisted by the cable at point A?\nA) Compressive force\nB) Tensile force\nC) Shear force\nD) Torsional force\nCorrect: B\nExplanation: The cable resists tensile forces as it is in tension to support the weight of the cylinder."
+  },
+  {
+    "query": "cylinder inside bracket forces",
+    "chunk_id": "c21",
+    "figure_image": null,
+    "mcq": "Q: In a thermodynamic cycle, which law states that energy cannot be created or destroyed, only transformed from one form to another?\nA) Zeroth Law of Thermodynamics\nB) First Law of Thermodynamics\nC) Second Law of Thermodynamics\nD) Third Law of Thermodynamics\nCorrect: B\nExplanation: The First Law of Thermodynamics is the law of energy conservation."
+  },
+  {
+    "query": "wedge",
+    "chunk_id": "c33",
+    "figure_image": null,
+    "mcq": "Q: In a simple harmonic oscillator, what is the relationship between the acceleration of the object and its displacement from the equilibrium position?\nA) Acceleration is directly proportional to displacement\nB) Acceleration is inversely proportional to displacement\nC) Acceleration is independent of displacement\nD) Acceleration is directly proportional to the square of displacement\nCorrect: A\nExplanation: In simple harmonic motion, acceleration is directly proportional to and opposite in direction to displacement."
+  },
+  {
+    "query": "cylinder inside bracket forces",
+    "chunk_id": "c21",
+    "figure_image": null,
+    "mcq": "Q: In a four-stroke internal combustion engine, during which stroke does the piston move upwards while both the intake and exhaust valves are closed, compressing the air-fuel mixture?\nA) Intake stroke\nB) Compression stroke\nC) Power stroke\nD) Exhaust stroke\nCorrect: B\nExplanation: During the compression stroke, the piston compresses the mixture with both valves closed."
+  }
+]

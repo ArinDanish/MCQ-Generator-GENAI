@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What is the process of bottom-up fabrication of nano materials?",
+    "options": [
+      "Sol-gel",
+      "Ball milling",
+      "Chemical vapor deposition",
+      "Physical vapor deposition"
+    ],
+    "answer": "Sol-gel"
+  },
+  {
+    "question": "Which characterization technique is commonly used for nanomaterials to determine crystal structure?",
+    "options": [
+      "X-ray diffraction (XRD)",
+      "Scanning electron microscopy (SEM)",
+      "Transmission electron microscopy (TEM)",
+      "Atomic force microscopy (AFM)"
+    ],
+    "answer": "X-ray diffraction (XRD)"
+  },
+  {
+    "question": "What is the surface to volume ratio important in nanotechnology?",
+    "options": [
+      "To understand reactivity",
+      "To determine conductivity",
+      "To enhance mechanical strength",
+      "To increase thermal insulation"
+    ],
+    "answer": "To understand reactivity"
+  },
+  {
+    "question": "Which technique is commonly used for top-down fabrication of nano materials?",
+    "options": [
+      "Ball milling",
+      "Chemical vapor deposition",
+      "Sol-gel",
+      "Precipitation"
+    ],
+    "answer": "Chemical vapor deposition"
+  },
+  {
+    "question": "Which method is used for the synthesis of nanomaterials by condensing vapor phase precursors?",
+    "options": [
+      "Chemical vapor deposition (CVD)",
+      "Sol-gel method",
+      "Ball milling",
+      "Physical vapor deposition (PVD)"
+    ],
+    "answer": "Chemical vapor deposition (CVD)"
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "Figure 1": {
+    "figure_id": "figure_1",
+    "filename": "figure_1.jpeg",
+    "filepath": "applied_mechanics_processed\\figures\\figure_1.jpeg",
+    "page": 1,
+    "caption": "Figure 1"
+  },
+  "Figure 4": {
+    "figure_id": "figure_13",
+    "filename": "figure_13.jpeg",
+    "filepath": "applied_mechanics_processed\\figures\\figure_13.jpeg",
+    "page": 6,
+    "caption": "Figure 4"
+  },
+  "Figure 5": {
+    "figure_id": "figure_2",
+    "filename": "figure_2.png",
+    "filepath": "applied_mechanics_processed\\figures\\figure_2.png",
+    "page": 2,
+    "caption": "Figure 5"
+  },
+  "Figure 6": {
+    "figure_id": "figure_16",
+    "filename": "figure_16.jpeg",
+    "filepath": "applied_mechanics_processed\\figures\\figure_16.jpeg",
+    "page": 7,
+    "caption": "Figure 6"
+  },
+  "Figure 8": {
+    "figure_id": "figure_6",
+    "filename": "figure_6.png",
+    "filepath": "applied_mechanics_processed\\figures\\figure_6.png",
+    "page": 3,
+    "caption": "Figure 8"
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "MA101BS": {
+    "subject": "Matrices And Calculus  \nB",
+    "units": {
+      "Matrices": "Rank of a matrix by Echelon form and Normal form, Inverse of Non-singular matrices by Gauss-Jordan method, System of linear equations: Solving system of Homogeneous and Non-Homogeneous equations by Gauss elimination method, Gauss Seidel Iteration Method.",
+      "Eigen values and Eigen vectors": "Linear Transformation and Orthogonal Transformation: Eigenvalues, Eigenvectors and their properties, Diagonalization of a matrix, Cayley-Hamilton Theorem (without proof), finding inverse and power of a matrix by Cayley-Hamilton Theorem, Quadratic forms and Nature of the Quadratic Forms, Reduction of Quadratic form to canonical forms by Orthogonal Transformation.",
+      "Calculus": "Mean value theorems: Rolle’s theorem, Lagrange’s Mean value theorem with their Geometrical Interpretation and applications, Cauchy’s Mean value Theorem, Taylor’s Series. Applications of definite integrals to evaluate surface areas and volumes of revolutions of curves (Only in Cartesian coordinates), Definition of Improper Integral: Beta and Gamma functions and their applications.",
+      "Multivariable Calculus (Partial Differentiation and applications)": "Definitions of Limit and continuity. Partial Differentiation: Euler’s Theorem, Total derivative, Jacobian, Functional dependence & independence. Applications: Maxima and minima of functions of two variables and three variables using method of Lagrange multipliers.",
+      "Multivariable Calculus (Integration)": "Evaluation of Double Integrals (Cartesian and polar coordinates), change of order of integration (only Cartesian form), Evaluation of Triple Integrals: Change of variables (Cartesian to polar) for double and (Cartesian to Spherical and Cylindrical polar coordinates) for triple integrals. Applications: Areas (by double integrals) and volumes (by double integrals and triple integrals)."
+    }
+  },
+  "CH102BS": {
+    "subject": "Engin Eering Chemistry   \nB",
+    "units": {
+      "Water and its treatment": "Introduction to hardness of water – Estimation of hardness of water by complexometric method and related numerical problems. Potable water and its specifications - Steps involved in the treatment of potable water - Disinfection of potable water by chlorination and break - point chlorination. Defluoridation - Determination of F- ion by ion - selective electrode method. Boiler troubles: Sludges, Scales and Caustic embrittlement. Internal treatment of Boiler feed water - Calgon conditioning - Phosphate conditioning - Colloidal conditioning, External treatment methods - Softening of water by ion - exchange processes. Desalination of water – Reverse osmosis.",
+      "Battery Chemistry & Corrosion": "Introduction - Classification of batteries - primary, secondary and reserve batteries with examples. Basic requirements for commercial batteries. Construction, working and applications of: Zn -air and Lithium ion battery, Applications of Li -ion battery to electrical vehicles. Fuel Cells - Differences between battery and a fuel cell, Construction and applications of Methanol Oxygen fuel cell and Solid oxide fuel cell. Solar cells - Introduction and applications of Solar cells. Corrosion: Causes and effects of corrosion – theories of chemical and electrochemical corrosion – mechanism of electrochemical corrosion, Types of corrosion: Galvanic, water -line and pitting corrosion. Factors affecting rate of corrosion, Corrosion control methods - Cathodic protection – Sacrificial anode and impressed current methods.",
+      "Polymeric materials": "Definition – Classification of polymers with examples – Types of polymerization – addition (free radical addition) and condensation polymerization with examples – Nylon 6:6, Terylene Plastics: Definition and characteristics - thermoplastic and thermosetting plastics, Preparation, Properties and engineering applications of PVC and Bakelite, Teflon, Fiber reinforced plastics (FRP). Rubbers: Natural rubber and its vulcanization. Elastomers: Characteristics –preparation – properties and applications of Buna -S, Butyl and Thiokol rubber. Conducting polymers: Characteristics and Classification with examples -mechanism of conduction in trans -polyacetylene and applications of conducting polymers. Biodegradable polymers: Concept and advantages - Polylactic acid and poly vinyl alcohol and their applications.",
+      "Energy Sources": "Introduction, Calorific value of fuel – HCV, LCV - Dulongs formula. Classification - solid fuels: coal – analysis of coal – proximate and ultimate analysis and their significance. Liquid fuels – petroleum and its refining, cracking types – moving bed catalytic cracking. Knocking – octane and cetane rating, synthetic petrol - Fischer -Tropsch’s process; Gaseous fuels – composition and uses of natural gas, LPG and CNG, Biodiesel – Transesterification, advantages.",
+      "Engineering Materials": "Cement: Portland cement, its composition, setting and hardening. Smart materials and their engineering applications Shape memory materials - Poly L- Lactic acid. Thermoresponse materials - Polyacrylamides, Poly vinyl amides Lubricants: Classification of lubricants with examples -characteristics of a good lubricants - mechanism of lubrication (thick film, thin film and extreme pressure) - properties of lubricants: viscosity, cloud point, pour point, flash point and fire point."
+    }
+  },
+  "CS103ES": {
+    "subject": "Programming For Problem Sol Ving  \n B",
+    "units": {
+      "Introduction to Programming": "Compiler s, compiling and executing a program. Representation of Algorithm - Algorithms for finding roots of a quadratic equations, finding minimum and maximum numbers of a given set, finding if a number is prime number Flowchart/Pseudocode with examples, Program d esign and structured programming Introduction to C Programming Language: variables (with data types and space requirements), Syntax and Logical Errors in compilation, object and executable code, Operators, expressions and precedence, Expression evaluation, Storage classes (auto, extern, static and register), type conversion, The main method and command line arguments Bitwise operations: Bitwise AND, OR, XOR and NOT operators Conditional Branching and Loops: Writing and evaluation of conditionals and consequ ent branching with if, if -else, switch -case, ternary operator, goto, Iteration with for, while, do - while loops I/O: Simple input and output with scanf and printf, formatted I/O, Introduction to stdin, stdout and stderr. Command line arguments",
+      "Arrays, Strings, Structures and Pointers": "Arrays: one and two dimensional arrays, creating, accessing and manipulating elements of arrays Strings: Introduction to strings, handling strings as array of characters, basic string functions av ailable in C (strl en, strcat, strcpy, strstr etc.), arrays of strings Structures: Defining structures, initializing structures, unions, Array of structures Pointers: Idea of pointers, Defining pointers, Pointers to Arrays and Structures, Use of Pointers in self- referential structures, usage of self referential structures in linked list (no implementation) Enumeration data type",
+      "Preprocessor and File handling in C": "Preprocessor: Commonly used Preprocessor commands like include, define, undef, if, ifdef, ifndef Files: Text and Binary files, Creating and Reading and writing text and binary files, Appending data to existing files, Writing and reading structures using binary files, Random access using fseek, ftell and rewind functions.",
+      "Function and Dynamic Memory Allocation": "Functions: Designing structured programs, Declaring a function, Signature of a function, Parameters and return type of a function, passing parameters to functions, call by value, Passing arrays to fun ctions, passing pointers to functions , idea of call by reference, Some C standard functions and libraries Recursion: Simple programs, such as Finding Factorial, Fibonacci series etc., Limitations of Recursi ve functions Dynamic memory allocation: Allocating and freeing memory, Allocating memor y for arrays of different data types",
+      "Searching and Sorting": "Basic searching in an array of elements (linear and binary search techniques), Basic algorithms to s ort array of elements (Bubble, Insertion and Selection sort algorithms), Basic concep t of order of complexity through the example programs"
+    }
+  },
+  "EE104ES": {
+    "subject": "Basic Electrical Engineering  \n \nB",
+    "units": {
+      "D.C. Circuits": "Electrical circuit elements (R, L and C), voltage and current sources, KVL&KCL, analysis of simple circuits with dc excitation. Superposition, Thevenin and Norton Theorems. Time -domain analysis of first -order RL and RC circuits.",
+      "A.C. Circuits": "Representation of sinusoidal waveforms, peak and rms values, phasor representation, real power, reactive power, apparent power, power factor, Analysis of single-phase ac circuits consisting of R, L, C, RL, RC, RLC combinations (series and parallel), resonance in series R-L-C circuit. Three-phase balanced circuits, voltage and current relations in star and delta connections.",
+      "Transformers": "Ideal and practical transformer, equivalent circuit, losses in transformers, regulation and efficiency. Auto-transformer and three-phase transformer connections.",
+      "Electrical Machines": "Construction and working principle of dc machine, performance characteristics of dc shunt machine. Generation of rotating magnetic field, Construction and working of a three-phase induction motor, Significance of torque-slip characteristics. Single-phase induction motor, Construction and working. Construction and working of synchronous generator.",
+      "Electrical Installations": "Components of LT Switchgear: Switch Fuse Unit (SFU), MCB, ELCB, MCCB, Types of Wires and Cables, Earthing. Types of Batteries, Important Characteristics for Batteries. Elementary calculations for energy consumption, power factor improvement and battery backup."
+    }
+  },
+  "ME105ES": {
+    "subject": "Computer Aided Engineering Graphics  \n \nB",
+    "units": {
+      "Introduction to Engineering Graphics": "Principles of Engineering Graphics and their Significance, Scales – Plain & Diagonal, Conic Sections including the Rectangular Hyperbola – General method only. Cycloid, Epicycloid and Hypocycloid, Introduction to Computer aided drafting – views, commands and conics",
+      "Orthographic Projections": "Principles of Orthographic Projections – Conventions – Projections of Points and Lines, Projections of Plane regular geometric figures. Auxiliary Planes. Computer aided orthographic projections – points, lines and planes",
+      "Projections of Regular Solids": "Auxiliary Views - Sections or Sectional views of Right Regular Solids – Prism, Cylinder, Pyramid, Cone – Auxiliary views, Computer aided projections of solids – sectional views",
+      "Development of Surfaces of Right Regular Solids": "Prism, Cylinder, Pyramid and Cone, Development of surfaces using computer aided drafting",
+      "Isometric Projections": "Principles of Isometric Projection – Isometric Scale – Isometric Views – Conventions – Isometric Views of Lines, Plane Figures, Simple and Compound Solids – Isometric Projection of objects having non - isometric lines. Isometric Projection of Spherical Parts. Conversion of Isometric Views to Orthographic Views and Vice -versa –Conventions. Conversion of orthographic projection into isometric view using computer aided drafting."
+    }
+  },
+  "CS106ES": {
+    "subject": "Elements Of Computer Science And Engineering  \n \nB",
+    "units": {
+      "Basics of a Computer": "Basics of a Computer  – Hardware, Software, Generations of computers. Hardware - functional units, Components of CPU, Memory – hierarchy, types of memory, Input and output devices. Software – systems software, application software, packages, frameworks, IDEs.",
+      "Software Development": "Softw are development  – waterfall model, Agile, Types of computer languages – Programming, markup, scripting Program Development – steps in program development, flowcharts, algorithms, data structures – definition, types of data structures",
+      "Operating systems and Database Management Systems": "Operating systems:  Functions of operating systems, types of operating systems, Device & Resource management. Database Management Systems : Data models, RDBMS, SQL, Database Transactions, data centers, cloud services",
+      "Computer Networks and World Wide Web": "Computer Networks:  Advantages of compute r networks, LAN, WAN, MAN, internet, WiFi, sensor networks, vehicular networks, 5G communication. World Wide Web – Basics, role of HTML, CSS, XML, Tools for web designing, Social media, Online social networks. Security – information security, cyber securit y, cyber laws",
+      "Autonomous Systems and Cloud Basics": "Autonomous Systems:  IoT, Robotics, Drones, Artificial Intelligence – Learning, Game Development, natural language processing, image and video processing. Cloud Basics"
+    }
+  },
+  "CH107ES": {
+    "subject": "Engineering Chemistry Laboratory  \nB",
+    "units": {
+      "Volumetric Analysis": "Estimation of Hardness of water by EDTA Complexometry method.",
+      "Conductometry": "Estimation of the concentration of an acid by Conductometry.",
+      "Potentiometry": "Estimation of the amount of Fe+2 by Potentiometry.",
+      "pH Metry": "Determination of an acid concentration using pH meter.",
+      "Preparations": "Preparation of Bakelite. Preparation Nylon – 6.",
+      "Lubricants": "Estimation of acid value of given lubricant oil. Estimation of Viscosity of lubricant oil using Ostwald’s Viscometer.",
+      "Corrosion": "Determination of rate of corrosion of mild steel in the presence and absence of inhibitor.",
+      "Virtual lab experiments": "Construction of Fuel cell and its working. Smart materials for Biomedical applications. Batteries for electrical vehicles. Functioning of solar cell and its applications."
+    }
+  },
+  "CS108ES": {
+    "subject": "Programming For Problem Solving Lab Oratory  \n \n B",
+    "units": {
+      "Working with IDE and Basic Concepts in C": "To work with an IDE to create, edit, compile, run and debug programs. To analyze the various steps in program development. To develop programs to solve basic problems by understanding basic concepts in C like operators, control statements etc. To develop modular, reusable and readable C Programs using the concepts like functions, arrays etc. To Write programs using the Dynamic Memory Allocation concept. To create, read from and write to text and binary files.",
+      "Algorithms and Program Development": "Formulate the algorithms for simple problems. Translate given algorithms to a working and correct program. Correct syntax errors as reported by the compilers. Identify and correct logical errors encountered during execution. Represent and manipulate data with arrays, strings and structures. Use pointers of different types. Create, read and write to and from simple text and binary files. Modularize the code with functions so that they can be reused.",
+      "Practice Sessions": "Write a simple program that prints the results of all the operators available in C. Write a simple program that converts one given data type to another using auto conversion and casting. Write programs for finding the max and min from three numbers, simple and compound interest, class awarded for a given percentage of marks, multiplication table, binary equivalent of a positive number.",
+      "Expression Evaluation": "Find time taken by a ball to reach each floor of a building. Perform arithmetic operations based on user input. Find if a number is prime, sum of individual digits and palindrome check, generate Fibonacci sequence, prime numbers between 1 and n, roots of a Quadratic equation, calculate mathematical expressions, sum of geometric progression.",
+      "Arrays, Pointers and Functions": "Find minimum, maximum and average in an array of integers. Compute mean, variance, Standard Deviation, sorting of elements in an array. Perform matrix operations like addition, multiplication, transpose. Find factorial, GCD, x^n. Read and display array elements using pointers. Perform operations on files like display contents, copy file, count character occurrences, create and modify binary files.",
+      "Files": "Display file contents, copy file with character case conversion, count character occurrences in a text file, create and modify binary files.",
+      "Strings": "a. Write a C program to convert a Roman numeral ranging from I to L to its decimal equivalent. b. Write a C program that converts a number ranging from 1 to 50 to Roman equivalent c. Write a C program that uses functions to perform the following operations: d. To insert a sub-string into a given main string from a given position. e. To delete n Characters from a given position in a given string. f. Write a C program to determine if the given string is a palindrome or not (Spelled same in both directions with or without a meaning like madam, civic, noon, abcba, etc.) g. Write a C program that displays the position of a character ch in the string S or – 1 if S doesn‘t contain ch. h. Write a C program to count the lines, words and characters in a given text.",
+      "Miscellaneous": "a. Write a menu driven C program that allows a user to enter n numbers and then choose between finding the smallest, largest, sum, or average. The menu and all the choices are to be functions. Use a switch statement to determine what action to take. Display an error message if an invalid choice is entered. b. Write a C program to construct a pyramid of numbers as follows: 1 1 2 1 2 3 * * * 1 2 3 4 5 6 1 2 2 3 3 3 4 4 4 4 * * * * * * * * *",
+      "Sorting and Searching": "a. Write a C program that uses non recursive function to search for a Key value in a given list of integers using linear search method. b. Write a C program that uses non recursive function to search for a Key value in a given sorted list of integers using binary search method. c. Write a C program that implements the Bubble sort method to sort a given list of integers in ascending order. d. Write a C program that sorts the given array of integers using selection sort in descending order e. Write a C program that sorts the given array of integers using insertion sort in ascending order f. Write a C program that sorts a given array of names"
+    }
+  },
+  "EE109ES": {
+    "subject": "Basic Electrical Engineering Laboratory  \n \nB",
+    "units": {
+      "Verification of KVL and KCL": "Verification of Kirchhoff's Voltage Law and Kirchhoff's Current Law",
+      "Verification of Thevenin’s and Norton’s theorem": "Verification of Thevenin’s and Norton’s theorem",
+      "Transient Response of Series RL and RC circuits for DC excitation": "Studying the transient response of Series RL and RC circuits for DC excitation",
+      "Resonance in series RLC circuit": "Understanding resonance in series RLC circuit",
+      "Calculations and Verification of Impedance and Current of RL, RC and RLC series circuits": "Calculating and verifying impedance and current of RL, RC, and RLC series circuits",
+      "Measurement of Voltage, Current and Real Power in primary and Secondary Circuits of a Single-Phase Transformer": "Measuring voltage, current, and real power in primary and secondary circuits of a Single-Phase Transformer",
+      "Performance Characteristics of a DC Shunt Motor": "Determining the performance characteristics of a DC Shunt Motor",
+      "Torque-Speed Characteristics of a Three-phase Induction Motor": "Studying the torque-speed characteristics of a Three-phase Induction Motor",
+      "Verification of Superposition theorem": "Verification of Superposition theorem",
+      "Three Phase Transformer: Verification of Relationship between Voltages and Currents (Star-Delta, Delta-Delta, Delta-star, Star-Star)": "Verifying the relationship between voltages and currents in different configurations of Three Phase Transformer",
+      "Load Test on Single Phase Transformer (Calculate Efficiency and Regulation)": "Conducting a load test on Single Phase Transformer to calculate efficiency and regulation",
+      "Measurement of Active and Reactive Power in a balanced Three-phase circuit": "Measuring active and reactive power in a balanced Three-phase circuit",
+      "No-Load Characteristics of a Three-phase Alternator": "Studying the no-load characteristics of a Three-phase Alternator"
+    }
+  },
+  "MA201BS": {
+    "subject": "Ordinary Differential Equations And Vector Cal Culus  \n \nB",
+    "units": {
+      "First Order ODE": "Exact differential equations, Equations reducible to exact differential equations, linear and Bernoulli’s equations, Orthogonal Trajectories (only in Cartesian Coordinates). Applications: Newton’s law of cooling, Law of natural growth and decay.",
+      "Ordinary Differential Equations of Higher Order": "Second order linear differential equations with constant coefficients: Non-Homogeneous terms of the type e^x, sin(x), cos(x), polynomials in x, f(x), f'(x) and f''(x), method of variation of parameters, Equations reducible to linear ODE with constant coefficients: Legendre’s equation, Cauchy-Euler equation. Applications: Electric Circuits",
+      "Laplace transforms": "Laplace Transforms: Laplace Transform of standard functions, First shifting theorem, Second shifting theorem, Unit step function, Dirac delta function, Laplace transforms of functions when they are multiplied and divided by ‘t’, Laplace transforms of derivatives and integrals of function, Evaluation of integrals by Laplace transforms, Laplace transform of periodic functions, Inverse Laplace transform by different methods, convolution theorem (without proof). Applications: solving Initial value problems by Laplace Transform method.",
+      "Vector Differentiation": "Vector point functions and scalar point functions, Gradient, Divergence and Curl, Directional derivatives, Tangent plane and normal line, Vector Identities, Scalar potential functions, Solenoidal and Irrotational vectors.",
+      "Vector Integration": "Line, Surface and Volume Integrals, Theorems of Green, Gauss and Stokes (without proofs) and their applications."
+    }
+  },
+  "PH202BS": {
+    "subject": "Applied Physics  \nB",
+    "units": {
+      "QUANTUM PHYSICS AND SOLIDS": "Quantum Mechanics: Introduction to quantum physics, blackbody radiation – Stefan -Boltzmann’s law, Wein’s and Rayleigh -Jean’s law, Planck’s radiation law - photoelectric effect - Davisson and Germer experiment –Heisenberg uncertainty principle - Born interpretation of the wave function – time independent Schrodinger wave equation - particle in one dimensional potential box. Solids: Symmetry in solids, free electron theory (Drude & Lorentz, Sommerfeld) - Fermi -Dirac distribution - Bloch’s theorem -Kronig -Penney model – E-K diagram - effective mass of electron -origin of energy bands - classification of solids.",
+      "SEMICONDUCTORS AND DEVICES": "Intrinsic and extrinsic semiconductors – Hall effect - direct and indirect band gap semiconductors - construction, principle of operation and characteristics of P -N Junction diode, Zener diode and bipolar junction transistor (BJT) –LED, PIN diode, avalanche photo diode (APD) and solar cells, their structure, materials, working principle and characteristics.",
+      "DIELECTRIC, MAGNETIC AND ENERGY MATERIALS": "Dielectric Materials: Basic definitions - types of polarizations (qualitative) - ferroelectric, piezoelectric, and pyroelectric materials – applications – liquid crystal displays (LCD) and crystal oscillators. Magnetic Materials: Hysteresis - soft and hard magnetic materials - magnetostriction, magnetoresistance - applications - bubble memory devices, magnetic field sensors and multiferroics. Energy Materials: Conductivity of liquid and solid electrolytes - superionic conductors - materials and electrolytes for super capacitors - rechargeable ion batteries, solid fuel cells.",
+      "NANOTECHNOLOGY": "Nanoscale, quantum confinement, surface to volume ratio, bottom -up fabrication: sol -gel, precipitation, combustion methods – top-down fabrication: ball milling - physical vapor deposition (PVD) - chemical vapor deposition (CVD) - characterization techniques - XRD, SEM &TEM - applications of nanomaterials.",
+      "LASER AND FIBER OPTICS": "Lasers: Laser beam characteristics -three quantum processes -Einstein coefficients and their relations - lasing action - pumping methods - ruby laser, He -Ne laser , CO 2 laser, Argon ion Laser, Nd :YAG laser - semiconductor laser -applications of laser. Fiber Optics: Introduction to optical fiber - advantages of optical Fibers - total internal reflection - construction of optical fiber - acceptance angle - numerical aperture - classification of optical fibers - losses in optical fiber - optical fiber for communication system - applications."
+    }
+  },
+  "ME203ES": {
+    "subject": "Engineering Workshop  \nB",
+    "units": {
+      "Course Objectives": "To Study of different hand operated power tools, uses and their demonstration. To gain a good basic working knowledge required for the production of various engineering products. To provide hands on experience about use of different engineering materials, tools, equipments and processes those are common in the engineering field. To develop a right attitude, team working, precision and safety at work place. It explains the construction, function, use and application of different working tools, equipment and machines. To study commonly used carpentry joints. To have practical exposure to various welding and joining processes. Identify and use marking out tools, hand tools, measuring equipment and to work to prescribed tolerances.",
+      "Course Outcomes": "Study and practice on machine tools and their operations. Practice on manufacturing of components using workshop trades including plumbing, fitting, carpentry, foundry, house wiring and welding. Identify and apply suitable tools for different trades of Engineering processes including drilling, material removing, measuring, chiseling. Apply basic electrical engineering knowledge for house wiring practice.",
+      "Trades for Exercises": "At least two exercises from each trade: Carpentry – (T-Lap Joint, Dovetail Joint, Mortise & Tenon Joint). Fitting – (V-Fit, Dovetail Fit & Semi-circular fit). Tin-Smithy – (Square Tin, Rectangular Tray & Conical Funnel). Foundry – (Preparation of Green Sand Mould using Single Piece and Split Pattern). Welding Practice – (Arc Welding & Gas Welding). House-wiring – (Parallel & Series, Two-way Switch and Tube Light). Black Smithy – (Round to Square, Fan Hook and S-Hook).",
+      "Trades for Demonstration & Exposure": "Plumbing, Machine Shop, Metal Cutting (Water Plasma), Power tools in construction and Wood Working"
+    }
+  },
+  "EN204HS": {
+    "subject": "English For Skill Enhancement  \n \nB",
+    "units": {
+      "Chapter entitled ‘Toasted English’ by R.K.Narayan from “English: Language, Context and Culture” published by Orient BlackSwan, Hyderabad.": "Vocabulary: The Concept of Word Formation -The Use of Prefixes and Suffixes - Acquaintance with Prefixes and Suffixes from Foreign Languages to form Derivatives - Synonyms and Antonyms Grammar: Identifying Common Errors in Writing with Reference to Articles and Prepositions. Reading: Reading and Its Importance - Techniques for Effective Reading. Writing: Sentence Structures -Use of Phrases and Clauses in Sentences - Importance of Proper Punctuation - Techniques for Writing precisely – Paragraph Writing – Types, Structures and Features of a Paragraph - Creating Coherence -Organizing Principles of Paragraphs in Documents.",
+      "Chapter entitled ‘Appro JRD’ by Sudha Murthy from “English: Language, Context and Culture” published by Orient BlackSwan, Hyderabad.": "Vocabulary: Words Often Misspelt - Homophones, Homonyms and Homographs Grammar: Identifying Common Errors in Writing with Reference to Noun -pronoun Agreement and Subject -verb Agreement. Reading: Sub-Skills of Reading – Skimming and Scanning – Exercises for Practice Writing: Nature and Style of Writing - Defining /Describing People, Objects, Places and Events – Classifying - Providing Examples or Evidence."
+    }
+  },
+  "EC205ES": {
+    "subject": "Electronic Devices And Circuits  \n \nB",
+    "units": {
+      "Diodes": "Diode - Static and Dynamic resistances, Equivalent circuit, Diffusion and Transition Capacitances, V-I Characteristics, Diode as a switch - switching times.",
+      "Diode Applications": "Rectifier - Half Wave Rectifier, Full Wave Rectifier, Bridge Rectifier, Rectifiers with Capacitive and Inductive Filters, Clippers -Clipping at two independent levels, Clamper -Clamping Circuit Theorem, Clamping Operation, Types of Clampers.",
+      "Bipolar Junction Transistor ( BJT)": "Principle of Operation, Common Emitter, Common Base and Common Collector Configurations, Transistor as a switch, switching times.",
+      "Junction Field Effect Transistor (FET)": "Construction, Principle of Operation, Pinch -Off Voltage, Volt - Ampere Characteristic, Comparison of BJT and FET, FET as Voltage Variable Resistor, MOSFET, MOSTET as a capacitor.",
+      "Special Purpose Devices": "Zener Diode  - Characteristics, Zener diode as Voltage Regu lator, Principle of Operation - SCR, Tunnel diode, UJT, Varactor Diode, Photo diode, Solar cell, LED, Schottky diode."
+    }
+  },
+  "CS206ES": {
+    "subject": "Python Programming Laboratory  \nB",
+    "units": {
+      "Introduction to Python": "Basics of Python programming language, Python syntax, variables, data types, operators, control structures",
+      "Control Structures and Loops": "Printing patterns using loops, checking input type, Fibonacci sequence, finding prime numbers in an interval",
+      "Arrays and Functions": "Converting list and tuple into arrays, finding common values between arrays, implementing functions like gcd and palindrome",
+      "List Operations": "Checking if a list is sorted, checking for duplicates, removing duplicates, modifying strings",
+      "Matrix Operations": "Defining and printing matrices, adding and multiplying square matrices",
+      "Object-Oriented Programming": "Drawing shapes on canvas, demonstrating Method Resolution Order, validating phone number and email",
+      "File Handling": "Merging file contents, checking for words in a file, finding word with most occurrences, analyzing file contents",
+      "Advanced Concepts": "Exploring numpy, plotpy, and scipy, implementing digital logic gates, adders, and GUI programming",
+      "Data Science with Python": "Data manipulation with Python, data analysis, data visualization using Python libraries",
+      "Modular Programming in Python": "Creating modular programs, using functions, classes, and modules in Python",
+      "Advanced Python Concepts": "Advanced topics in Python programming, such as decorators, generators, and context managers"
+    }
+  },
+  "PH207BS": {
+    "subject": "Applied Physics Laboratory  \n \nB",
+    "units": {
+      "Capable of handling instruments related to the Hall effect and photoelectric effect experiments and their measurements": "The objectives of this course for the student to",
+      "Understand the characteristics of various devices such as PN junction diode, Zener diode, BJT, LED, solar cell, lasers and optical fiber and measurement of energy gap and resistivity of semiconductor materials": "The objectives of this course for the student to",
+      "Able to measure the characteristics of dielectric constant of a given material": "The objectives of this course for the student to",
+      "Study the behavior of B -H curve of ferromagnetic materials": "The objectives of this course for the student to",
+      "Understanding the method of least squares fitting": "The objectives of this course for the student to"
+    }
+  },
+  "EN208HS": {
+    "subject": "English Language And Communication Skills Laboratory  \n \nB",
+    "units": {
+      "Listening Skills": "Listening for general content, Listening to fill up information, Intensive listening, Listening for specific information",
+      "Speaking Skills": "Oral practice, Describing objects/situations/people, Role play – Individual/Group activities, Just A Minute (JAM) Sessions",
+      "Introduction to English Language Communication Skills": "Basic concepts of communication, importance of communication skills, types of communication, barriers to communication",
+      "Grammar and Punctuation": "Parts of speech, tenses, punctuation rules, common grammatical errors",
+      "Vocabulary Building": "Word roots, prefixes, suffixes, synonyms, antonyms, idioms, phrasal verbs",
+      "English Pronunciation": "Phonetics, stress patterns, intonation, common pronunciation mistakes",
+      "TOEFL and GRE Preparation": "Overview of TOEFL and GRE exams, strategies for test preparation, practice exercises",
+      "Digital Language Lab": "Introduction to Orell Digital Language Lab, practice sessions for listening, speaking, and pronunciation skills"
+    }
+  },
+  "CS209ES": {
+    "subject": "It Workshop  \nB",
+    "units": {
+      "PC Hardware": "Identify the peripherals of a computer, components in a CPU and its functions. Draw the block diagram of the CPU along with the configuration of each peripheral and submit to your instructor. Every student should disassemble and assemble the PC back to working condition. Lab instructors should verify the work and follow it up with a Viva. Also students need to go through the video which shows the process of assembling a PC. Every student should individually install MS windows on the personal computer. Lab instructor should verify the installation and follow it up with a Viva. Every student should install Linux on the computer. This computer should have windows installed. The system should be configured as dual boot with both Windows and Linux. Lab instructors should verify the installation and follow it up with a Viva",
+      "Internet & World Wide Web": "Orientation & Connectivity Boot Camp: Students should get connected to their Local Area Network and access the Internet. In the process they configure the TCP/IP setting. Finally students should demonstrate, to the instructor, how to access the websites and email. If there is no internet connectivity preparations need to be made by the instructors to simulate the WWW on the LAN. Web Browsers, Surfing the Web: Students customize their web browsers with the LAN proxy settings, bookmarks, search toolbars and pop up blockers. Also, plug-ins like Macromedia Flash and JRE for applets should be configured. Search Engines & Netiquette: Students should know what search engines are and how to use the search engines. A few topics would be given to the students for which they need to search on Google. This should be demonstrated to the instructors by the student. Cyber Hygiene: Students would be exposed to the various threats on the internet and would be asked to configure their computer to be safe on the internet. They need to customize their browsers to block pop ups, block active x downloads to avoid viruses and/or worms.",
+      "LaTeX and WORD": "Word Orientation: The mentor needs to give an overview of LaTeX and Microsoft (MS) office or equivalent (FOSS) tool word: Importance of LaTeX and MS office or equivalent (FOSS) tool Word as word Processors, Details of the four tasks and features that would be covered in each, Using LaTeX and word – Accessing, overview of toolbars, saving files, Using help and resources, rulers, format painter in word. Using LaTeX and Word to create a project certificate. Features to be covered: - Formatting Fonts in word, Drop Cap in word, Applying Text effects, Using Character Spacing, Borders and Colors, Inserting Header and Footer, Using Date and Time option in both LaTeX and Word. Creating project abstract Features to be covered: -Formatting Styles, Inserting table, Bullets and Numbering, Changing Text Direction, Cell alignment, Footnote, Hyperlink, Symbols, Spell Check, Track Changes. Creating a Newsletter: Features to be covered: - Table of Content, Newspaper columns, Images from files and clipart, Drawing toolbar and Word Art, Formatting Images, Textboxes, Paragraphs and Mail Merge in word.",
+      "Excel": "Excel Orientation: The mentor needs to tell the importance of MS office or equivalent (FOSS) tool Excel as a Spreadsheet tool, give the details of the four tasks and features that would be covered in each. Using Excel – Accessing, overview of toolbars, saving excel files, Using help and resources. Creating a Scheduler - Features to be covered: Gridlines, Format Cells, Summation, auto fill, Formatting Text. Calculating GPA - Features to be covered: - Cell Referencing, Formulae in excel – average, std. deviation, Charts, Renaming and Inserting worksheets, Hyperlinking, Count function, LOOKUP/VLOOKUP. Split cells, freeze panes, group and outline, Sorting, Boolean and logical operators, Conditional formatting",
+      "Powerpoint": "Students will be working on basic power point utilities and tools which help them create basic powerpoint presentations. PPT Orientation, Slide Layouts, Inserting Text, Word Art, Formatting Text, Bullets and Numbering, Auto Shapes, Lines and Arrows in PowerPoint. Interactive presentations - Hyperlinks, Inserting – Images, Clip Art, Audio, Video, Objects, Tables and Charts. Master Layouts (slide, template, and notes), Types of views (basic, presentation, slide slotter, notes etc), and Inserting – Background, textures, Design Templates, Hidden slides.",
+      "Introduction to IT Workshop": "Introduction to IT Workshop, Overview of IT tools and technologies",
+      "Web Development": "HTML, CSS, JavaScript, Bootstrap"
+    }
+  },
+  "MC210": {
+    "subject": "Environmental Sci Ence  \nB",
+    "units": {
+      "Ecosystems": "Ecosystems: Definition, Scope, and Importance of ecosystem. Classification, structure, and function of an ecosystem, Food chains, food webs, and ecological pyramids. Flow  of energy, Biogeochemical cycles, Bioaccumulation, Biomagnification, ecosystem value, services and carrying capacity, Field visits.",
+      "Natural Resources": "Natural Resources: Classification of Resources:  Living and Non -Living resources, water resources: use and over utilization of surface and ground water, floods and droughts, Dams: benefits and problems. Mineral resources:  use and exploitation, environmental effects of extracting and using mineral resources, Land resources:  Forest resources,  Energy resources:  growing energy needs, renewable and non -renewable energy sources, use of alternate energy source, case studies.",
+      "Biodiversity and Biotic Resources": "Biodiversity and Biotic Resources: Introduction, Definition, genetic, species and ecosystem diversity. Value of biodiversity; consumptive use, productive use, social, ethical, aesthetic and optional values. India as a mega diversity nation, Hot spots of biodiversity. Field visit. Threats to biodiversity: habitat loss, poaching of wildlife, man -wildlife conflicts; conservation of biodiversity: In -Situ and Ex -situ conservation.  National Biodiversity act.",
+      "Environmental Pollution and Control Technologies": "Environmental Pollution and Control Technologies: Environmental Pollution:  Classification of pollution, Air Pollution: Primary and secondary pollutants, Automobile and Industrial pollution, Ambient air quality standards. Water pollution:  Sources and types of pollution, drinking water quality standards. Soil Pollution:  Sources and types, Impacts of modern agriculture, degradation of soil. Noise Pollution: Sources and Health hazards, standards, Solid waste:  Municipal Solid Waste management, composition and characteristics of e -Waste and its management. Pollution control technologies:   Wastewater Treatment methods: Primary, secondary and Tertiary.  Overview of air pollution control  technologies, Concepts of bioremediation. Global Environmental Issues and Global Efforts: Climate change and impacts on human environment. Ozone depletion and Ozone depleting substances (ODS). Deforestation and desertification.  International conventions / Protocols: Earth summit, Kyoto protocol, and Montréal Protocol. NAPCC -GoI Initiatives.",
+      "Environmental Policy, Legislation & EIA": "Environmental Policy, Legislation & EIA: Environmental Protection act, Legal aspects Air Act - 1981, Water Act, Forest Act, Wild life Act, Municipal solid waste management and handling rules, biomedical waste management and handling rules, hazardous waste management and handling rules. EIA: EIA structure, methods of baseline data acquisition. Overview on Impacts of air, water, biological and Socio-economical aspects. Strategies for risk assessment, Concepts of Environmental Management Plan (EMP). Towards Sustainable Future: Concept of Sustainable Development Goals, Population and its explosion, Crazy Consumerism, Environmental Education, Urban Sprawl, Human health, Environmental Ethics, Concept of Green Building, Ecological Foot Print, Life Cycle assessment (LCA),  Low carbon life style."
+    }
+  }
+}

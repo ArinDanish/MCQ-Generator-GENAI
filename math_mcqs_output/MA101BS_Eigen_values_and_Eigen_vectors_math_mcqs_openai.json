@@ -1,0 +1,79 @@
+[
+  {
+    "question": "What are the Eigenvalues of the matrix [[2, 1, 1], [0, 1, 0], [1, 1, 2]]?",
+    "options": [
+      "A. 1, 2, 2",
+      "B. 2, 1, 1",
+      "C. 1, 1, 2",
+      "D. 2, 2, 1"
+    ],
+    "answer": "A",
+    "explanation": "By solving the characteristic equation, det(A - λI) = 0, where A is the given matrix and I is the identity matrix, we get λ = 1, 2, 2."
+  },
+  {
+    "question": "What is the diagonal matrix of the matrix [[2, 1, 1], [0, 1, 0], [1, 1, 2]] using Cayley-Hamilton Theorem?",
+    "options": [
+      "A. [[1, 0, 0], [0, 2, 0], [0, 0, 2]]",
+      "B. [[2, 0, 0], [0, 1, 0], [0, 0, 1]]",
+      "C. [[2, 0, 0], [0, 2, 0], [0, 0, 1]]",
+      "D. [[1, 0, 0], [0, 1, 0], [0, 0, 2]]"
+    ],
+    "answer": "A",
+    "explanation": "Using Cayley-Hamilton theorem, the diagonal matrix of the given matrix is [[1, 0, 0], [0, 2, 0], [0, 0, 2]]."
+  },
+  {
+    "question": "If A is the matrix [[2, 1, 1], [0, 1, 0], [1, 1, 2]], what is A^8 - 7A^7 + 6A^6 - 5A^5 + 4A^4 - 3A^3 + 2A^2 - A + I?",
+    "options": [
+      "A. Identity Matrix",
+      "B. Null Matrix",
+      "C. Diagonal Matrix",
+      "D. Cannot be determined"
+    ],
+    "answer": "B",
+    "explanation": "Using Cayley-Hamilton Theorem, we can write A^n as a linear combination of I, A, A^2. So, the given expression simplifies to the Null Matrix."
+  },
+  {
+    "question": "What is the nature of the Quadratic form 3x^2 + 3y^2 + 2z^2 - 2yz?",
+    "options": [
+      "A. Positive Definite",
+      "B. Negative Definite",
+      "C. Indefinite",
+      "D. Semi-Definite"
+    ],
+    "answer": "A",
+    "explanation": "The Quadratic form is Positive Definite if all the leading principal minors of the associated matrix are positive."
+  },
+  {
+    "question": "What is the rank of the Quadratic form 3x^2 + 3y^2 + 2z^2 - 2yz?",
+    "options": [
+      "A. 2",
+      "B. 3",
+      "C. 1",
+      "D. 0"
+    ],
+    "answer": "B",
+    "explanation": "The rank of a Quadratic form is equal to the rank of its associated matrix. The associated matrix for this Quadratic form is full rank, so the rank is 3."
+  },
+  {
+    "question": "What is the index of the Quadratic form 3x^2 + 3y^2 + 2z^2 - 2yz?",
+    "options": [
+      "A. 0",
+      "B. 1",
+      "C. 2",
+      "D. 3"
+    ],
+    "answer": "D",
+    "explanation": "The index of a Quadratic form is the number of negative Eigenvalues of its associated matrix. For this Quadratic form, all Eigenvalues are positive, so the index is 0."
+  },
+  {
+    "question": "What is the signature of the Quadratic form 3x^2 + 3y^2 + 2z^2 - 2yz?",
+    "options": [
+      "A. 3",
+      "B. 2",
+      "C. 1",
+      "D. 0"
+    ],
+    "answer": "A",
+    "explanation": "The signature of a Quadratic form is the difference between the number of positive and negative Eigenvalues of its associated matrix. For this Quadratic form, all Eigenvalues are positive, so the signature is 3."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Which method is used to find the rank of a matrix by reducing it into normal form?",
+    "options": [
+      "Gauss-Jordan method",
+      "Gauss-Seidel method",
+      "Gauss elimination method",
+      "Euler's method"
+    ],
+    "answer": "Gauss elimination method"
+  },
+  {
+    "question": "What is the correct characteristic equation of a matrix?",
+    "options": [
+      "2x + 3y - z = -1",
+      "x + 4y + 5z = 25",
+      "3x - 4y + z = 2",
+      "6x + 2y + z = 9"
+    ],
+    "answer": "3x - 4y + z = 2"
+  },
+  {
+    "question": "How can the system of equations be solved using the Gauss-Jordan method?",
+    "options": [
+      "2x + 3y - z = -1",
+      "x + 4y + 5z = 25",
+      "3x - 4y + z = 2",
+      "6x + 2y + z = 9"
+    ],
+    "answer": "3x - 4y + z = 2"
+  },
+  {
+    "question": "What are the eigen values and eigen vectors of the matrix [8 -6 2; -6 7 -4; 1 -4 3]?",
+    "options": [
+      "3, 6, 9",
+      "2, 5, 8",
+      "1, 4, 7",
+      "4, 7, 10"
+    ],
+    "answer": "3, 6, 9"
+  },
+  {
+    "question": "What is the nature of the quadratic form 2x*y + 6x*z - 4y*z?",
+    "options": [
+      "Positive definite",
+      "Negative definite",
+      "Semi-positive definite",
+      "Indefinite"
+    ],
+    "answer": "Indefinite"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What is the time complexity of linear search method?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n^2)"
+    ],
+    "answer": "O(n)"
+  },
+  {
+    "question": "Which sorting algorithm is known for its simplicity and inefficient performance on large lists?",
+    "options": [
+      "Merge Sort",
+      "Selection Sort",
+      "Bubble Sort",
+      "Quick Sort"
+    ],
+    "answer": "Bubble Sort"
+  },
+  {
+    "question": "What is the key characteristic of a binary search algorithm?",
+    "options": [
+      "Requires sorted array",
+      "Works best for unsorted arrays",
+      "Has O(n) time complexity",
+      "Uses linear search approach"
+    ],
+    "answer": "Requires sorted array"
+  },
+  {
+    "question": "Which of the following is an example of a stable sorting algorithm?",
+    "options": [
+      "Selection Sort",
+      "Quick Sort",
+      "Merge Sort",
+      "Heap Sort"
+    ],
+    "answer": "Merge Sort"
+  },
+  {
+    "question": "In the context of searching algorithms, which technique divides the search area in half at each step?",
+    "options": [
+      "Linear Search",
+      "Exponential Search",
+      "Binary Search",
+      "Jump Search"
+    ],
+    "answer": "Binary Search"
+  }
+]

@@ -1,0 +1,723 @@
+📚 EXAM QUESTIONS INDEX (AI-Powered Extraction)
+======================================================================
+Total questions extracted: 58
+Source PDF: D:\Helloworld\merged_MetCal.pdf
+======================================================================
+
+
+PART-A
+--------------------------------------------------
+
+Question: 1.a
+File: question_001_PARTA_1_a_Write_the_row_elementary_trans.txt
+Marks: [1]
+Size: 96 characters
+Content:
+Section: PART-A
+Question: 1.a
+Content: Write the row elementary transformations on a matrix. [1]
+----------------------------------------
+
+Question: b
+File: question_002_PARTA_b_State_the_conditions_for_the_e.txt
+Marks: [1]
+Size: 100 characters
+Content:
+Section: PART-A
+Question: b
+Content: State the conditions for the existence of solution of AX=B. [1]
+----------------------------------------
+
+Question: c
+File: question_003_PARTA_c_Define_the_Eigenvalues_and_Eig.txt
+Marks: [1]
+Size: 95 characters
+Content:
+Section: PART-A
+Question: c
+Content: Define the Eigenvalues and Eigenvectors of a matrix A. [1]
+----------------------------------------
+
+Question: d
+File: question_004_PARTA_d_What_is_meant_by_index_of_a_qu.txt
+Marks: [1]
+Size: 84 characters
+Content:
+Section: PART-A
+Question: d
+Content: What is meant by index of a quadratic form? [1]
+----------------------------------------
+
+Question: e
+File: question_005_PARTA_e_Is_fx_x_in_1_1_diffe.txt
+Marks: [1]
+Size: 81 characters
+Content:
+Section: PART-A
+Question: e
+Content: Is f(x) = |x| in [-1, 1] differentiable. [1]
+----------------------------------------
+
+Question: f
+File: question_006_PARTA_f_State_Rolles_Mean_value_theor.txt
+Marks: [1]
+Size: 74 characters
+Content:
+Section: PART-A
+Question: f
+Content: State Rolle’s Mean value theorem. [1]
+----------------------------------------
+
+Question: g
+File: question_007_PARTA_g_When_we_say_the_function_is_ho.txt
+Marks: [1]
+Size: 81 characters
+Content:
+Section: PART-A
+Question: g
+Content: When we say the function is homogeneous? [1]
+----------------------------------------
+
+Question: h
+File: question_008_PARTA_h_Write_the_relation_between_Gam.txt
+Marks: [1]
+Size: 93 characters
+Content:
+Section: PART-A
+Question: h
+Content: Write the relation between Gamma and Beta functions. [1]
+----------------------------------------
+
+Question: i
+File: question_009_PARTA_i_Change_the_order_of_integral_i.txt
+Marks: [1]
+Size: 138 characters
+Content:
+Section: PART-A
+Question: i
+Content: Change the order of integral in 
+   \[
+   \int_0^\infty \int_y^\infty e^{-y} \, dy \, dx
+   \]
+   [1]
+----------------------------------------
+
+Question: j
+File: question_010_PARTA_j_Is_int_01_int_02.txt
+Marks: [1]
+Size: 133 characters
+Content:
+Section: PART-A
+Question: j
+Content: Is 
+   \[
+   \int_0^1 \int_0^2 \int_0^3 dxdydz = \int_0^3 \int_0^2 \int_0^1 dzdydx?
+   \]
+   [1]
+----------------------------------------
+
+Question: 1.a
+File: question_019_PARTA_1_a_What_is_the_value_of_k_if_th.txt
+Marks: [1]
+Size: 202 characters
+Content:
+Section: PART-A
+Question: 1.a
+Content: What is the value of ‘k’ if the rank of the matrix  
+   \[
+   \begin{bmatrix} 
+   1 & 2 & 3 \\ 
+   2 & k & 7...
+----------------------------------------
+
+Question: b
+File: question_020_PARTA_b_Find_the_value_of_a_for_whic.txt
+Marks: [1]
+Size: 190 characters
+Content:
+Section: PART-A
+Question: b
+Content: Find the value of ‘a’ for which the equations have infinite number of solutions:  
+   \[
+   x+y+z=1; \quad ax-...
+----------------------------------------
+
+Question: c
+File: question_021_PARTA_c_If_the_eigenvalues_of.txt
+Marks: [1]
+Size: 225 characters
+Content:
+Section: PART-A
+Question: c
+Content: If the eigenvalues of  
+   \[
+   A= \begin{bmatrix} 
+   5 & -2 & 0 \\ 
+   -2 & 6 & 2 \\ 
+   0 & 2 & 7 
+   \end...
+----------------------------------------
+
+Question: d
+File: question_022_PARTA_d_What_is_the_nature_of_the_quad.txt
+Marks: [1]
+Size: 104 characters
+Content:
+Section: PART-A
+Question: d
+Content: What is the nature of the quadratic form \( 2xy + 6xz - 4yz \)? [1]
+----------------------------------------
+
+Question: e
+File: question_023_PARTA_e_Find_the_value_of_the_constant.txt
+Marks: [1]
+Size: 183 characters
+Content:
+Section: PART-A
+Question: e
+Content: Find the value of the constant in Cauchy’s mean value theorem for \( f(x) = e^x \) and \( g(x) = e^{-x} \) def...
+----------------------------------------
+
+Question: f
+File: question_024_PARTA_f_Find_the_Taylors_expansion_of.txt
+Marks: [1]
+Size: 106 characters
+Content:
+Section: PART-A
+Question: f
+Content: Find the Taylor’s expansion of \( f(x) = e^x \) around \( x=1 \). [1]
+----------------------------------------
+
+Question: g
+File: question_025_PARTA_g_If_u_fracyx_v.txt
+Marks: [1]
+Size: 127 characters
+Content:
+Section: PART-A
+Question: g
+Content: If \( u = \frac{y}{x}, \, v = xy \), then find \( J \left( \frac{u,v}{x,y} \right) \). [1]
+----------------------------------------
+
+Question: h
+File: question_026_PARTA_h_Find_the_stationary_points_of.txt
+Marks: [1]
+Size: 109 characters
+Content:
+Section: PART-A
+Question: h
+Content: Find the stationary points of the function \( x^2+2xy+2y^2+2x+2y \). [1]
+----------------------------------------
+
+Question: i
+File: question_027_PARTA_i_Evaluate_int_02.txt
+Marks: [1]
+Size: 103 characters
+Content:
+Section: PART-A
+Question: i
+Content: Evaluate  
+   \[
+   \int_0^2 \int_1^4 xy \, dx \, dy.
+   \]
+   [1]
+----------------------------------------
+
+Question: j
+File: question_028_PARTA_j_In_the_integral_in.txt
+Marks: [1]
+Size: 173 characters
+Content:
+Section: PART-A
+Question: j
+Content: In the integral  
+   \[
+   \int_0^4 \int_x^4 f(x, y) \, dx \, dy,
+   \]
+   write the limits after changing the...
+----------------------------------------
+
+Question: 1.a
+File: question_039_PARTA_1_a_Define_rank_of_a_matrix_1.txt
+Marks: [1]
+Size: 67 characters
+Content:
+Section: PART-A
+Question: 1.a
+Content: Define rank of a matrix. [1]
+----------------------------------------
+
+Question: b
+File: question_040_PARTA_b_What_do_you_mean_by_indirect_m.txt
+Marks: [1]
+Size: 78 characters
+Content:
+Section: PART-A
+Question: b
+Content: What do you mean by indirect methods? [1]
+----------------------------------------
+
+Question: c
+File: question_041_PARTA_c_What_is_characteristic_equatio.txt
+Marks: [1]
+Size: 85 characters
+Content:
+Section: PART-A
+Question: c
+Content: What is characteristic equation of a matrix? [1]
+----------------------------------------
+
+Question: d
+File: question_042_PARTA_d_Write_the_symmetric_matrix_in.txt
+Marks: [1]
+Size: 136 characters
+Content:
+Section: PART-A
+Question: d
+Content: Write the symmetric matrix in the matrix notation of the quadratic form: \( 2xy + 2yz + 2zx \). [1]
+----------------------------------------
+
+Question: e
+File: question_043_PARTA_e_State_Lagranges_mean_value_th.txt
+Marks: [1]
+Size: 77 characters
+Content:
+Section: PART-A
+Question: e
+Content: State Lagrange’s mean value theorem. [1]
+----------------------------------------
+
+Question: f
+File: question_044_PARTA_f_Define_improper_integral_1.txt
+Marks: [1]
+Size: 66 characters
+Content:
+Section: PART-A
+Question: f
+Content: Define improper integral. [1]
+----------------------------------------
+
+Question: g
+File: question_045_PARTA_g_State_Eulers_theorem_1.txt
+Marks: [1]
+Size: 63 characters
+Content:
+Section: PART-A
+Question: g
+Content: State Euler’s theorem. [1]
+----------------------------------------
+
+Question: h
+File: question_046_PARTA_h_What_are_stationary_points_of.txt
+Marks: [1]
+Size: 89 characters
+Content:
+Section: PART-A
+Question: h
+Content: What are stationary points of \( z = f(x, y) \)? [1]
+----------------------------------------
+
+Question: i
+File: question_047_PARTA_i_Define_volume_integral_of_a_ve.txt
+Marks: [1]
+Size: 115 characters
+Content:
+Section: PART-A
+Question: i
+Content: Define volume integral of a vector point function \( F \) over a region V. [1]
+----------------------------------------
+
+Question: j
+File: question_048_PARTA_j_For_finding_the_area_of_a_plan.txt
+Marks: [1]
+Size: 124 characters
+Content:
+Section: PART-A
+Question: j
+Content: For finding the area of a plane region R, which double integral is to be evaluated. [1]
+----------------------------------------
+
+PART-B
+--------------------------------------------------
+
+Question: 2
+File: question_011_PARTB_2_Reduce_the_following_matrix.txt
+Marks: [5+5]
+Size: 506 characters
+Content:
+Section: PART-B
+Question: 2
+Content: Reduce the following matrix 
+   \[
+   A = \begin{bmatrix} 
+   2 & 1 & 3 & 4 \\ 
+   0 & 3 & 4 & 1 \\ 
+   2 & 3 ...
+----------------------------------------
+
+Question: 4
+File: question_012_PARTB_4_Verify_CayleyHamilton_theorem.txt
+Marks: [10]
+Size: 450 characters
+Content:
+Section: PART-B
+Question: 4
+Content: Verify Cayley-Hamilton theorem for  
+   \[
+   A = \begin{bmatrix} 
+   2 & 1 & 1 \\ 
+   0 & 1 & 0 \\ 
+   1 & 1 ...
+----------------------------------------
+
+Question: 6.a
+File: question_013_PARTB_6_a_If_fx_log_x_and.txt
+Marks: [4+6]
+Size: 274 characters
+Content:
+Section: PART-B
+Question: 6.a
+Content: If \( f(x) = \log x \) and \( g(x) = x^2 \) in [a, b] with \( 1 < a < b \) using Cauchy’s mean value theorem...
+----------------------------------------
+
+Question: b
+File: question_014_PARTB_b_Evaluate_the_Taylor_series_exp.txt
+Marks: [4+6]
+Size: 313 characters
+Content:
+Section: PART-B
+Question: b
+Content: Evaluate the Taylor series expansion of  
+   \[
+   f(x) = \tan^{-1} x
+   \]
+   about \( x = 0 \). [4+6]  
+   O...
+----------------------------------------
+
+Question: 8.a
+File: question_015_PARTB_8_a_If_x2_y2_z2.txt
+Marks: [5+5]
+Size: 202 characters
+Content:
+Section: PART-B
+Question: 8.a
+Content: If  
+   \[
+   x^2 + y^2 - z^2 = 0,
+   \]
+   then show that  
+   \[
+   \frac{\partial^2 z}{\partial x^2} + \f...
+----------------------------------------
+
+Question: b
+File: question_016_PARTB_b_Given_that_x_x_1.txt
+Marks: [5+5]
+Size: 330 characters
+Content:
+Section: PART-B
+Question: b
+Content: Given that  
+   \[
+   x = x_1 x_2 x_3, \quad y = x_1^2 x_2^3 x_3, \quad z = x_1^3 x_2 x_3^2,
+   \]
+   show tha...
+----------------------------------------
+
+Question: 10.a
+File: question_017_PARTB_10_a_Compute_the_double_integral.txt
+Marks: [4+6]
+Size: 190 characters
+Content:
+Section: PART-B
+Question: 10.a
+Content: Compute the double integral  
+   \[
+   \int \int_D (x^2 + y^2) \, dx \, dy,
+   \]
+   where D is bounded by ...
+----------------------------------------
+
+Question: b
+File: question_018_PARTB_b_Evaluate_int_0a.txt
+Marks: [4+6]
+Size: 479 characters
+Content:
+Section: PART-B
+Question: b
+Content: Evaluate  
+   \[
+   \int_0^a \int_0^a \frac{x}{x^2 + y^2} \, dx \, dy
+   \]
+   by transforming into polar coor...
+----------------------------------------
+
+Question: 2.a
+File: question_029_PARTB_2_a_Find_rank_of_matrix.txt
+Marks: [5+5]
+Size: 243 characters
+Content:
+Section: PART-B
+Question: 2.a
+Content: Find rank of matrix  
+   \[
+   A = \begin{bmatrix} 
+   1 & 2 & 1 & 0 \\ 
+   2 & 4 & 3 & 4 \\ 
+   1 & 2 & 3 &...
+----------------------------------------
+
+Question: b
+File: question_030_PARTB_b_Solve_the_system_of_equations.txt
+Marks: [5+5]
+Size: 563 characters
+Content:
+Section: PART-B
+Question: b
+Content: Solve the system of equations:  
+   \[
+   x+y+54z=110; \quad 27x +6y –z =85; \quad 6x+15y +2z =72
+   \]
+   usi...
+----------------------------------------
+
+Question: 4.a
+File: question_031_PARTB_4_a_Find_the_eigenvalues_and_the_c.txt
+Marks: [5+5]
+Size: 211 characters
+Content:
+Section: PART-B
+Question: 4.a
+Content: Find the eigenvalues and the corresponding eigenvectors of  
+   \[
+   \begin{bmatrix} 
+   3 & -1 & 2 \\ 
+   ...
+----------------------------------------
+
+Question: b
+File: question_032_PARTB_b_Using_Cayley_Hamilton_theorem.txt
+Marks: [5+5]
+Size: 419 characters
+Content:
+Section: PART-B
+Question: b
+Content: Using Cayley Hamilton theorem for the matrix  
+   \[
+   A= \begin{bmatrix} 
+   1 & -3 & 1 \\ 
+   6 & 3 & 1 \\ ...
+----------------------------------------
+
+Question: 6.a
+File: question_033_PARTB_6_a_Find_the_region_in_which_f.txt
+Marks: [5+5]
+Size: 179 characters
+Content:
+Section: PART-B
+Question: 6.a
+Content: Find the region in which \( f(x) = 1-4x-x^2 \) is increasing and the region in which it is decreasing using ...
+----------------------------------------
+
+Question: b
+File: question_034_PARTB_b_Find_the_volume_of_the_solid_g.txt
+Marks: [5+5]
+Size: 371 characters
+Content:
+Section: PART-B
+Question: b
+Content: Find the volume of the solid generated by the revolution of the area bounded by \( y = x^2 \) and \( y = x \) ...
+----------------------------------------
+
+Question: 8.a
+File: question_035_PARTB_8_a_If_u_sin1_l.txt
+Marks: [5+5]
+Size: 229 characters
+Content:
+Section: PART-B
+Question: 8.a
+Content: If  
+   \[
+   u = \sin^{-1} \left( \frac{x + y}{x^2 + y^2} \right)
+   \]
+   find the value of  
+   \[
+   x \...
+----------------------------------------
+
+Question: b
+File: question_036_PARTB_b_If_x_y_z_u.txt
+Marks: [5+5]
+Size: 602 characters
+Content:
+Section: PART-B
+Question: b
+Content: If  
+   \[
+   x + y + z = u, \quad y + z = uv, \quad z = uvw,
+   \]
+   then evaluate  
+   \[
+   \frac{\partial...
+----------------------------------------
+
+Question: 10.a
+File: question_037_PARTB_10_a_By_changing_the_order_of_integ.txt
+Marks: [5+5]
+Size: 170 characters
+Content:
+Section: PART-B
+Question: 10.a
+Content: By changing the order of integration, evaluate  
+   \[
+   \int_{-a}^a \int_{-a}^a \sqrt{a^2 - x^2} \, dy \,...
+----------------------------------------
+
+Question: b
+File: question_038_PARTB_b_Find_the_volume_bounded_by_the.txt
+Marks: [5+5]
+Size: 510 characters
+Content:
+Section: PART-B
+Question: b
+Content: Find the volume bounded by the cylinder \( x^2 + y^2 = 4 \) and the plane \( z = 0, y + z = 4 \). [5+5]  
+   O...
+----------------------------------------
+
+Question: 2.a
+File: question_049_PARTB_2_a_Determine_the_rank_of_the_matr.txt
+Marks: [5+5]
+Size: 248 characters
+Content:
+Section: PART-B
+Question: 2.a
+Content: Determine the rank of the matrix by reducing it into normal form  
+   \[
+   \begin{bmatrix} 
+   1 & 2 & 1 & ...
+----------------------------------------
+
+Question: b
+File: question_050_PARTB_b_Apply_Gauss_elimination_method.txt
+Marks: [5+5]
+Size: 472 characters
+Content:
+Section: PART-B
+Question: b
+Content: Apply Gauss elimination method to solve the equations  
+   \[
+   x + 4y - z = -5; \quad x + y - 6z = -12; \qua...
+----------------------------------------
+
+Question: 4.a
+File: question_051_PARTB_4_a_Find_the_Eigen_values_and_Eige.txt
+Marks: [5+5]
+Size: 218 characters
+Content:
+Section: PART-B
+Question: 4.a
+Content: Find the Eigen values and Eigen vectors of the following matrix  
+   \[
+   \begin{bmatrix} 
+   8 & -6 & 2 \\...
+----------------------------------------
+
+Question: b
+File: question_052_PARTB_b_Using_CayleyHamilton_theorem.txt
+Marks: [5+5]
+Size: 665 characters
+Content:
+Section: PART-B
+Question: b
+Content: Using Cayley-Hamilton theorem the matrix  
+   \[
+   A= \begin{bmatrix} 
+   2 & 1 & 1 \\ 
+   0 & 1 & 0 \\ 
+   1...
+----------------------------------------
+
+Question: 6.a
+File: question_053_PARTB_6_a_Verify_Rolles_theorem_for_the.txt
+Marks: [5+5]
+Size: 142 characters
+Content:
+Section: PART-B
+Question: 6.a
+Content: Verify Rolle's theorem for the function  
+   \[
+   f(x) = \log_e x
+   \]
+   in \([1, e]\).
+Marks: [5+5]
+----------------------------------------
+
+Question: b
+File: question_054_PARTB_b_Expand_fx_y_s.txt
+Marks: [5+5]
+Size: 426 characters
+Content:
+Section: PART-B
+Question: b
+Content: Expand  
+   \[
+   f(x, y) = \sin(xy)
+   \]
+   in powers of \((x - 1)\) and \((y - \frac{\pi}{2})\) up to secon...
+----------------------------------------
+
+Question: 8.a
+File: question_055_PARTB_8_a_If_u_cos1_l.txt
+Marks: [5+5]
+Size: 279 characters
+Content:
+Section: PART-B
+Question: 8.a
+Content: If  
+   \[
+   u = \cos^{-1} \left( \frac{x + y}{x^2 + y^2} \right)
+   \]
+   then prove that  
+   \[
+   \left...
+----------------------------------------
+
+Question: b
+File: question_056_PARTB_b_If_u_tan1_l.txt
+Marks: [5+5]
+Size: 546 characters
+Content:
+Section: PART-B
+Question: b
+Content: If  
+   \[
+   u = \tan^{-1} \left( \frac{x + y}{1 - xy} \right), \quad v = \tan^{-1} \left( \frac{x - y}{1 + x...
+----------------------------------------
+
+Question: 10.a
+File: question_057_PARTB_10_a_Evaluate_int_int.txt
+Marks: [5+5]
+Size: 171 characters
+Content:
+Section: PART-B
+Question: 10.a
+Content: Evaluate  
+   \[
+   \int \int x y \, dx \, dy
+   \]
+   over the positive quadrant of the circle \( x^2 + y^...
+----------------------------------------
+
+Question: b
+File: question_058_PARTB_b_Evaluate_the_integral.txt
+Marks: [5+5]
+Size: 433 characters
+Content:
+Section: PART-B
+Question: b
+Content: Evaluate the integral  
+   \[
+   \int_0^\infty \int_x^\infty e^{-y} \, dy \, dx
+   \]
+   by changing the order...
+----------------------------------------

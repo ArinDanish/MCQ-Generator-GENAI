@@ -1,0 +1,1498 @@
+PDF Path: D:\Helloworld\merged_MetCal.pdf
+
+---  ---
+
+AN 
+B. Tech I Year I Semester Examinations, January/February - 2024 
+  MATRICES AND CALCULUS 
+(Common to CE, ME, ECE, EIE, AE, MIE, CSE (AI&ML), CSE(IOT), AI&DS, AI&ML) 
+Time: 3 Hours  
+ 
+ 
+ 
+ 
+ 
+ 
+                    Max. Marks: 60 
+ 
+Note: This question paper contains two parts A and B. 
+i) Part- A for 10 marks, ii) Part - B for 50 marks. 
+ Part-A is a compulsory question which consists of ten sub-questions from all units 
+carrying equal marks. 
+ Part-B consists of ten questions (numbered from 2 to 11) carrying 10 marks each. 
+From each unit, there are two questions and the student should answer one of them. 
+Hence, the student should answer five questions from Part-B. 
+ 
+PART - A  
+(10 Marks) 
+ 
+1.a) 
+Write the row elementary transformations on a matrix.                                             [1]  
+   b) 
+State the conditions for the existence of solution of AX=B.                                    [1] 
+   c) 
+Define the Eigenvalues and Eigenvectors of a matrix A. 
+ 
+ 
+ 
+[1]  
+   d) 
+What is meant by index of a quadratic form?                                                            [1]  
+   e) 
+Is f(x) = |x| in [-1, 1] differentiable.  
+                                                            [1] 
+   f) 
+State Rolle’s Mean value theorem.                                                                            [1] 
+   g) 
+When we say the function is homogeneous?                                                              [1]  
+   h) 
+Write the relation between Gamma and Beta functions.                                            [1]   
+   i) 
+Change the order of integral in 
+0 0
+e y
+dy dx
+y
+ 
+
+
+.                                                         [1]  
+   j) 
+ Is 
+1 2 3
+1 2 3
+0 1 2
+0 1 2
+?
+dxdydz
+dzdydx
+
+
+
+ 
+  
+ 
+ 
+ 
+ 
+ 
+[1]  
+ 
+PART-B  
+(50 Marks) 
+ 
+2. 
+Reduce the following matrix 
+2
+1
+3
+4
+0
+3
+4
+1
+2
+3
+7
+5
+2
+3 11
+6
+A
+
+
+
+
+
+
+ 
+
+
+
+
+
+ to the (a) Echelon form, (b) Normal 
+form and hence find its rank.         
+ 
+ 
+ 
+ 
+ 
+ 
+[5+5]                            
+OR 
+3. 
+Using the Gauss-Seidel iteration method, solve the system of equations:   
+                   
+2
+4
+3
+2
+1
+
+
+
+x
+x
+x
+, 
+6
+2
+5
+3
+2
+1
+ 
+
+
+x
+x
+x
+, 
+4
+3
+2
+3
+2
+1
+ 
+
+
+x
+x
+x
+.               
+[10] 
+4. 
+Verify Cayley-Hamilton theorem for 
+2
+1
+1
+A
+0
+1
+0
+1
+1
+2
+
+
+
+
+ 
+
+
+
+
+
+ and hence find 
+1
+A   and 
+8
+7
+6
+5
+4
+3
+2
+11
+4
+11
+3
+2
+A
+A
+A
+A
+A
+A
+A
+A
+I
+
+
+
+
+
+
+
+ .                                                        [10]           
+OR 
+  
+
+---  ---
+
+5. 
+Reduce the quadratic form 
+2
+2
+2
+3
+3
+2
+x
+y
+z
+yz
+
+
+
+ to the canonical form. Hence find its 
+rank, nature, index and signature. 
+  
+ 
+ 
+ 
+ 
+ 
+[10] 
+ 
+6.a) 
+If f(x) = log x and g(x) = x2 in [a, b] with 1ab using Cauchy’s mean value theorem, 
+prove or disprove that 
+2
+log
+log
+2
+b
+a
+a
+b
+b
+a
+c
+
+
+
+
+for a < c < b.   
+b) 
+Evaluate the Taylor series expansion of 
+1
+( )
+tan
+f x
+x
+
+
+ about 
+x  0
+ .              
+[4+6]   
+OR 
+7. 
+Determine the following 
+a) 
+3
+1
+4
+0
+ln 1
+.
+x
+dx
+x
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+b) 
+
+
+/2
+0
+tan
+sec
+d
+
+
+
+
+
+
+.                                                                                       [5+5] 
+8.a) 
+If 
+2
+2
+0
+xz
+yz
+x
+y
+
+
+
+
+, then show that 
+2
+4 1
+z
+z
+z
+z
+x
+y
+x
+y
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ . 
+   b) 
+Given that 
+2
+3
+3 1
+1
+2
+1
+2
+3
+1
+2
+3
+,
+,
+x x
+x x
+x x
+y
+y
+y
+x
+x
+x
+
+
+
+.  Show that 
+
+
+
+1
+2
+3
+1
+2
+3
+,
+,
+4.
+,
+,
+y
+y
+y
+x
+x
+x
+
+
+
+         
+[5+5] 
+OR 
+9. 
+Discuss the maxima and minima of  
+
+
+3
+x y2 1
+x
+y
+
+
+.        
+  
+ 
+ 
+[10]                              
+ 
+10.a) Compute the double integral 
+
+
+2
+2
+D
+x
+y
+dxdy
+
+
+, where D is bounded by y
+ x
+ and 
+2
+4
+y
+ x
+.  
+     b) Evaluate 
+a a
+2
+2
+0 y
+x
+dxdy
+x
+ y
+
+ by transforming into polar coordinates.                      
+[4+6] 
+OR 
+11.a) Obtain the value of 
+2
+0 1 0
+yz
+z
+  x y z dxdy dz
+. 
+b) Determine the triple integral  xyz dxdydz  taken through the positive octant of the 
+sphere 
+2
+2
+2
+2
+
+
+
+x
+y
+z
+a , where a is a constant.                                                   
+[3+7] 
+ 
+ 
+ 
+
+---  ---
+
+AN 
+B. Tech I Year I Semester Examinations, March/April - 2023 
+  MATRICES AND CALCULUS   
+(Common to CE, ME, ECE, EIE, AE, MIE, CSE(AI&ML), CSE(IOT), AI&DS, AI&ML) 
+Time: 3 Hours  
+ 
+ 
+ 
+ 
+ 
+ 
+                 Max. Marks: 60 
+ 
+Note: This question paper contains two parts A and B. 
+i) Part- A for 10 marks, ii) Part - B for 50 marks. 
+ Part-A is a compulsory question which consists of ten sub-questions from all units 
+carrying equal marks. 
+ Part-B consists of ten questions (numbered from 2 to 11) carrying 10 marks each. 
+From each unit, there are two questions and the student should answer one of them. 
+Hence, the student should answer five questions from Part-B. 
+ 
+PART- A 
+(10 Marks) 
+1.a) 
+What is the value of ‘k’ if the rank of the matrix [
+1
+2
+3
+2
+𝑘
+7
+3
+6
+10
+] is 2?  
+ 
+[1] 
+ 
+ 
+   b) 
+Find the value of ‘a’ for which the equations have infinite number of solutions:  
+[1] 
+x+y+z=1; ax-ay+3z = 5; 5x-3y +az =6.  
+c) 
+If the eigenvalues of A= [
+5
+−2
+0
+−2
+6
+2
+0
+2
+7
+] are 3, 6 and 9, then what are the eigenvalues of                     
+adj A?  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[1] 
+   d) 
+What is the nature of the quadratic form 2𝑥𝑦 + 6𝑥𝑧 − 4𝑦𝑧?  
+ 
+ 
+[1] 
+   e) 
+Find the value of the constant in Cauchy’s mean value theorem for 𝑓(𝑥) = 𝑒𝑥 and 
+   𝑔(𝑥) = 𝑒−𝑥 defined on [a, b],
+0  a  b
+. 
+ 
+ 
+ 
+ 
+ 
+[1] 
+   f) 
+Find the Taylor’s expansion of f(x) = ex around x=1.   
+ 
+ 
+ 
+[1] 
+ 
+   g) 
+If 𝑢 =
+𝑦
+𝑥 , 𝑣 = 𝑥𝑦, then find  𝐽 (
+𝑢,𝑣
+𝑥,𝑦).  
+ 
+ 
+ 
+ 
+ 
+[1] 
+   h) 
+Find the stationary point’s of the function x2+2xy+2y2+2x+2y.  
+ 
+ 
+[1] 
+   i) 
+Evaluate ∫ ∫ 𝑥𝑦𝑑𝑥𝑑𝑦.
+4
+2
+1
+0
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[1] 
+   j) 
+In the integral ∫ ∫ 𝑓(𝑥, 𝑦)𝑑𝑥𝑑𝑦
+4
+𝑥
+4
+0
+, write the limits after changing the order of integration. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[1] 
+ 
+PART-B 
+(50 Marks) 
+2.a) 
+Find rank of matrix 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+0
+8
+2
+2
+0
+4
+1
+1
+1
+2
+1
+0
+1
+2
+0
+1
+A
+ by reducing it into normal form. 
+    b) 
+Solve the system of equations: 
+ x+y+54z=110; 27x +6y –z =85;   6x+15y +2z =72 using Gauss-Seidel method. [5+5] 
+ 
+  
+
+---  ---
+
+OR 
+3.a) 
+Solve the system of equations by Gauss -elimination method  
+4
+5
+
+
+
+
+w
+z
+y
+x
+,
+12
+7
+
+
+
+
+w
+z
+y
+x
+,
+5
+6
+ 
+
+
+
+w
+z
+y
+x
+,    
+6
+4
+ 
+
+
+
+w
+z
+y
+x
+. 
+   b) 
+Find the inverse of 
+
+
+
+
+
+
+
+
+
+
+
+0
+1
+1
+1
+0
+1
+1
+1
+0
+A
+ using Gauss-Jordan method. 
+ 
+ 
+[5+5] 
+  
+4.a) 
+Find the eigenvalues and the corresponding eigen vectors of 
+
+
+
+
+
+
+
+
+
+
+
+
+
+3
+1
+2
+1
+3
+2
+2
+2
+6
+. 
+    b) 
+Using Cayley Hamilton theorem for the matrix A= [
+1
+−3
+1
+6
+3
+1
+1
+3
+1
+] , find 𝐴4 .  
+[5+5] 
+OR 
+5. 
+Reduce the quadratic form  3𝑥2 + 2𝑦2 + 3𝑧2 − 2𝑥𝑦 − 2𝑦𝑧  to the canonical form by 
+orthogonal transformations and find rank, index, signature, nature of the quadratic form.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[10] 
+ 
+6.a) 
+Find the region in which f(x) = 1-4x-x 2 is increasing and the region in which it is decreasing 
+using Mean Value Theorem. 
+b) 
+Find the volume of the solid generated by the revolution of the area bounded by y = x2 and 
+y = x about y – axis.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[5+5] 
+OR 
+7.a) 
+Expand 
+tan1 x
+ in powers of (x – 1) up to the term containing fourth degree.  
+   b) 
+Evaluate
+
+
+
+
+1
+0
+3
+4
+log 1
+dx
+x
+x
+. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[5+5] 
+8.a) 
+If u = sin
+1
+
+
+
+
+
+
+
+
+
+y
+x
+y
+x
+2
+2
+ find the value of  x x
+u
+
+
++ y y
+u
+
+
+. 
+   b) 
+If x + y + z = u, y + z = uv, z = uvw, then evaluate
+, , )
+(
+, , )
+(
+v w
+u
+y z
+x
+
+
+. 
+ 
+ 
+[5+5] 
+OR 
+9.a) 
+If x = 
+re sec
+ , y = 
+re tan
+ , prove that
+, )
+(
+, )
+(
+
+r
+y
+x
+
+
+.
+, )
+(
+, )
+(
+x y
+r
+
+
+ = 1. 
+b) 
+The Temperature T at any point (x, y, z) in space is
+T  400xyz2
+. Find the highest 
+temperature at the surface of the unit sphere
+1
+2
+2
+2
+
+
+
+z
+y
+x
+. 
+ 
+ 
+[5+5] 
+ 
+10.a) By changing the order of integration, evaluate 
+.
+0
+0
+2
+2
+2
+2
+2
+y dydx
+x
+a
+a
+x
+a
+ 
+
+
+
+ 
+      b) Find the volume bounded by the cylinder 𝑥2 + 𝑦2 = 4 and the plane 𝑧 = 0, 𝑦 + 𝑧 = 4. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[5+5] 
+
+---  ---
+
+OR 
+11.a) Evaluate 
+y dydx
+x
+a
+x
+a
+ 
+
+
+0
+0
+2
+2
+2
+2
+ by changing into polar coordinates. 
+b) Using spherical polar coordinates, evaluate ∭
+𝑥𝑦𝑧 𝑑𝑥𝑑𝑦𝑑𝑧
+√𝑥2+𝑦2+𝑧2  taken over the volume bounded 
+by the sphere 𝑥2 + 𝑦2 + 𝑧2 = 𝑎2 in the first octant.  
+ 
+ 
+ 
+[5+5] 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---  ---
+
+AN 
+B. Tech I Year I Semester Examinations, September - 2023 
+  MATRICES AND CALCULUS   
+(Common to CE, EEE, ME, ECE, CSE, EIE, IT, AE, MIE, CSIT, CE(SE), CSE(CS), 
+CSE(AI&ML), CSE(DS), CSE(IOT), AI&DS, AI&ML,CSD) 
+Time: 3 Hours  
+ 
+ 
+ 
+ 
+ 
+ 
+                    Max. Marks: 60 
+ 
+Note:  This question paper contains two parts A and B. 
+i) Part- A for 10 marks, ii) Part - B for 50 marks. 
+ Part-A is a compulsory question which consists of ten sub-questions from all units 
+carrying equal marks. 
+ Part-B consists of ten questions (numbered from 2 to 11) carrying 10 marks 
+each. From each unit, there are two questions and the student should answer one 
+of them. Hence, the student should answer five questions from Part-B. 
+ 
+PART- A 
+ (10 Marks) 
+ 
+1.a) 
+Define rank of a matrix. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[1] 
+   b) 
+What do you mean by indirect methods? 
+ 
+ 
+ 
+ 
+ 
+[1] 
+   c) 
+What is characteristic equation of a matrix?  
+ 
+ 
+ 
+ 
+[1] 
+   d) 
+Write the symmetric matrix in the matrix notation of the quadratic form: 
+2𝑥𝑦 + 2𝑦𝑧 + 2𝑧𝑥. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[1] 
+   e)   State Lagrange’s mean value theorem. 
+ 
+ 
+ 
+ 
+ 
+[1] 
+   f)  
+Define improper integral. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[1] 
+   g) 
+State Euler’s theorem.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[1] 
+   h)  
+What are stationary points of 
+( , )?
+z
+ f x y
+  
+ 
+ 
+ 
+ 
+[1] 
+   i) 
+Define volume integral of a vector point function 𝐹 over a region V. 
+ 
+[1] 
+   j) 
+For finding the area of a plane region R, which double integral is to be evaluated. [1] 
+ 
+PART - B  
+(50 Marks)  
+ 
+2.a) 
+Determine the rank of the matrix by reducing it into normal form 
+1
+2
+1
+4
+2
+4
+3
+4 .
+1
+2
+3
+4
+1
+2
+6
+7
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+    b) 
+Apply Gauss elimination method to solve the equations 
+    𝑥 + 4𝑦 − 𝑧 = −5;   𝑥 + 𝑦 − 6𝑧 = −12;  3𝑥 − 𝑦 − 𝑧 = 4.  
+ 
+ 
+[5+5] 
+OR 
+3.a) 
+Apply Gauss -Jordon method to solve the equations:  
+  2𝑥 + 3𝑦 − 𝑧 = −1, 𝑥 + 4𝑦 + 5𝑧 = 25, 3𝑥 − 4𝑦 + 𝑧 = 2. 
+   b) 
+Apply Gauss -Siedel method to solve the equations: 
+  2𝑥 + 𝑦 + 6𝑧 = 9, 8𝑥 + 3𝑦 + 2𝑧 = 13, 𝑥 + 5𝑦 + 𝑧 = 7.  
+ 
+ 
+[5+5] 
+  
+
+---  ---
+
+4.a)  
+Find the Eigen values and Eigen vectors of the following matrix [ 
+ 8
+−6
+2
+−6
+7
+−4
+1
+−4
+3
+]. 
+ b) 
+ Using Cayley-Hamilton theorem the matrix A= [ 
+2
+1
+1
+0
+1
+0
+1
+1
+2
+]  compute A−1. Also find for 
+A8 − 5A7 + 7A6 − 3A5 + A4 − 5A3 + 8A2 − 2A + I.  
+ 
+ 
+ 
+[5+5] 
+OR 
+5.a)   
+Using Cayley Hamilton theorem for the matrix [ 
+1
+   1
+2
+0
+−2
+0
+0
+   0
+3
+] and find its inverse. 
+b) 
+Reduce the quadratic form  8x2 + 7y2 + 3z2 − 12xy − 8yz + 4zx into a sum of squares    
+  
+by an orthogonal transformation and also discuss its nature.  
+ 
+ 
+[5+5] 
+   
+ 
+ 
+6.a)  
+Verify Rolle's theorem for  the function
+ 
+log e
+f x
+x
+
+ in [1, ].
+e  
+  b)  
+Expand 
+
+, 
+sin
+f x y
+xy
+
+in powers of 
+x 1
+and 
+2
+y
+
+upto second degree terms. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[5+5] 
+OR 
+7.a) 
+Find the volume of the revolution of a loop of the curve 
+2
+2
+(
+)
+(3
+)
+0
+y
+x
+b
+x
+b
+x
+
+
+
+
+about 
+x-axis. 
+   b) 
+Prove that 
+
+
+2
+1
+1
+( )
+(2 ).
+2
+2 m
+m
+m
+m
+
+
+
+
+
+
+
+        
+ 
+ 
+ 
+ 
+[5+5] 
+ 
+ 
+8.a) 
+If 
+2
+1
+13
+3
+1
+12
+2
+1
+1
+cos
+
+
+
+
+
+
+
+
+
+
+
+
+y
+x
+y
+x
+ec
+u
+then prove that 
+.
+12
+tan
+12
+13
+12
+tan
+2
+2
+2
+2
+2
+2
+2
+2
+2
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+u
+u
+y
+u
+y
+y
+x
+u
+xy
+x
+u
+x
+ 
+b)  
+ If 
+1
+1
+ and 
+tan
+tan
+,
+1
+x
+y
+u
+v
+x
+y
+xy
+
+
+
+
+
+
+
+ find 
+
+
+
+,
+.
+,
+u v
+x y
+
+
+ 
+Are u and v functionally related?  If so 
+find its relation. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[5+5] 
+OR 
+9.a) 
+Find the maximum and minimum values of  𝑥3𝑦2(1 − 𝑥 − 𝑦). 
+b)  
+A rectangular box open at top is to have a volume of 32 cubic feet. Find the dimensions 
+of the box requiring least material for its construction. 
+ 
+ 
+ 
+[5+5] 
+  
+10.a) Evaluate ∬ 𝑥𝑦𝑑𝑥𝑑𝑦 over the positive quadrant of the circle  𝑥2 + 𝑦2 = 𝑎2. 
+     b)  Evaluate the integral  ∫
+∫
+𝑒−𝑦
+𝑦
+∞
+𝑥
+∞
+0
+ 𝑑𝑦𝑑𝑥 by changing the order of integration. 
+[5+5] 
+OR 
+11.a) Find by double integration the area of the lemniscate 𝑟2 = 𝑎2𝑐𝑜𝑠2𝜃. 
+     b)  Find the volume bounded by the cylinder 
+2
+2
+4
+x
+ y
+
+and the planes 
+4 
+y
+ z
+
+and 
+ 
+z  0.
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[5+5]

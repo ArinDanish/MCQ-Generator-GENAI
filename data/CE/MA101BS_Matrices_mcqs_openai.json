@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What is the rank of a matrix determined by its Echelon form?",
+    "options": [
+      "Rank 1",
+      "Rank 2",
+      "Rank 3",
+      "Rank 4"
+    ],
+    "answer": "Rank 3"
+  },
+  {
+    "question": "How is the inverse of a non-singular matrix found using the Gauss-Jordan method?",
+    "options": [
+      "Row Interchange",
+      "Row Addition",
+      "Row Multiplication",
+      "Column Interchange"
+    ],
+    "answer": "Row Interchange"
+  },
+  {
+    "question": "Which method is used to solve a system of linear equations by eliminating variables one at a time?",
+    "options": [
+      "Gauss Elimination",
+      "Gauss Seidel Iteration",
+      "Gauss Jordan Method",
+      "LU Decomposition"
+    ],
+    "answer": "Gauss Elimination"
+  },
+  {
+    "question": "What is the main purpose of the Gauss Seidel Iteration Method?",
+    "options": [
+      "Finding Eigenvalues",
+      "Solving Linear Equations",
+      "Calculating Determinants",
+      "Matrix Factorization"
+    ],
+    "answer": "Solving Linear Equations"
+  },
+  {
+    "question": "In the context of matrices, what does the term 'Rank' signify?",
+    "options": [
+      "Number of Rows",
+      "Number of Columns",
+      "Dimension of Null Space",
+      "Maximum Number of Linearly Independent Rows"
+    ],
+    "answer": "Maximum Number of Linearly Independent Rows"
+  }
+]
